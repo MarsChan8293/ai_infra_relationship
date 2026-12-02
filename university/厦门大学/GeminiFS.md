@@ -30,7 +30,12 @@ GeminiFS 是面向 GPU 的 companion file system，发表于 USENIX FAST 2025。
 
 FAST 2025 官方页面将 Shi Qiu、Weinan Liu、Yifan Hu、Jianqin Yan、Zhirong Shen 标为 NICE Lab, Xiamen University；Yiming Zhang 的 affiliation 同时包含 NICE Lab, Xiamen University 与 Shanghai Jiao Tong University。这里不因为共同论文 affiliation 自动推断所有作者当前任职状态。
 
+## Phoenix 研究谱系
+
+[[community/xPU-IO/Phoenix/Phoenix|Phoenix]]（SC 2025）与 GeminiFS、Tutti 共享多位论文作者；Phoenix 为通用直通 I/O 中间件，GeminiFS 官方明确的后续项目是 Tutti，不推断 Phoenix 直接依赖 GeminiFS。
+
 ## Sources
+- https://github.com/xPU-IO/Phoenix
 - https://www.usenix.org/conference/fast25/presentation/qiu
 - https://github.com/nicexlab/GeminiFS
 - https://arxiv.org/abs/2605.03375
