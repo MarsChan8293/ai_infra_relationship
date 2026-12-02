@@ -5,21 +5,28 @@ linked_people:
   - "university/厦门大学/Shi Qiu"
 category: gpu-storage
 areas: [gpu-storage, nvme, kv-cache, storage-runtime, multi-vendor-gpu]
-governance: GitHub organization hosting Tutti; formal maintainer roster is not publicly specified
-last_verified: "2026-09"
-linked_companies: []
+governance: Tencent DCPD initiated open-source community; formal maintainer roster not publicly specified
+last_verified: "2026-12"
+linked_companies:
+  - "company/腾讯/腾讯"
 ---
 # xPU-IO
 
-xPU-IO 是承载 [[community/xPU-IO/Tutti/Tutti|Tutti]] 的 GitHub organization。当前公开信息足以确认它是 Tutti 的仓库归属与技术社区载体，但不足以把它升级成公司实体，也不足以推断正式公司治理关系。
+xPU-IO 官方网站明确说明该开源社区由腾讯 DCPD 发起，面向 AI 加速器直通存储；承载 Tutti 和 Phoenix。研究团队与厦门大学 NICE Lab、上海交大等存在论文合作关系，不能据此推定公司所有权或正式维护者名单。
 
 ## 当前图谱定位
 
+- [[community/xPU-IO/Phoenix/Phoenix|Phoenix]]：通用 accelerator direct storage I/O；LMCache GDS 后端和 vLLM 权重加载适配。
+- [[company/腾讯/腾讯|腾讯]]：DCPD 官方发起关系，不等同于所有权或独占治理。
+
 - [[community/xPU-IO/Tutti/Tutti|Tutti]]：GPU-centric、SSD-backed KV cache storage 项目。
 - [[university/厦门大学/Shi Qiu|Shi Qiu]]：Tutti 论文作者、活跃贡献者与 README 公布的社区联系入口。
-- 组织层面只记录公开仓库归属，不因为贡献者邮箱、论文 affiliation 或硬件适配自动推断公司所有权。
+- 组织层面记录官方发起关系及公开仓库归属，不因为贡献者邮箱、论文 affiliation 或硬件适配自动推断公司所有权。
 
 ## Sources
+- https://xpu-io.com/
+- https://github.com/xPU-IO/Phoenix
+- https://blog.lmcache.ai/en/2026/11/09/lmcache-xpu-io-lmcache-meets-gpu-direct-storage/
 - https://github.com/xPU-IO
 - https://github.com/xPU-IO/Tutti
 
