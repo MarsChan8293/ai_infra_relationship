@@ -8,11 +8,11 @@ public_email: zhangyiming@cs.sjtu.edu.cn
 schools:
   - "上海交通大学"
   - "厦门大学"
-projects: [Tutti, GeminiFS]
+projects: [Tutti, GeminiFS, Phoenix]
 areas: [storage-systems, operating-systems, networking, ai-systems, gpu-storage, kv-cache]
-roles: [Distinguished Professor, Tutti Paper Author, GeminiFS Paper Author]
+roles: [Distinguished Professor, Tutti Paper Author, GeminiFS Paper Author, Phoenix Paper Author]
 confidence: verified
-last_verified: "2026-09"
+last_verified: "2026-12"
 relations:
   - '{"target":"university/厦门大学/Shi Qiu","type":["student","paper-coauthor","research-collaboration"],"project":"Tutti / GeminiFS","confidence":"high","evidence":["https://www.qiushi.host/","https://www.cs.sjtu.edu.cn/jiaoshiml/zhangyiming.html","https://www.usenix.org/conference/fast25/presentation/qiu","https://arxiv.org/abs/2605.03375"]}'
 ---
@@ -21,6 +21,8 @@ relations:
 张一鸣是上海交通大学计算机学院特聘教授，研究方向覆盖 operating systems、networking、storage systems 与 AI systems。上海交通大学官方教师页显示其自 2024 年 11 月起在上海交大任职；此前曾任厦门大学信息学院教授，并持续与 NICE Lab 研究网络保持联系。
 
 ## GPU Storage / AI Infra 关系
+
+- [[community/xPU-IO/Phoenix/Phoenix|Phoenix]]：SC 2025 论文末位作者，与 Shi Qiu 等延续 GPU storage 研究合作。
 
 - [[university/厦门大学/GeminiFS|GeminiFS]]：FAST 2025 作者；上海交大官方页面将其列为 corresponding author。
 - [[community/xPU-IO/Tutti/Tutti|Tutti]]：2026 论文作者，与 GeminiFS 形成连续的 GPU-centric storage → SSD-backed KV cache 研究路线。
@@ -35,6 +37,7 @@ FAST 2025 的 GeminiFS 页面仍显示 Xiamen University / Shanghai Jiao Tong Un
 - [[university/厦门大学/厦门大学|厦门大学]]：已存在可核验的教育、任职或访问研究关联；具体阶段以正文与 Sources 为准。
 
 ## Sources
+- https://github.com/xPU-IO/Phoenix
 - https://www.cs.sjtu.edu.cn/jiaoshiml/zhangyiming.html
 - https://www.cs.sjtu.edu.cn/en/jiaoshiml/zhangyiming.html
 - https://www.usenix.org/conference/fast25/presentation/qiu
