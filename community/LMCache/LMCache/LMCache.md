@@ -121,6 +121,7 @@ Ascend 路线已经从 roadmap 进入 upstream implementation：
 因此当前最合理的图谱语义是 **active upstream integration**，而不是“规划中”或“已全部成熟”。
 
 ## Storage / 数据路径关系
+- **[[community/xPU-IO/Phoenix/Phoenix|Phoenix]]**：官方 GDS 后端，Phoenix README 记录 2026-08-27 合入 upstream，LMCache 2026-11-09 博客描述实验与 GPU direct storage 路径；仅确认该后端与已验证硬件，不自动推断昇腾支持或共同治理。
 - **Mooncake Store**：LMCache 有 MooncakeStore L2 adapter、storage connector、lookup client；Baolong Mao / Chunxiao Zheng 在这些路径有明确 CODEOWNERS。这里表示 LMCache 侧技术集成，不等价于二人是 Mooncake maintainer。
 - **Valkey / Redis / S3 / filesystem / native L2**：形成越来越清晰的 L2 adapter 层；Zhengfei He 直接推进 Valkey standalone / cluster adapter。
 - **Device-DAX / CXL**：Dongjoo Seo 持续推进 DAX hotplug、DAX L2 batching 等路线。#4338 曾验证 coordinator-owned shared Device-DAX L1 与 SGLang → vLLM 跨节点 KV sharing，但该 PR 已于 2026-09-14 closed、未合入，因此只保留为实验性证据，不标记为当前稳定能力。
@@ -145,6 +146,8 @@ LMCache 当前已明显从 CUDA-only 向多平台展开：
 4. CacheBlend / sparse prefetch 与 SGLang SparDA 等更细粒度 KV reuse 路线。
 
 ## Sources
+- https://blog.lmcache.ai/en/2026/11/09/lmcache-xpu-io-lmcache-meets-gpu-direct-storage/
+- https://github.com/xPU-IO/Phoenix
 - https://github.com/LMCache/LMCache
 - https://github.com/LMCache/LMCache/blob/dev/MAINTAINERS.md
 - https://github.com/LMCache/LMCache/blob/dev/.github/CODEOWNERS
