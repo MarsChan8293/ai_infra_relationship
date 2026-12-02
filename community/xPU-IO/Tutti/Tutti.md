@@ -19,7 +19,7 @@ people:
   - "university/厦门大学/Shi Qiu"
   - "university/上海交通大学/张一鸣 Yiming Zhang"
 governance: xPU-IO hosted project; public formal maintainer roster not yet specified
-last_verified: "2026-09"
+last_verified: "2026-12"
 linked_companies: []
 code_availability: public
 ---
@@ -34,6 +34,8 @@ Tutti 是面向长上下文 LLM serving 的 GPU-centric、SSD-backed KV cache ob
 仓库当前实现包括 GPU io_uring、GPU-resident / host-pinned metadata cache、multi-device striping、`snvme` kernel module、vendor-neutral `cuda_like` abstraction，以及 [[community/vllm-project/vLLM/vLLM|vLLM]] KV connector。
 
 ## 技术血缘
+
+- [[community/xPU-IO/Phoenix/Phoenix|Phoenix]]：xPU-IO 同组织的互补项目，采用 host-driven direct DMA，而 Tutti 由 GPU 驱动 NVMe I/O。两篇论文共同作者 Jianqin Yan、Shi Qiu、Yifan Hu、Hao Chen、Yiming Zhang；不推断直接代码依赖。Phoenix 与 LMCache 的实际后端集成不改变 Tutti 与 LMCache 的原有 benchmark 关系。
 
 - [[university/厦门大学/GeminiFS|GeminiFS]]：官方 GeminiFS 仓库已标记 deprecated，并明确指向 Tutti，说明 Tutti 基于 GeminiFS 的 GPU-centric storage 思路继续演进。
 - [[community/LMCache/LMCache/LMCache|LMCache]]：论文主要 benchmark / alternative-system 对象，不写成 collaboration。
@@ -50,6 +52,8 @@ Tutti 是面向长上下文 LLM serving 的 GPU-centric、SSD-backed KV cache ob
 Tutti PR #11 / 对应 merge commit 由 `ljye2023` 提交，公开提交邮箱为 `Lijing.Ye@metax-tech.com`，内容包括 MACA profile、libnvm compatibility 与 SNVMe P2P backend 适配。这只能证明明确的 MetaX/MACA 工程贡献，不自动推出 MetaX 对 Tutti 的项目所有权或治理权。
 
 ## Sources
+- https://github.com/xPU-IO/Phoenix
+- https://xpu-io.com/
 - https://arxiv.org/abs/2605.03375
 - https://github.com/xPU-IO/Tutti
 - https://github.com/xPU-IO/Tutti/commit/8ffd81f294b85dadc80e40aa04a58b56d010bec7
