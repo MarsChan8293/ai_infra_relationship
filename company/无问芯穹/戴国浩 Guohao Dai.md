@@ -7,6 +7,7 @@ current_affiliations: ["无问芯穹"]
 schools:
   - "上海交通大学"
   - "清华大学"
+projects: [EngineTailor]
 roles: [Co-Founder, Chief Scientist]
 linked_companies:
   - "company/无问芯穹/无问芯穹"
@@ -34,7 +35,12 @@ relations:
 ## 学校关联
 - [[university/上海交通大学/上海交通大学|上海交通大学]]：已存在可核验的教育、任职或访问研究关联；具体阶段以正文与 Sources 为准。
 
+## EngineTailor
+
+[[community/qhy991/EngineTailor/EngineTailor|EngineTailor]]（DAI 2026，arXiv:2611.37129 v1）共同作者，论文署名机构为 Shanghai Jiao Tong University。仅新增公开论文项目关系，不推断项目治理或改变现有公司任职。
+
 ## Sources
+- https://arxiv.org/html/2611.37129v1
 - https://www.sii.edu.cn/2026/0529/c94a1051/page.htm
 - https://www.infinigence-ai.com/about-us.html
 - https://www.qimingvc.com/cn/node/7623

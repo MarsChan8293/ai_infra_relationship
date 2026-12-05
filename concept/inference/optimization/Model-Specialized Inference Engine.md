@@ -19,7 +19,8 @@ projects:
   - "Kern"
   - "MetaInfer"
   - "VibeSys"
-last_verified: "2026-11"
+  - "EngineTailor"
+last_verified: "2026-12"
 ---
 
 # Model-Specialized Inference Engine
@@ -35,6 +36,7 @@ last_verified: "2026-11"
 | Build-time model preparation | [[community/NVIDIA/Flare/Flare|Flare / Hyperflare]] | Ignition 准备的模型专用 Core，由通用 Helios 服务 | 否 |
 | Declarative execution package | [[community/pegainfer-project/kern/kern|Kern]] | Manifest + 设备 Kernel + 权重，Runtime 按声明执行 | 提供 Agent 友好的验证/优化工具 |
 | Agent inference-framework generation | [[community/MetaInfer/MetaInfer|MetaInfer]] | 根据约束生成专用 Framework / Server 代码 | 是，含 agent 任务和评估 |
+| Target-scoped governed engine evolution | [[community/qhy991/EngineTailor/EngineTailor|EngineTailor]] | 最小完整目标引擎、受保护验收与可复用 recipes | 是，依赖先验正确 baseline/gate |
 | Agent bespoke system synthesis | [[community/uw-syfi/vibesys/VibeSys|VibeSys / VibeServe]] | 从既有代码或从零构建完整 Serving Stack | 是，含跨轮优化与独立 Judge |
 
 ## 共同的工程边界
@@ -43,13 +45,16 @@ last_verified: "2026-11"
 - 将专用计算与通用服务能力分离：Kernel/执行图/状态布局 vs 调度/请求接口/缓存生命周期。
 - 不论何种代码生成方法，都需要独立的正确性、显存、性能与尾延迟验证；声称加速必须列出可复现实测基线。
 - GPU 与 Ascend 的实现差异不仅在 Kernel 语言，还包括 Graph、Collectives、内存可见性与 Backend 生命周期。不能把 CUDA 运行结果视作已有 NPU 支持。
-- 仅 VibeSys/MetaInfer/Kern 具备不同程度的 Agent 优化协同；**Flare 自身是重要的专用引擎架构对照，不应被标记为完整 RSI Harness**。
+- VibeSys/MetaInfer/Kern/EngineTailor 具备不同程度的 Agent 优化协同；**Flare 自身是重要的专用引擎架构对照，不应被标记为完整 RSI Harness**。
 
 ## 对 AI Infra 平台的借鉴
 
-可参考 Flare 的 Build/Serve 边界、Kern 的类型化 Manifest、MetaInfer 的任务化代码生成、VibeSys 的假设驱动进化和独立 Judge，设计统一的 Model-Hardware-Engine Spec + Evaluator。这里属于建议组合，**不是四个上游项目已经实现的互操作集成**。
+可参考 Flare 的 Build/Serve 边界、Kern 的类型化 Manifest、MetaInfer 的任务化代码生成、VibeSys 的假设驱动进化和独立 Judge，设计统一的 Model-Hardware-Engine Spec + Evaluator。这里属于建议组合，**不是这些上游项目已经实现的互操作集成**。
 
 ## Sources
+
+- https://github.com/qhy991/EngineTailor
+- https://arxiv.org/html/2611.37129v1
 
 - https://github.com/NVIDIA/hyperflare-inference
 - https://github.com/pegainfer-project/kern

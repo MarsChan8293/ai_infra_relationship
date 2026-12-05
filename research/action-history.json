@@ -18822,6 +18822,40 @@
         "rejected_claims": 0
       },
       "note": "Catalyst official research pages directly list all three projects; canonical project nodes were added without inferring individual governance."
+    },
+    {
+      "run_id": "2026-12-05-expand-enginetailor",
+      "attempted_at": "2026-12-05",
+      "action_id": "community/qhy991/EngineTailor/EngineTailor::related_projects",
+      "action_key": "project:related_projects:project+community+person",
+      "operator": "expand",
+      "status": "partial",
+      "source_name": "EngineTailor",
+      "resolved_dimensions": [
+        "EngineTailor canonical project",
+        "ApxInf canonical project",
+        "Humanize optional executor",
+        "CUTLASS headers",
+        "NOTICE code provenance",
+        "seven paper authors",
+        "two existing concepts",
+        "ApxInf Metal transfer"
+      ],
+      "unresolved_dimensions": [
+        "formal maintainer roster",
+        "AKW/KerSor/KernelEval source availability",
+        "upstream ApxInf patch promotion",
+        "Ascend and distributed serving support"
+      ],
+      "outcome": {
+        "new_nodes": 7,
+        "new_edges": 13,
+        "evidence_upgraded": 2,
+        "verified_claims": 13,
+        "rejected_claims": 0
+      },
+      "note": "Seven new nodes: two projects and five paper-author people. Reused Yu Wang and Guohao Dai; counted nine person-project assertions, two concept-project assertions and two explicit integrations; hardware/affiliation/provenance prose not counted as typed edges. Do not infer corporate ownership or runtime integration from code derivation.",
+      "retry_after_days": 30
     }
   ]
 }

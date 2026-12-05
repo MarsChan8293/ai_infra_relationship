@@ -30,7 +30,8 @@ projects:
   - "SEIS"
   - "msModeling"
   - "xLLM Workflow"
-last_verified: "2026-11"
+  - "EngineTailor"
+last_verified: "2026-12"
 ---
 
 # Agentic Inference Optimization
@@ -114,7 +115,12 @@ Agentic Inference Optimization 的搜索空间可以覆盖多个层级：
 - **Hierarchical optimization**：先定位 framework / communication / scheduler / kernel 哪一层是瓶颈，再进入对应 optimizer。
 - **Hardware-aware but interface-stable**：上层保留统一 TaskSpec / Evaluator，底层由 NVIDIA / Ascend adapter 提供 profiler、compiler 与 benchmark 能力。
 
+[[community/qhy991/EngineTailor/EngineTailor|EngineTailor]] 以 target-scoped minimal complete engine 为优化对象，隔离 Agent 提案与受保护的独立验收，跨 target 复用条件化 recipes，重新 qualification；直接支持 Humanize flow。
+
 ## Sources
+
+- https://github.com/qhy991/EngineTailor
+- https://arxiv.org/html/2611.37129v1
 
 - https://github.com/MetaInfer/MetaInfer
 - https://github.com/pegainfer-project/kern

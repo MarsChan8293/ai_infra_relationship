@@ -6,6 +6,7 @@ aliases: [汪玉, Yu Wang]
 current_affiliations: ["Tsinghua University","Infinigence AI"]
 schools:
   - "清华大学"
+projects: [EngineTailor]
 roles: [Professor, Initiator]
 linked_companies:
   - "company/无问芯穹/无问芯穹"
@@ -28,7 +29,12 @@ relations:
 - [[company/无问芯穹/戴国浩 Guohao Dai|戴国浩（Guohao Dai）]]：**清华研究/指导网络 + 无问芯穹联合创始团队**。戴国浩本科、博士及博士后阶段长期处于清华电子系 AI systems 研究网络，并于 2023 参与创立无问芯穹。
 - [[company/无问芯穹/李伯勋 Boxun Li|李伯勋（Boxun Li）]]：**清华指导/研究网络 + 产业化协作**。李伯勋出自清华电子系，当前在无问芯穹负责 CTO / 技术研发。
 
+## EngineTailor
+
+[[community/qhy991/EngineTailor/EngineTailor|EngineTailor]]（DAI 2026，arXiv:2611.37129 v1）共同作者，论文署名机构为 Tsinghua University。仅新增公开论文项目关系，不推断项目治理或改变现有公司任职。
+
 ## Sources
+- https://arxiv.org/html/2611.37129v1
 - https://www.tsinghua.edu.cn/info/1182/110541.htm
 - https://www.tsinghua.edu.cn/info/1182/119968.htm
 - https://www.infinigence-ai.com/about-us.html
