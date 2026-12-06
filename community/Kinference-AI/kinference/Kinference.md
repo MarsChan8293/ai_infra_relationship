@@ -38,7 +38,7 @@ https://github.com/Kinference-AI/kinference
 ## 主要维护者 / 组织
 
 - **Buoyant, Inc.**：README 著作权与发起组织可核验；项目代码托管在 GitHub `Kinference-AI` 组织下。未据此推断个人维护者身份或其他企业关联。
-- 配套网关样例：[Buoyant Gateway](https://github.com/BuoyantIO/gateway)。
+- 配套网关样例：[[community/BuoyantIO/gateway/Buoyant Gateway|Buoyant Gateway]]。
 
 ## 核心实现
 
