@@ -27,7 +27,8 @@ projects:
   - "YuanRong DataSystem"
   - "Splash"
   - "vLLM-Ascend"
-last_verified: 2026-10
+  - "MFlashKV"
+last_verified: 2026-12
 ---
 
 # Tiered KV Cache
@@ -62,8 +63,11 @@ Tiered KV Cache 把 GPU/NPU HBM、CPU DRAM、SSD/NVMe 和远端 KV store 等不�
 
 [[community/vllm-project/vLLM/vLLM|vLLM]] 提供 tiering/offloading 配置；[[community/sgl-project/SGLang/SGLang|SGLang]] HiCache 提供本地 + 外部层；[[community/xPU-IO/Tutti/Tutti|Tutti]] 强化 SSD tier；[[community/openEuler/openYuanRong/YuanRong DataSystem|YuanRong DataSystem]] 组织 HBM/DRAM/SSD pooled cache；[[community/incoai/Splash/Splash|Splash]] 提供 SSD 下沉；[[community/vllm-project/vLLM-Ascend/vLLM-Ascend|vLLM-Ascend]] 可通过 KV Pool backend 使用外部层。
 
+[[community/MiniMax-AI/MFlashKV/MFlashKV|MFlashKV]]：MFlashKV 是 HBM 热 KV/索引与 SSD 冷 KV 体系的数据面；完整 tiering 策略属于 M4/上层运行时。
+
 ## Sources
 
 - https://docs.lmcache.ai/kv_cache/cpu_ram.html
 - https://kvcache-ai.github.io/Mooncake/
 - https://docs.vllm.ai/en/latest/features/kv_offloading_usage/
+- https://github.com/MiniMax-AI/MFlashKV

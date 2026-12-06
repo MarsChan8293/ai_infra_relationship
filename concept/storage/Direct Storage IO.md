@@ -18,6 +18,7 @@ projects:
   - Tutti
   - NIXL
   - Mooncake
+  - "MFlashKV"
 last_verified: 2026-12
 ---
 
@@ -54,6 +55,8 @@ Direct Storage I/O 让 accelerator memory 与 SSD/storage backend 之间尽量�
 
 [[community/xPU-IO/Tutti/Tutti|Tutti]] 把 NVMe I/O 的关键控制和数据路径下沉到 GPU；[[community/ai-dynamo/NIXL/NIXL|NIXL]] 为 GPU/CPU/storage backend 提供统一 transfer abstraction，并支持 GPUDirect Storage 类路径；[[community/kvcache-ai/Mooncake/Mooncake|Mooncake]] 在 Transfer Engine / Store 中支持异构 data movement 与 storage direct path。
 
+[[community/MiniMax-AI/MFlashKV/MFlashKV|MFlashKV]]：MFlashKV 由 GPU Warp / NPU AIV 发起 NVMe I/O；公开 DRAM-backed target 仍可能经过 DRAM，不能将 device initiation 等同于端到端零拷贝。
+
 ## Sources
 
 - https://github.com/xPU-IO/Phoenix
@@ -61,3 +64,4 @@ Direct Storage I/O 让 accelerator memory 与 SSD/storage backend 之间尽量�
 - https://github.com/xPU-IO/Tutti
 - https://github.com/ai-dynamo/nixl
 - https://github.com/kvcache-ai/Mooncake
+- https://github.com/MiniMax-AI/MFlashKV

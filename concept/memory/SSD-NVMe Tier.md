@@ -32,7 +32,8 @@ projects:
   - "3FS"
   - "Edge0"
   - "Splash"
-last_verified: 2026-10
+  - "MFlashKV"
+last_verified: 2026-12
 ---
 
 # SSD/NVMe Tier
@@ -75,6 +76,8 @@ SSD 带宽和延迟远低于 HBM/DRAM，因此并不是“容量越大越好”�
 
 [[community/xPU-IO/Tutti/Tutti|Tutti]] 专门优化 SSD-backed KV I/O；[[community/novitalabs/pegaflow/pegaflow|PegaFlow]] 提供 host + SSD + remote RDMA 层；[[community/incoai/Splash/Splash|Splash]] 可把 KV/GDN state 下沉到 SSD。
 
+[[community/MiniMax-AI/MFlashKV/MFlashKV|MFlashKV]]：MFlashKV 使 NVMe 参与当前 Decode 的稀疏 KV 读取；其 raw block engine 由上层负责映射与生命周期。
+
 ## Sources
 
 - https://gitcode.com/Ascend/memcache
@@ -82,3 +85,4 @@ SSD 带宽和延迟远低于 HBM/DRAM，因此并不是“容量越大越好”�
 - https://github.com/kvcache-ai/Mooncake
 - https://github.com/taco-project/FlexKV
 - https://github.com/openyuanrong/datasystem
+- https://github.com/MiniMax-AI/MFlashKV

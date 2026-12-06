@@ -21,7 +21,8 @@ projects:
   - "LMCache"
   - "FlexKV"
   - "Splash"
-last_verified: 2026-10
+  - "MFlashKV"
+last_verified: 2026-12
 ---
 
 # SSD-Backed KV Cache
@@ -55,8 +56,11 @@ SSD-Backed KV Cache 把一部分 KV Cache 放在 SSD/NVMe 上，在需要时预�
 
 [[community/LMCache/LMCache/LMCache|LMCache]] 提供 disk/filesystem 等后端；[[community/taco-project/FlexKV/FlexKV|FlexKV]] 包含 local SSD tier；[[community/incoai/Splash/Splash|Splash]] 支持将 KV/GDN state 下沉到 SSD。
 
+[[community/MiniMax-AI/MFlashKV/MFlashKV|MFlashKV]]：MFlashKV 提供 Decode 期间按需读取 SSD KV 的 4 KiB I/O 数据面，与 MSA2 lookahead 配合；不自带完整 KV object 管理。
+
 ## Sources
 
 - https://github.com/xPU-IO/Tutti
 - https://gitcode.com/Ascend/memcache
 - https://www.usenix.org/conference/fast25/presentation/qin
+- https://github.com/MiniMax-AI/MFlashKV

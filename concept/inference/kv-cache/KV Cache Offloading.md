@@ -26,7 +26,8 @@ projects:
   - "PegaFlow"
   - "Splash"
   - "vLLM-Ascend"
-last_verified: 2026-10
+  - "MFlashKV"
+last_verified: 2026-12
 ---
 
 # KV Cache Offloading
@@ -62,8 +63,11 @@ Offloading 增加可用容量，但慢层延迟可能直接进入 TTFT 或调度
 
 [[community/kvcache-ai/Mooncake/Mooncake|Mooncake]]、[[community/Ascend/MemCache/MemCache|MemCache]]、[[community/taco-project/FlexKV/FlexKV|FlexKV]] 和 [[community/novitalabs/pegaflow/pegaflow|PegaFlow]] 都提供多层或外部 KV 存储路径；[[community/xPU-IO/Tutti/Tutti|Tutti]] 专注 GPU-centric SSD-backed KV；[[community/incoai/Splash/Splash|Splash]] 可把 KV/GDN state 下沉到 SSD；[[community/vllm-project/vLLM-Ascend/vLLM-Ascend|vLLM-Ascend]] 通过 KV Pool / external storage backend 接入 Ascend 场景。
 
+[[community/MiniMax-AI/MFlashKV/MFlashKV|MFlashKV]]：MFlashKV 为 SSD offload 提供设备发起的按需读写；热冷策略及状态恢复由模型与推理运行时负责。
+
 ## Sources
 
 - https://docs.lmcache.ai/getting_started/quickstart/offload_kv_cache.html
 - https://docs.lmcache.ai/
 - https://docs.vllm.ai/en/latest/features/kv_offloading_usage/
+- https://github.com/MiniMax-AI/MFlashKV
