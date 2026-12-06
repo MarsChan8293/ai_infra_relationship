@@ -1,12 +1,12 @@
 {
   "status": "pass",
   "summary": {
-    "concepts": 78,
-    "concepts_with_projects": 78,
+    "concepts": 79,
+    "concepts_with_projects": 79,
     "concepts_without_projects": 0,
-    "project_like_nodes": 241,
-    "projects_with_concepts": 111,
-    "concept_project_assertions": 416,
+    "project_like_nodes": 286,
+    "projects_with_concepts": 128,
+    "concept_project_assertions": 454,
     "unresolved_project_refs": 0,
     "reverse_link_mismatches": 0
   },
@@ -30,7 +30,7 @@
     "memory-hierarchy": 4,
     "memory-pooling": 2,
     "memory-topology": 1,
-    "optimization": 3,
+    "optimization": 4,
     "parallelism": 7,
     "quantization": 5,
     "reliability": 1,
@@ -57,7 +57,7 @@
     "memory-hierarchy": 4,
     "memory-pooling": 2,
     "memory-topology": 1,
-    "optimization": 3,
+    "optimization": 4,
     "parallelism": 7,
     "quantization": 5,
     "reliability": 1,
@@ -530,6 +530,19 @@
       "count": 5
     },
     {
+      "id": "community/MiniMax-AI/MFlashKV/MFlashKV",
+      "name": "MFlashKV",
+      "layer": "kv-cache",
+      "concepts": [
+        "concept/inference/kv-cache/KV Cache Offloading",
+        "concept/inference/kv-cache/Tiered KV Cache",
+        "concept/memory/SSD-NVMe Tier",
+        "concept/storage/Direct Storage IO",
+        "concept/storage/SSD-Backed KV Cache"
+      ],
+      "count": 5
+    },
+    {
       "id": "community/ai-dynamo/NIXL/NIXL",
       "name": "NIXL",
       "layer": "communication",
@@ -630,6 +643,30 @@
       "count": 4
     },
     {
+      "id": "community/deepseek-ai/DeepInfer/DeepInfer",
+      "name": "DeepInfer",
+      "layer": "inference-engine",
+      "concepts": [
+        "concept/inference/decoding/Speculative Decoding",
+        "concept/inference/parallelism/Context Parallelism",
+        "concept/inference/parallelism/Data Parallelism",
+        "concept/inference/parallelism/Expert Parallelism"
+      ],
+      "count": 4
+    },
+    {
+      "id": "community/mit-han-lab/Evolving Infra/Evolving Infra",
+      "name": "Evolving Infra",
+      "layer": "distributed-serving",
+      "concepts": [
+        "concept/inference/kv-cache/KV Cache Management",
+        "concept/inference/scheduling/Inference Scheduling",
+        "concept/inference/scheduling/KV-Aware Routing",
+        "concept/inference/serving/P-D Disaggregation"
+      ],
+      "count": 4
+    },
+    {
       "id": "community/deepseek-ai/DeepSeek-Infra/FlashMLA",
       "name": "FlashMLA",
       "layer": "runtime",
@@ -701,6 +738,17 @@
       "count": 3
     },
     {
+      "id": "community/UC Berkeley/EAT/EAT",
+      "name": "EAT",
+      "layer": "optimization",
+      "concepts": [
+        "concept/inference/agent/Agent Harness",
+        "concept/inference/optimization/Agentic Inference Optimization",
+        "concept/kernel/optimization/Agentic Kernel Optimization"
+      ],
+      "count": 3
+    },
+    {
       "id": "community/flagos-ai/FlagCX/FlagCX",
       "name": "FlagCX",
       "layer": "communication",
@@ -734,6 +782,28 @@
       "count": 3
     },
     {
+      "id": "community/InferMatrixLab/InferRSI/InferRSI",
+      "name": "InferRSI",
+      "layer": "optimization",
+      "concepts": [
+        "concept/inference/agent/Agent Harness",
+        "concept/inference/agent/Agent Skill",
+        "concept/inference/optimization/Agentic Inference Optimization"
+      ],
+      "count": 3
+    },
+    {
+      "id": "community/Kinference-AI/kinference/Kinference",
+      "name": "Kinference",
+      "layer": "gateway",
+      "concepts": [
+        "concept/inference/scheduling/KV-Aware Routing",
+        "concept/inference/scheduling/Load-Aware Routing",
+        "concept/inference/scheduling/Request Routing"
+      ],
+      "count": 3
+    },
+    {
       "id": "community/kserve/KServe/KServe",
       "name": "KServe",
       "layer": "distributed-serving",
@@ -763,6 +833,17 @@
         "concept/quantization/KV Cache Quantization",
         "concept/quantization/Quantization",
         "concept/quantization/Weight-Only Quantization"
+      ],
+      "count": 3
+    },
+    {
+      "id": "community/MetaInfer/MetaInfer",
+      "name": "MetaInfer",
+      "layer": "optimization",
+      "concepts": [
+        "concept/inference/optimization/Agentic Inference Optimization",
+        "concept/inference/optimization/Model-Specialized Inference Engine",
+        "concept/kernel/optimization/Agentic Kernel Optimization"
       ],
       "count": 3
     },
@@ -829,6 +910,16 @@
       "count": 2
     },
     {
+      "id": "community/qhy991/EngineTailor/EngineTailor",
+      "name": "EngineTailor",
+      "layer": "optimization",
+      "concepts": [
+        "concept/inference/optimization/Agentic Inference Optimization",
+        "concept/inference/optimization/Model-Specialized Inference Engine"
+      ],
+      "count": 2
+    },
+    {
       "id": "community/Dao-AILab/FlashAttention/FlashAttention",
       "name": "FlashAttention",
       "layer": "runtime",
@@ -889,6 +980,16 @@
       "count": 2
     },
     {
+      "id": "community/pegainfer-project/kern/kern",
+      "name": "Kern",
+      "layer": "inference-engine",
+      "concepts": [
+        "concept/inference/optimization/Agentic Inference Optimization",
+        "concept/inference/optimization/Model-Specialized Inference Engine"
+      ],
+      "count": 2
+    },
+    {
       "id": "community/kvcache-ai/KTransformers/KTransformers",
       "name": "KTransformers",
       "layer": "inference-engine",
@@ -915,16 +1016,6 @@
       "concepts": [
         "concept/inference/decoding/Self-Speculative Decoding",
         "concept/inference/decoding/Speculative Decoding"
-      ],
-      "count": 2
-    },
-    {
-      "id": "community/MetaInfer/MetaInfer",
-      "name": "MetaInfer",
-      "layer": "optimization",
-      "concepts": [
-        "concept/inference/optimization/Agentic Inference Optimization",
-        "concept/kernel/optimization/Agentic Kernel Optimization"
       ],
       "count": 2
     },
@@ -1019,12 +1110,32 @@
       "count": 2
     },
     {
+      "id": "community/uw-syfi/vibesys/VibeSys",
+      "name": "VibeSys",
+      "layer": "optimization",
+      "concepts": [
+        "concept/inference/optimization/Agentic Inference Optimization",
+        "concept/inference/optimization/Model-Specialized Inference Engine"
+      ],
+      "count": 2
+    },
+    {
       "id": "community/vllm-project/production-stack/vLLM Production Stack",
       "name": "vLLM Production Stack",
       "layer": "distributed-serving",
       "concepts": [
         "concept/inference/scheduling/Inference Scheduling",
         "concept/inference/scheduling/Request Routing"
+      ],
+      "count": 2
+    },
+    {
+      "id": "community/xLLM-AI/xllm-workflow/xLLM Workflow",
+      "name": "xLLM Workflow",
+      "layer": "optimization",
+      "concepts": [
+        "concept/inference/agent/Agent Skill",
+        "concept/inference/optimization/Agentic Inference Optimization"
       ],
       "count": 2
     },
@@ -1227,6 +1338,24 @@
       "count": 1
     },
     {
+      "id": "community/NVIDIA/Flare/Flare",
+      "name": "Flare",
+      "layer": "inference-engine",
+      "concepts": [
+        "concept/inference/optimization/Model-Specialized Inference Engine"
+      ],
+      "count": 1
+    },
+    {
+      "id": "community/OpenBMB/ForgeKernel/ForgeKernel",
+      "name": "ForgeKernel",
+      "layer": "optimization",
+      "concepts": [
+        "concept/kernel/optimization/Agentic Kernel Optimization"
+      ],
+      "count": 1
+    },
+    {
       "id": "community/humanfia/humanize/Humanize",
       "name": "Humanize",
       "layer": "runtime",
@@ -1308,11 +1437,29 @@
       "count": 1
     },
     {
+      "id": "community/mindie-agent/mindie-agent/MindIE Agent",
+      "name": "MindIE Agent",
+      "layer": "optimization",
+      "concepts": [
+        "concept/inference/agent/Agent Skill"
+      ],
+      "count": 1
+    },
+    {
       "id": "university/Carnegie Mellon University/Catalyst Group/Mirage Persistent Kernel",
       "name": "Mirage Persistent Kernel",
       "layer": "compiler",
       "concepts": [
         "concept/compiler/Kernel Compiler Pipeline"
+      ],
+      "count": 1
+    },
+    {
+      "id": "community/Ascend/msmodeling/msModeling",
+      "name": "msModeling",
+      "layer": "optimization",
+      "concepts": [
+        "concept/inference/optimization/Agentic Inference Optimization"
       ],
       "count": 1
     },
@@ -1326,8 +1473,35 @@
       "count": 1
     },
     {
+      "id": "community/xPU-IO/Phoenix/Phoenix",
+      "name": "Phoenix",
+      "layer": "storage",
+      "concepts": [
+        "concept/storage/Direct Storage IO"
+      ],
+      "count": 1
+    },
+    {
       "id": "community/yzygitzh/RoofLang/RoofLang",
       "name": "RoofLang",
+      "layer": "optimization",
+      "concepts": [
+        "concept/inference/optimization/Agentic Inference Optimization"
+      ],
+      "count": 1
+    },
+    {
+      "id": "community/OpenRSI-Foundation/RSI-Harness/RSI-Harness",
+      "name": "RSI-Harness",
+      "layer": "optimization",
+      "concepts": [
+        "concept/inference/agent/Agent Harness"
+      ],
+      "count": 1
+    },
+    {
+      "id": "community/smth-fun/SEIS/SEIS",
+      "name": "SEIS",
       "layer": "optimization",
       "concepts": [
         "concept/inference/optimization/Agentic Inference Optimization"

@@ -2,6 +2,10 @@
 type: project
 name: VibeSys
 aliases: ["VibeServe"]
+linked_people: []
+linked_concepts:
+  - "concept/inference/optimization/Agentic Inference Optimization"
+  - "concept/inference/optimization/Model-Specialized Inference Engine"
 layer: optimization
 status: active
 maturity: research-prototype
@@ -24,10 +28,8 @@ hardware:
 integrations: []
 companies: []
 company_relation: community-led
-linked_concepts:
-  - "concept/inference/optimization/Agentic Inference Optimization"
-  - "concept/inference/optimization/Model-Specialized Inference Engine"
 last_verified: "2026-11"
+linked_companies: []
 ---
 
 # VibeSys
@@ -68,3 +70,13 @@ last_verified: "2026-11"
 - https://syfi.cs.washington.edu/blog/2026-05-12-introducing-vibeserve/
 - https://syfi.cs.washington.edu/blog/2026-10-08-qwen35-mi300a/
 - https://syfi.cs.washington.edu/blog/2026-11-04-vibesys-trainium/
+
+<!-- BEGIN AUTO PROJECT CONCEPTS -->
+## 关联概念（自动汇总）
+
+以下概念由 canonical Concept 节点的 `projects:` 反向汇总。它表示该 Concept 页面已有直接公开证据将本项目列为实现/支持者；本区块是派生视图，不应手工维护，也不会从 `areas` 或关键词自动推断。
+
+- [[concept/inference/optimization/Agentic Inference Optimization|Agentic Inference Optimization]]
+- [[concept/inference/optimization/Model-Specialized Inference Engine|Model-Specialized Inference Engine]]
+
+<!-- END AUTO PROJECT CONCEPTS -->

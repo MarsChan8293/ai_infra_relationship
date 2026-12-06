@@ -1,6 +1,7 @@
 ---
 type: project
 name: "ShinkaEvolve"
+linked_people: []
 layer: optimization
 status: active
 maturity: research-prototype
@@ -14,6 +15,7 @@ areas:
   - candidate-archive
   - parallel-evaluation
 last_verified: "2026-11"
+linked_companies: []
 ---
 
 # ShinkaEvolve

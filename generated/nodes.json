@@ -509,6 +509,14 @@
         "Ray",
         "LMSYS"
       ],
+      "linked_companies": [
+        "company/Anyscale/Anyscale",
+        "company/Databricks/Databricks",
+        "company/Inferact/Inferact"
+      ],
+      "projects": [
+        "EAT"
+      ],
       "roles": [
         "Professor",
         "Sky Lab Director",
@@ -517,11 +525,6 @@
         "Inferact Founding Member",
         "LMSYS Advisor"
       ],
-      "linked_companies": [
-        "company/Anyscale/Anyscale",
-        "company/Databricks/Databricks",
-        "company/Inferact/Inferact"
-      ],
       "areas": [
         "llm-inference",
         "distributed-systems",
@@ -529,7 +532,7 @@
         "ai-systems",
         "agent-systems"
       ],
-      "last_verified": "2026-09",
+      "last_verified": "2026-11",
       "relations": [
         "{\"target\":\"company/Inferact/Woosuk Kwon\",\"type\":[\"student\",\"research-collaboration\"],\"end\":\"2025\",\"confidence\":\"high\",\"evidence\":[\"https://www2.eecs.berkeley.edu/Pubs/Dissertations/Faculty/stoica.html\",\"https://www2.eecs.berkeley.edu/Pubs/TechRpts/2025/EECS-2025-194.html\"]}",
         "{\"target\":\"community/vllm-project/vLLM/李卓翰 Zhuohan Li\",\"type\":[\"student\",\"research-collaboration\"],\"start\":\"2019\",\"end\":\"2024\",\"confidence\":\"high\",\"evidence\":[\"https://www2.eecs.berkeley.edu/Pubs/Dissertations/Faculty/stoica.html\",\"https://zhuohan.li/\"]}",
@@ -576,19 +579,22 @@
         "SGLang",
         "LMSYS"
       ],
+      "linked_companies": [
+        "company/Inferact/Inferact"
+      ],
+      "projects": [
+        "EAT"
+      ],
       "roles": [
         "Professor",
         "Sky Lab Founding Member",
         "Inferact Founding Member",
         "LMSYS Advisor"
       ],
-      "linked_companies": [
-        "company/Inferact/Inferact"
-      ],
       "areas": [
         "llm-inference"
       ],
-      "last_verified": "2026-09",
+      "last_verified": "2026-11",
       "relations": [
         "{\"target\":\"company/Inferact/Ion Stoica\",\"type\":[\"research-collaboration\",\"mentor-network\"],\"confidence\":\"medium\",\"evidence\":[\"https://vcresearch.berkeley.edu/faculty/joseph-gonzalez\",\"https://www2.eecs.berkeley.edu/Pubs/Dissertations/Faculty/jegonzal.html\",\"https://sky.cs.berkeley.edu/events/dissertation-talk-building-open-source-inference-serving-systems-simon-mo/\"]}",
         "{\"target\":\"company/Inferact/Woosuk Kwon\",\"type\":[\"paper-coauthor\",\"mentor-network\"],\"confidence\":\"high\",\"evidence\":[\"https://arxiv.org/abs/2309.06180\",\"https://vcresearch.berkeley.edu/faculty/joseph-gonzalez\"]}",
@@ -915,25 +921,45 @@
         "KDA",
         "AVO",
         "KernelBlaster",
-        "TileGym"
+        "TileGym",
+        "Flare",
+        "TensorRT Edge-LLM",
+        "TensorRT",
+        "TensorRT-RTX",
+        "FasterTransformer",
+        "TensorRT-LLM Backend",
+        "vLLM Backend",
+        "ModelExpress",
+        "Model Optimizer",
+        "Torch-TensorRT"
       ],
       "linked_projects": [
         "community/NVIDIA/AVO/AVO",
         "community/NVIDIA/CUTLASS/CUTLASS",
+        "community/NVIDIA/FasterTransformer/FasterTransformer",
+        "community/NVIDIA/Flare/Flare",
         "community/Project-HAMi/HAMi/HAMi",
         "community/NVIDIA/KDA/KDA",
         "community/NVIDIA/KernelBlaster/KernelBlaster",
         "community/llm-d/llm-d/llm-d",
         "community/NVIDIA/Megatron-LM/Megatron-LM",
+        "community/NVIDIA/Model-Optimizer/Model-Optimizer",
+        "community/ai-dynamo/ModelExpress/ModelExpress",
         "community/NVIDIA/NCCL/NCCL",
         "community/ai-dynamo/NIXL/NIXL",
         "community/ai-dynamo/Dynamo/Dynamo",
         "community/NVIDIA/GPU-Operator/NVIDIA-GPU-Operator",
         "community/NVIDIA/k8s-device-plugin/NVIDIA-k8s-device-plugin",
+        "community/NVIDIA/TensorRT/TensorRT",
+        "community/NVIDIA/TensorRT-Edge-LLM/TensorRT-Edge-LLM",
         "community/NVIDIA/TensorRT-LLM/TensorRT-LLM",
+        "community/triton-inference-server/TensorRT-LLM-Backend/TensorRT-LLM-Backend",
+        "community/NVIDIA/TensorRT-RTX/TensorRT-RTX",
         "community/NVIDIA/TileGym/TileGym",
         "community/lightseekorg/TokenSpeed/TokenSpeed",
-        "community/triton-inference-server/Triton-Inference-Server/Triton-Inference-Server"
+        "community/pytorch/Torch-TensorRT/Torch-TensorRT",
+        "community/triton-inference-server/Triton-Inference-Server/Triton-Inference-Server",
+        "community/triton-inference-server/vLLM-Backend/vLLM-Backend"
       ]
     }
   },
@@ -3467,12 +3493,15 @@
         "上海交通大学",
         "清华大学"
       ],
+      "linked_companies": [
+        "company/无问芯穹/无问芯穹"
+      ],
+      "projects": [
+        "EngineTailor"
+      ],
       "roles": [
         "Co-Founder",
         "Chief Scientist"
-      ],
-      "linked_companies": [
-        "company/无问芯穹/无问芯穹"
       ],
       "areas": [
         "ai-systems",
@@ -3514,7 +3543,12 @@
         "company/无问芯穹/李伯勋 Boxun Li",
         "company/无问芯穹/汪玉 Yu Wang"
       ],
-      "linked_projects": []
+      "linked_projects": [
+        "community/infinigence/ApxInf/ApxInf"
+      ],
+      "projects": [
+        "ApxInf"
+      ]
     }
   },
   {
@@ -3577,12 +3611,15 @@
       "schools": [
         "清华大学"
       ],
+      "linked_companies": [
+        "company/无问芯穹/无问芯穹"
+      ],
+      "projects": [
+        "EngineTailor"
+      ],
       "roles": [
         "Professor",
         "Initiator"
-      ],
-      "linked_companies": [
-        "company/无问芯穹/无问芯穹"
       ],
       "areas": [
         "efficient-computing",
@@ -4883,6 +4920,7 @@
         "DeepJIT",
         "DualPath",
         "DeepSpec",
+        "DeepInfer",
         "DeepSelect",
         "deepseek-recipe",
         "EPLB",
@@ -4904,6 +4942,7 @@
         "community/deepseek-ai/DeepSeek-Infra/DeepEP-Ascend",
         "community/deepseek-ai/DeepSeek-Infra/DeepGEMM",
         "community/deepseek-ai/DeepSeek-Infra/DeepGEMM-Ascend",
+        "community/deepseek-ai/DeepInfer/DeepInfer",
         "community/deepseek-ai/DeepSeek-Infra/DeepJIT",
         "community/deepseek-ai/DeepSeek-Harness/DeepSeek-Harness",
         "community/deepseek-ai/DeepSeek-Infra/DeepSeek-Infra",
@@ -8173,6 +8212,40 @@
     }
   },
   {
+    "id": "community/Ascend/msmodeling/msModeling",
+    "path": "community/Ascend/msmodeling/msModeling.md",
+    "name": "msModeling",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "msModeling",
+      "linked_people": [],
+      "linked_concepts": [
+        "concept/inference/optimization/Agentic Inference Optimization"
+      ],
+      "layer": "optimization",
+      "status": "active",
+      "maturity": "research-prototype",
+      "code_availability": "public",
+      "repository": "https://github.com/Ascend/msmodeling",
+      "docs": "https://github.com/Ascend/msmodeling/blob/main/docs/en/user_guide/msmodeling_optix_user_guide.md",
+      "areas": [
+        "ascend-performance-modeling",
+        "serving-autotuning",
+        "agent-closed-loop-optimization",
+        "parallelism-search",
+        "serving-simulation",
+        "pso-search"
+      ],
+      "hardware": [
+        "ascend"
+      ],
+      "last_verified": "2026-11",
+      "linked_companies": []
+    }
+  },
+  {
     "id": "community/Ascend/ops-transformer/Konstantin Berestizshevsky",
     "path": "community/Ascend/ops-transformer/Konstantin Berestizshevsky.md",
     "name": "Konstantin Berestizshevsky",
@@ -8290,6 +8363,40 @@
       ],
       "confidence": "verified",
       "last_verified": "2026-09"
+    }
+  },
+  {
+    "id": "community/Avarok-Cybersecurity/Atlas/Atlas",
+    "path": "community/Avarok-Cybersecurity/Atlas/Atlas.md",
+    "name": "Atlas",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "Atlas",
+      "linked_people": [],
+      "layer": "inference-engine",
+      "status": "active",
+      "code_availability": "public",
+      "repository": "https://github.com/Avarok-Cybersecurity/atlas",
+      "areas": [
+        "rust-runtime",
+        "dedicated-inference-engine",
+        "dgx-spark",
+        "nvfp4",
+        "fp8",
+        "agent-serving",
+        "prefix-cache",
+        "expert-parallel"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [],
+      "companies": [],
+      "company_relation": "community-led",
+      "last_verified": "2026-10",
+      "linked_companies": []
     }
   },
   {
@@ -8470,6 +8577,43 @@
       "relations": [
         "{\"target\":\"community/BerriAI/LiteLLM/LiteLLM\",\"type\":[\"open-source-collaboration\"],\"confidence\":\"high\",\"evidence\":[\"https://github.com/BerriAI/litellm/blob/main/.github/CODEOWNERS\"]}"
       ]
+    }
+  },
+  {
+    "id": "community/Blackwell-Inference-Hardware-Matrix",
+    "path": "community/Blackwell-Inference-Hardware-Matrix.md",
+    "name": "Blackwell-Inference-Hardware-Matrix",
+    "type": "note",
+    "category": "community",
+    "frontmatter": {}
+  },
+  {
+    "id": "community/BuoyantIO/gateway/Buoyant Gateway",
+    "path": "community/BuoyantIO/gateway/Buoyant Gateway.md",
+    "name": "Buoyant Gateway",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "Buoyant Gateway",
+      "linked_people": [],
+      "layer": "gateway",
+      "status": "active",
+      "repository": "https://github.com/BuoyantIO/gateway",
+      "docs": "https://kinference.buoyant.io/docs/getting-started/",
+      "areas": [
+        "kubernetes",
+        "request-routing",
+        "llm-serving"
+      ],
+      "integrations": [
+        "Kinference",
+        "Kubernetes"
+      ],
+      "code_availability": "public",
+      "maturity": "unknown",
+      "last_verified": "2026-12",
+      "linked_companies": []
     }
   },
   {
@@ -8777,6 +8921,72 @@
       "last_verified": "2026-10",
       "linked_companies": [],
       "code_availability": "public"
+    }
+  },
+  {
+    "id": "community/HawkBearPig/DGPP/DGPP",
+    "path": "community/HawkBearPig/DGPP/DGPP.md",
+    "name": "DGPP",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "DGPP",
+      "linked_people": [],
+      "layer": "inference-engine",
+      "status": "active",
+      "code_availability": "public",
+      "repository": "https://github.com/HawkBearPig/dgpp",
+      "areas": [
+        "dgx-spark",
+        "cpp-cuda-runtime",
+        "tensor-parallel",
+        "roce",
+        "nvfp4",
+        "prefix-cache",
+        "moe-inference"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [],
+      "companies": [],
+      "company_relation": "community-led",
+      "last_verified": "2026-10",
+      "linked_companies": []
+    }
+  },
+  {
+    "id": "community/InferMatrixLab/InferRSI/InferRSI",
+    "path": "community/InferMatrixLab/InferRSI/InferRSI.md",
+    "name": "InferRSI",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "InferRSI",
+      "linked_people": [],
+      "linked_concepts": [
+        "concept/inference/agent/Agent Harness",
+        "concept/inference/agent/Agent Skill",
+        "concept/inference/optimization/Agentic Inference Optimization"
+      ],
+      "layer": "optimization",
+      "status": "active",
+      "maturity": "research-prototype",
+      "code_availability": "public",
+      "repository": "https://github.com/InferMatrixLab/InferRSI",
+      "docs": "https://github.com/InferMatrixLab/InferRSI/blob/main/docs/quickstart.md",
+      "areas": [
+        "agentic-inference-optimization",
+        "controlled-benchmark",
+        "correctness-gate",
+        "performance-evidence",
+        "optimization-campaign",
+        "skill-library"
+      ],
+      "last_verified": "2026-11",
+      "linked_companies": []
     }
   },
   {
@@ -9304,6 +9514,79 @@
       ],
       "last_verified": "2026-09",
       "linked_companies": [],
+      "code_availability": "public"
+    }
+  },
+  {
+    "id": "community/JustVugg/Colibri/Colibri",
+    "path": "community/JustVugg/Colibri/Colibri.md",
+    "name": "Colibri",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "Colibri",
+      "linked_people": [],
+      "layer": "inference-engine",
+      "status": "active",
+      "code_availability": "public",
+      "repository": "https://github.com/JustVugg/colibri",
+      "areas": [
+        "local-inference",
+        "moe-expert-offload",
+        "ssd-streaming",
+        "cpu-gpu-hybrid",
+        "dgx-spark"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [],
+      "companies": [],
+      "company_relation": "community-led",
+      "last_verified": "2026-10",
+      "linked_companies": []
+    }
+  },
+  {
+    "id": "community/Kinference-AI/kinference/Kinference",
+    "path": "community/Kinference-AI/kinference/Kinference.md",
+    "name": "Kinference",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "Kinference",
+      "linked_people": [],
+      "linked_companies": [],
+      "linked_concepts": [
+        "concept/inference/scheduling/KV-Aware Routing",
+        "concept/inference/scheduling/Load-Aware Routing",
+        "concept/inference/scheduling/Request Routing"
+      ],
+      "layer": "gateway",
+      "status": "active",
+      "repository": "https://github.com/Kinference-AI/kinference",
+      "docs": "https://kinference.ai/docs/getting-started/",
+      "areas": [
+        "kubernetes",
+        "llm-serving",
+        "request-routing",
+        "kv-aware-routing",
+        "load-aware-routing",
+        "block-level-kv-index",
+        "predicted-ttft",
+        "inference-policy"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [
+        "vLLM",
+        "Kubernetes",
+        "Buoyant Gateway"
+      ],
+      "last_verified": "2026-11",
       "code_availability": "public"
     }
   },
@@ -10124,11 +10407,12 @@
       ],
       "linked_concepts": [
         "concept/inference/optimization/Agentic Inference Optimization",
-        "concept/kernel/optimization/Agentic Kernel Optimization"
+        "concept/kernel/optimization/Agentic Kernel Optimization",
+        "concept/inference/optimization/Model-Specialized Inference Engine"
       ],
       "layer": "optimization",
       "status": "active",
-      "repository": "https://github.com/MetaInfer/MetaInfer",
+      "repository": "https://github.com/HuangPuStar/MetaInfer",
       "areas": [
         "llm-inference",
         "inference-framework-generation",
@@ -10143,7 +10427,7 @@
         "nvidia",
         "hygon"
       ],
-      "last_verified": "2026-10",
+      "last_verified": "2026-11",
       "linked_companies": [],
       "code_availability": "public"
     }
@@ -10346,6 +10630,39 @@
     }
   },
   {
+    "id": "community/Metrale/Metrale-Engine/Metrale-Engine",
+    "path": "community/Metrale/Metrale-Engine/Metrale-Engine.md",
+    "name": "Metrale Engine",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "Metrale Engine",
+      "linked_people": [],
+      "layer": "inference-engine",
+      "status": "active",
+      "code_availability": "public",
+      "repository": "https://github.com/Metrale/metrale-inference",
+      "areas": [
+        "rust-runtime",
+        "cuda-kernel",
+        "dgx-spark",
+        "dedicated-inference-engine",
+        "nvfp4",
+        "speculative-decoding",
+        "model-hardware-specialization"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [],
+      "companies": [],
+      "company_relation": "community-led",
+      "last_verified": "2026-10",
+      "linked_companies": []
+    }
+  },
+  {
     "id": "community/MindSpore/AKG Agents/AKG Agents",
     "path": "community/MindSpore/AKG Agents/AKG Agents.md",
     "name": "AKG Agents",
@@ -10384,6 +10701,45 @@
         "company/华为/华为"
       ],
       "code_availability": "public"
+    }
+  },
+  {
+    "id": "community/MiniMax-AI/MFlashKV/MFlashKV",
+    "path": "community/MiniMax-AI/MFlashKV/MFlashKV.md",
+    "name": "MFlashKV",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "MFlashKV",
+      "linked_people": [],
+      "linked_concepts": [
+        "concept/storage/Direct Storage IO",
+        "concept/inference/kv-cache/KV Cache Offloading",
+        "concept/storage/SSD-Backed KV Cache",
+        "concept/memory/SSD-NVMe Tier",
+        "concept/inference/kv-cache/Tiered KV Cache"
+      ],
+      "layer": "kv-cache",
+      "status": "active",
+      "repository": "https://github.com/MiniMax-AI/MFlashKV",
+      "docs": "https://github.com/MiniMax-AI/MFlashKV/blob/main/API_IOLINK.md",
+      "areas": [
+        "kv-cache",
+        "gpu-storage",
+        "nvme",
+        "ssd-offload",
+        "storage-runtime",
+        "llm-serving"
+      ],
+      "hardware": [
+        "NVIDIA GPU",
+        "Ascend 950"
+      ],
+      "maturity": "unknown",
+      "code_availability": "public",
+      "last_verified": "2026-12",
+      "linked_companies": []
     }
   },
   {
@@ -11026,6 +11382,85 @@
     }
   },
   {
+    "id": "community/NVIDIA/FasterTransformer/FasterTransformer",
+    "path": "community/NVIDIA/FasterTransformer/FasterTransformer.md",
+    "name": "FasterTransformer",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "FasterTransformer",
+      "linked_people": [],
+      "layer": "inference-engine",
+      "status": "deprecated",
+      "code_availability": "public",
+      "repository": "https://github.com/NVIDIA/FasterTransformer",
+      "docs": "https://github.com/NVIDIA/FasterTransformer",
+      "areas": [
+        "transformer-inference",
+        "cuda-kernels",
+        "legacy-inference-engine"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "last_verified": "2026-10",
+      "linked_companies": [
+        "company/NVIDIA/NVIDIA"
+      ]
+    }
+  },
+  {
+    "id": "community/NVIDIA/Flare/Flare",
+    "path": "community/NVIDIA/Flare/Flare.md",
+    "name": "Flare",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "Flare",
+      "aliases": [
+        "Hyperflare",
+        "Flare Local Inference"
+      ],
+      "linked_concepts": [
+        "concept/inference/optimization/Model-Specialized Inference Engine"
+      ],
+      "linked_people": [],
+      "layer": "inference-engine",
+      "status": "active",
+      "maturity": "research-prototype",
+      "code_availability": "public",
+      "repository": "https://github.com/NVIDIA/hyperflare-inference",
+      "docs": "https://github.com/NVIDIA/hyperflare-inference/tree/main/docs",
+      "areas": [
+        "local-inference",
+        "agent-serving",
+        "model-preparation",
+        "cuda-graph",
+        "kv-cache",
+        "prefix-cache",
+        "tensor-parallel"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [
+        "FlashInfer"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "last_verified": "2026-11",
+      "linked_companies": [
+        "company/NVIDIA/NVIDIA"
+      ]
+    }
+  },
+  {
     "id": "community/NVIDIA/GPU-Operator/NVIDIA-GPU-Operator",
     "path": "community/NVIDIA/GPU-Operator/NVIDIA-GPU-Operator.md",
     "name": "NVIDIA GPU Operator",
@@ -11184,6 +11619,49 @@
     }
   },
   {
+    "id": "community/NVIDIA/Model-Optimizer/Model-Optimizer",
+    "path": "community/NVIDIA/Model-Optimizer/Model-Optimizer.md",
+    "name": "Model Optimizer",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "Model Optimizer",
+      "linked_people": [],
+      "layer": "optimization",
+      "status": "active",
+      "code_availability": "public",
+      "repository": "https://github.com/NVIDIA/Model-Optimizer",
+      "docs": "https://nvidia.github.io/Model-Optimizer/",
+      "areas": [
+        "nvfp4-quantization",
+        "fp8-quantization",
+        "ptq",
+        "qat",
+        "pruning",
+        "distillation",
+        "speculative-decoding",
+        "mixed-precision-kv"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [
+        "TensorRT-LLM",
+        "TensorRT",
+        "vLLM",
+        "SGLang"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "last_verified": "2026-10",
+      "linked_companies": [
+        "company/NVIDIA/NVIDIA"
+      ]
+    }
+  },
+  {
     "id": "community/NVIDIA/NCCL/NCCL",
     "path": "community/NVIDIA/NCCL/NCCL.md",
     "name": "NCCL",
@@ -11232,6 +11710,79 @@
         "company/NVIDIA/NVIDIA"
       ],
       "code_availability": "public"
+    }
+  },
+  {
+    "id": "community/NVIDIA/TensorRT/TensorRT",
+    "path": "community/NVIDIA/TensorRT/TensorRT.md",
+    "name": "TensorRT",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "TensorRT",
+      "linked_people": [],
+      "layer": "runtime",
+      "status": "active",
+      "code_availability": "public",
+      "repository": "https://github.com/NVIDIA/TensorRT",
+      "docs": "https://docs.nvidia.com/deeplearning/tensorrt/latest/",
+      "areas": [
+        "inference-compiler",
+        "engine-builder",
+        "onnx-parser",
+        "plugin-runtime",
+        "quantization"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "last_verified": "2026-10",
+      "linked_companies": [
+        "company/NVIDIA/NVIDIA"
+      ]
+    }
+  },
+  {
+    "id": "community/NVIDIA/TensorRT-Edge-LLM/TensorRT-Edge-LLM",
+    "path": "community/NVIDIA/TensorRT-Edge-LLM/TensorRT-Edge-LLM.md",
+    "name": "TensorRT Edge-LLM",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "TensorRT Edge-LLM",
+      "linked_people": [],
+      "layer": "inference-engine",
+      "status": "active",
+      "code_availability": "public",
+      "repository": "https://github.com/NVIDIA/TensorRT-Edge-LLM",
+      "docs": "https://nvidia.github.io/TensorRT-Edge-LLM/",
+      "areas": [
+        "edge-inference",
+        "llm-inference",
+        "multimodal-inference",
+        "cpp-runtime",
+        "nvfp4",
+        "speculative-decoding"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [
+        "TensorRT",
+        "Model Optimizer"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "last_verified": "2026-10",
+      "linked_companies": [
+        "company/NVIDIA/NVIDIA"
+      ]
     }
   },
   {
@@ -11362,7 +11913,10 @@
         "nvidia"
       ],
       "integrations": [
-        "NVIDIA Dynamo"
+        "NVIDIA Dynamo",
+        "TensorRT-LLM Backend",
+        "Model Optimizer",
+        "ModelExpress"
       ],
       "linked_companies": [
         "company/NVIDIA/NVIDIA"
@@ -11491,6 +12045,42 @@
     }
   },
   {
+    "id": "community/NVIDIA/TensorRT-RTX/TensorRT-RTX",
+    "path": "community/NVIDIA/TensorRT-RTX/TensorRT-RTX.md",
+    "name": "TensorRT-RTX",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "TensorRT-RTX",
+      "linked_people": [],
+      "layer": "runtime",
+      "status": "active",
+      "code_availability": "public",
+      "repository": "https://github.com/NVIDIA/TensorRT-RTX",
+      "docs": "https://docs.nvidia.com/deeplearning/tensorrt-rtx/latest/index.html",
+      "areas": [
+        "rtx-inference",
+        "jit-optimization",
+        "engine-portability",
+        "model-deployment"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [
+        "TensorRT"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "last_verified": "2026-10",
+      "linked_companies": [
+        "company/NVIDIA/NVIDIA"
+      ]
+    }
+  },
+  {
     "id": "community/NVIDIA/TileGym/TileGym",
     "path": "community/NVIDIA/TileGym/TileGym.md",
     "name": "TileGym",
@@ -11601,6 +12191,74 @@
         "company/一流科技/一流科技"
       ],
       "code_availability": "public"
+    }
+  },
+  {
+    "id": "community/OpenBMB/ForgeKernel/ForgeKernel",
+    "path": "community/OpenBMB/ForgeKernel/ForgeKernel.md",
+    "name": "ForgeKernel",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "ForgeKernel",
+      "linked_people": [],
+      "linked_concepts": [
+        "concept/kernel/optimization/Agentic Kernel Optimization"
+      ],
+      "layer": "optimization",
+      "status": "active",
+      "maturity": "research-prototype",
+      "repository": "https://github.com/OpenBMB/ForgeKernel",
+      "docs": "https://github.com/OpenBMB/ForgeKernel/blob/main/README_zh.md",
+      "areas": [
+        "agentic-kernel-optimization",
+        "self-evolving-kernels",
+        "architecture-first-curriculum",
+        "gpu-profiling",
+        "correctness-gate",
+        "hardware-knowledge-base",
+        "cutedsl",
+        "cuda",
+        "sparse-attention",
+        "deepseek-v4.1"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "last_verified": "2026-11",
+      "code_availability": "public",
+      "linked_companies": []
+    }
+  },
+  {
+    "id": "community/OpenRSI-Foundation/RSI-Harness/RSI-Harness",
+    "path": "community/OpenRSI-Foundation/RSI-Harness/RSI-Harness.md",
+    "name": "RSI-Harness",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "RSI-Harness",
+      "linked_people": [],
+      "linked_concepts": [
+        "concept/inference/agent/Agent Harness"
+      ],
+      "layer": "optimization",
+      "status": "active",
+      "maturity": "research-prototype",
+      "code_availability": "public",
+      "repository": "https://github.com/OpenRSI-Foundation/OpenRSI-Index",
+      "docs": "https://github.com/OpenRSI-Foundation/OpenRSI-Index/tree/main/RSI-Harness",
+      "areas": [
+        "recursive-self-improvement",
+        "agent-experiment-harness",
+        "isolated-judge",
+        "long-horizon-optimization",
+        "distributed-experiment"
+      ],
+      "last_verified": "2026-11",
+      "linked_companies": []
     }
   },
   {
@@ -12049,6 +12707,33 @@
     }
   },
   {
+    "id": "community/SakanaAI/ShinkaEvolve/ShinkaEvolve",
+    "path": "community/SakanaAI/ShinkaEvolve/ShinkaEvolve.md",
+    "name": "ShinkaEvolve",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "ShinkaEvolve",
+      "linked_people": [],
+      "layer": "optimization",
+      "status": "active",
+      "maturity": "research-prototype",
+      "code_availability": "public",
+      "repository": "https://github.com/SakanaAI/ShinkaEvolve",
+      "docs": "https://sakanaai.github.io/ShinkaEvolve/",
+      "areas": [
+        "llm-guided-program-evolution",
+        "evolutionary-search",
+        "agentic-code-mutation",
+        "candidate-archive",
+        "parallel-evaluation"
+      ],
+      "last_verified": "2026-11",
+      "linked_companies": []
+    }
+  },
+  {
     "id": "community/SemiAnalysisAI/InferenceX/Bryan Shan",
     "path": "community/SemiAnalysisAI/InferenceX/Bryan Shan.md",
     "name": "Bryan Shan",
@@ -12401,6 +13086,53 @@
     }
   },
   {
+    "id": "community/UC Berkeley/EAT/EAT",
+    "path": "community/UC Berkeley/EAT/EAT.md",
+    "name": "EAT",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "EAT",
+      "aliases": [
+        "Evolving Agent Teams"
+      ],
+      "linked_people": [
+        "company/Inferact/Ion Stoica",
+        "company/Inferact/Joseph Gonzalez",
+        "university/UC Berkeley/Shiyi Cao"
+      ],
+      "linked_concepts": [
+        "concept/inference/agent/Agent Harness",
+        "concept/inference/optimization/Agentic Inference Optimization",
+        "concept/kernel/optimization/Agentic Kernel Optimization"
+      ],
+      "layer": "optimization",
+      "status": "active",
+      "maturity": "research-prototype",
+      "repository": "https://github.com/caoshiyi/EAT",
+      "docs": "https://arxiv.org/abs/2610.36848",
+      "areas": [
+        "multi-agent",
+        "agent-team-evolution",
+        "supervisor-agent",
+        "agentic-kernel-optimization",
+        "agentic-inference-optimization",
+        "benchmark-driven-optimization",
+        "claude-code",
+        "code-optimization"
+      ],
+      "hardware": [
+        "nvidia",
+        "amd",
+        "apple-silicon"
+      ],
+      "last_verified": "2026-11",
+      "code_availability": "public",
+      "linked_companies": []
+    }
+  },
+  {
     "id": "community/UC Berkeley/K-Search/K-Search",
     "path": "community/UC Berkeley/K-Search/K-Search.md",
     "name": "K-Search",
@@ -12513,7 +13245,8 @@
         "vLLM",
         "SGLang",
         "TensorRT-LLM",
-        "NIXL"
+        "NIXL",
+        "ModelExpress"
       ],
       "linked_companies": [
         "company/NVIDIA/NVIDIA"
@@ -12684,6 +13417,48 @@
       "education": [
         "Stony Brook University"
       ],
+      "linked_companies": [
+        "company/NVIDIA/NVIDIA"
+      ]
+    }
+  },
+  {
+    "id": "community/ai-dynamo/ModelExpress/ModelExpress",
+    "path": "community/ai-dynamo/ModelExpress/ModelExpress.md",
+    "name": "ModelExpress",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "ModelExpress",
+      "linked_people": [],
+      "layer": "distributed-serving",
+      "status": "active",
+      "code_availability": "public",
+      "repository": "https://github.com/ai-dynamo/modelexpress",
+      "docs": "https://github.com/ai-dynamo/modelexpress/tree/main/docs",
+      "areas": [
+        "weight-loading",
+        "model-startup",
+        "p2p-rdma",
+        "jit-cache-transfer",
+        "gpudirect-storage",
+        "model-distribution"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [
+        "NIXL",
+        "Dynamo",
+        "vLLM",
+        "SGLang",
+        "TensorRT-LLM"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "last_verified": "2026-10",
       "linked_companies": [
         "company/NVIDIA/NVIDIA"
       ]
@@ -12877,7 +13652,8 @@
       "integrations": [
         "NVIDIA Dynamo",
         "LMCache",
-        "UCX"
+        "UCX",
+        "ModelExpress"
       ],
       "linked_companies": [
         "company/HPE/HPE",
@@ -12984,6 +13760,38 @@
         "company/阿里巴巴/阿里巴巴"
       ],
       "code_availability": "public"
+    }
+  },
+  {
+    "id": "community/antirez/ds4/ds4",
+    "path": "community/antirez/ds4/ds4.md",
+    "name": "ds4",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "ds4",
+      "linked_people": [],
+      "layer": "inference-engine",
+      "status": "active",
+      "code_availability": "public",
+      "repository": "https://github.com/antirez/ds4",
+      "areas": [
+        "dedicated-inference-engine",
+        "llm-inference",
+        "cuda-kernel",
+        "ssd-streaming",
+        "dgx-spark",
+        "blackwell"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [],
+      "companies": [],
+      "company_relation": "community-led",
+      "last_verified": "2026-10",
+      "linked_companies": []
     }
   },
   {
@@ -13204,6 +14012,61 @@
       "integrations": [],
       "linked_companies": [],
       "code_availability": "public"
+    }
+  },
+  {
+    "id": "community/deepseek-ai/DeepInfer/DeepInfer",
+    "path": "community/deepseek-ai/DeepInfer/DeepInfer.md",
+    "name": "DeepInfer",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "DeepInfer",
+      "linked_concepts": [
+        "concept/inference/parallelism/Context Parallelism",
+        "concept/inference/parallelism/Data Parallelism",
+        "concept/inference/parallelism/Expert Parallelism",
+        "concept/inference/decoding/Speculative Decoding"
+      ],
+      "status": "active",
+      "maturity": "unknown",
+      "code_availability": "public",
+      "linked_people": [],
+      "layer": "inference-engine",
+      "repository": "https://github.com/deepseek-ai/DeepInfer",
+      "docs": "https://github.com/deepseek-ai/DeepInfer/blob/main/README.md",
+      "companies": [
+        "深度求索"
+      ],
+      "hardware": [
+        "nvidia",
+        "ascend"
+      ],
+      "areas": [
+        "deepseek-v4.1-flash",
+        "llm-inference",
+        "attention-data-parallel",
+        "context-parallelism",
+        "expert-parallelism",
+        "expert-load-balancing",
+        "speculative-decoding",
+        "swa-bounded-replay",
+        "asynchronous-scheduling",
+        "deterministic-sampling",
+        "structured-output"
+      ],
+      "integrations": [
+        "FlashMLA",
+        "DeepGEMM",
+        "DeepEP",
+        "TileKernels",
+        "DeepSelect"
+      ],
+      "last_verified": "2026-10",
+      "linked_companies": [
+        "company/深度求索/深度求索"
+      ]
     }
   },
   {
@@ -16540,6 +17403,38 @@
     }
   },
   {
+    "id": "community/gittensor-ai-lab/SparkInfer/SparkInfer",
+    "path": "community/gittensor-ai-lab/SparkInfer/SparkInfer.md",
+    "name": "SparkInfer",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "SparkInfer",
+      "linked_people": [],
+      "layer": "inference-engine",
+      "status": "active",
+      "code_availability": "public",
+      "repository": "https://github.com/gittensor-ai-lab/sparkinfer",
+      "areas": [
+        "rtx-pro-6000",
+        "blackwell-sm120",
+        "native-cuda",
+        "moe-inference",
+        "automated-optimization",
+        "kernel-benchmark"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [],
+      "companies": [],
+      "company_relation": "community-led",
+      "last_verified": "2026-10",
+      "linked_companies": []
+    }
+  },
+  {
     "id": "community/google/gVisor/gVisor",
     "path": "community/google/gVisor/gVisor.md",
     "name": "gVisor",
@@ -16559,6 +17454,39 @@
         "agent-sandbox"
       ],
       "integrations": [],
+      "linked_companies": []
+    }
+  },
+  {
+    "id": "community/gpillon/Ignis/Ignis",
+    "path": "community/gpillon/Ignis/Ignis.md",
+    "name": "Ignis",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "Ignis",
+      "linked_people": [],
+      "layer": "inference-engine",
+      "status": "active",
+      "code_availability": "public",
+      "repository": "https://github.com/gpillon/ignis",
+      "areas": [
+        "rtx-pro-6000",
+        "blackwell-sm120",
+        "agent-serving",
+        "rust-runtime",
+        "nvfp4",
+        "moe-expert-offload",
+        "low-latency"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [],
+      "companies": [],
+      "company_relation": "community-led",
+      "last_verified": "2026-10",
       "linked_companies": []
     }
   },
@@ -17189,6 +18117,46 @@
     }
   },
   {
+    "id": "community/infinigence/ApxInf/ApxInf",
+    "path": "community/infinigence/ApxInf/ApxInf.md",
+    "name": "ApxInf",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "ApxInf",
+      "linked_people": [
+        "community/qhy991/EngineTailor/Haiyan Qin"
+      ],
+      "layer": "inference-engine",
+      "status": "active",
+      "repository": "https://github.com/infinigence/ApxInf",
+      "areas": [
+        "edge-inference",
+        "embodied-ai",
+        "vla",
+        "vlm",
+        "world-model",
+        "agentic-kernel-optimization",
+        "heterogeneous-compute",
+        "rust"
+      ],
+      "hardware": [
+        "nvidia",
+        "moore-threads",
+        "apple-silicon"
+      ],
+      "companies": [
+        "无问芯穹"
+      ],
+      "code_availability": "public",
+      "last_verified": "2026-12",
+      "linked_companies": [
+        "company/无问芯穹/无问芯穹"
+      ]
+    }
+  },
+  {
     "id": "community/interestingLSY/swiftLLM/swiftLLM",
     "path": "community/interestingLSY/swiftLLM/swiftLLM.md",
     "name": "SwiftLLM",
@@ -17216,6 +18184,37 @@
       "last_verified": "2026-09",
       "linked_companies": [],
       "code_availability": "public"
+    }
+  },
+  {
+    "id": "community/jesdga95/Basalt/Basalt",
+    "path": "community/jesdga95/Basalt/Basalt.md",
+    "name": "Basalt",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "Basalt",
+      "linked_people": [],
+      "layer": "inference-engine",
+      "status": "active",
+      "code_availability": "public",
+      "repository": "https://github.com/jesdga95/basalt",
+      "areas": [
+        "blackwell-sm120",
+        "moe-expert-offload",
+        "nvidia-cuda",
+        "low-vram-inference",
+        "cpu-gpu-hybrid"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [],
+      "companies": [],
+      "company_relation": "community-led",
+      "last_verified": "2026-10",
+      "linked_companies": []
     }
   },
   {
@@ -17318,6 +18317,39 @@
       "last_verified": "2026-10",
       "linked_companies": [],
       "code_availability": "public"
+    }
+  },
+  {
+    "id": "community/kindlingai/gr8/gr8",
+    "path": "community/kindlingai/gr8/gr8.md",
+    "name": "gr8",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "gr8",
+      "linked_people": [],
+      "layer": "inference-engine",
+      "status": "active",
+      "code_availability": "public",
+      "repository": "https://github.com/kindlingai/gr8",
+      "areas": [
+        "dgx-spark",
+        "native-cuda",
+        "roce",
+        "tensor-parallel",
+        "glm",
+        "mla",
+        "speculative-decoding"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [],
+      "companies": [],
+      "company_relation": "community-led",
+      "last_verified": "2026-10",
+      "linked_companies": []
     }
   },
   {
@@ -19502,6 +20534,108 @@
     }
   },
   {
+    "id": "community/mindie-agent/mindie-agent/MindIE Agent",
+    "path": "community/mindie-agent/mindie-agent/MindIE Agent.md",
+    "name": "MindIE Agent",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "MindIE Agent",
+      "linked_people": [],
+      "linked_concepts": [
+        "concept/inference/agent/Agent Skill"
+      ],
+      "layer": "optimization",
+      "status": "active",
+      "maturity": "research-prototype",
+      "code_availability": "public",
+      "repository": "https://github.com/mindie-agent/mindie-agent",
+      "docs": "https://github.com/mindie-agent/mindie-agent/blob/main/docs/architecture.md",
+      "areas": [
+        "ascend-coding-agent",
+        "remote-npu-execution",
+        "inference-engineering",
+        "profiling-diagnostics",
+        "knowledge-reuse",
+        "agent-plugin"
+      ],
+      "hardware": [
+        "ascend"
+      ],
+      "last_verified": "2026-11",
+      "linked_companies": []
+    }
+  },
+  {
+    "id": "community/mindie-agent/mindie-bench/mindie-bench",
+    "path": "community/mindie-agent/mindie-bench/mindie-bench.md",
+    "name": "mindie-bench",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "mindie-bench",
+      "linked_people": [],
+      "layer": "benchmark",
+      "status": "active",
+      "maturity": "research-prototype",
+      "code_availability": "public",
+      "repository": "https://github.com/mindie-agent/mindie-bench",
+      "docs": "https://github.com/mindie-agent/mindie-bench/blob/main/README.md",
+      "areas": [
+        "ascend-agent-benchmark",
+        "isolated-evaluation",
+        "correctness-gate",
+        "performance-gate",
+        "behavioral-oracle",
+        "npu-resource-lease"
+      ],
+      "hardware": [
+        "ascend"
+      ],
+      "last_verified": "2026-11",
+      "linked_companies": []
+    }
+  },
+  {
+    "id": "community/mit-han-lab/Evolving Infra/Evolving Infra",
+    "path": "community/mit-han-lab/Evolving Infra/Evolving Infra.md",
+    "name": "Evolving Infra",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "Evolving Infra",
+      "linked_people": [],
+      "linked_concepts": [
+        "concept/inference/scheduling/Inference Scheduling",
+        "concept/inference/kv-cache/KV Cache Management",
+        "concept/inference/scheduling/KV-Aware Routing",
+        "concept/inference/serving/P-D Disaggregation"
+      ],
+      "layer": "distributed-serving",
+      "status": "active",
+      "maturity": "research-prototype",
+      "code_availability": "public",
+      "repository": "https://github.com/mit-han-lab/EvolvingInfra",
+      "docs": "https://github.com/mit-han-lab/EvolvingInfra/tree/main/docs",
+      "areas": [
+        "agent-adaptive-serving",
+        "dynamic-pd-allocation",
+        "inference-scheduling",
+        "agent-aware-kv-management",
+        "distributed-kv-cache",
+        "kv-aware-routing"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "last_verified": "2026-11",
+      "linked_companies": []
+    }
+  },
+  {
     "id": "community/mlc-ai/TIRx-Harness/TIRx-Harness",
     "path": "community/mlc-ai/TIRx-Harness/TIRx-Harness.md",
     "name": "TIRx Harness",
@@ -19623,7 +20757,7 @@
         "vLLM",
         "SGLang"
       ],
-      "last_verified": "2026-10",
+      "last_verified": "2026-11",
       "linked_companies": [],
       "code_availability": "public"
     }
@@ -20123,6 +21257,55 @@
     }
   },
   {
+    "id": "community/openFuyao/InferNex/InferNex",
+    "path": "community/openFuyao/InferNex/InferNex.md",
+    "name": "InferNex",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "InferNex",
+      "status": "active",
+      "linked_people": [],
+      "last_verified": "2026-10",
+      "layer": "distributed-serving",
+      "areas": [
+        "distributed-inference",
+        "inference-scheduling",
+        "kv-aware-routing",
+        "autoscaling",
+        "ascend-inference"
+      ],
+      "hardware": [
+        "ascend"
+      ],
+      "repository": "https://gitcode.com/openFuyao/InferNex",
+      "code_availability": "public",
+      "linked_companies": []
+    }
+  },
+  {
+    "id": "community/openFuyao/openFuyao/openFuyao",
+    "path": "community/openFuyao/openFuyao/openFuyao.md",
+    "name": "openFuyao",
+    "type": "community",
+    "category": "community",
+    "frontmatter": {
+      "type": "community",
+      "name": "openFuyao",
+      "aliases": [
+        "openFuyao",
+        "开源扶摇"
+      ],
+      "linked_projects": [
+        "community/openFuyao/InferNex/InferNex"
+      ],
+      "linked_people": [],
+      "last_verified": "2026-10",
+      "linked_companies": []
+    }
+  },
+  {
     "id": "community/openJiuwen-ai/AgentInfer/AgentInfer",
     "path": "community/openJiuwen-ai/AgentInfer/AgentInfer.md",
     "name": "AgentInfer",
@@ -20161,6 +21344,272 @@
       "last_verified": "2026-10",
       "linked_companies": [],
       "code_availability": "public"
+    }
+  },
+  {
+    "id": "community/pegainfer-project/kern/kern",
+    "path": "community/pegainfer-project/kern/kern.md",
+    "name": "Kern",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "Kern",
+      "aliases": [
+        "kern",
+        "pegainfer kern"
+      ],
+      "linked_people": [],
+      "linked_concepts": [
+        "concept/inference/optimization/Agentic Inference Optimization",
+        "concept/inference/optimization/Model-Specialized Inference Engine"
+      ],
+      "layer": "inference-engine",
+      "status": "active",
+      "maturity": "research-prototype",
+      "code_availability": "public",
+      "repository": "https://github.com/pegainfer-project/kern",
+      "docs": "https://github.com/pegainfer-project/kern/tree/master/docs",
+      "areas": [
+        "llm-inference",
+        "dedicated-inference-engine",
+        "inference-framework-generation",
+        "agentic-inference-optimization",
+        "inference-rsi",
+        "manifest-driven-execution",
+        "cuda-graph",
+        "kv-cache",
+        "parallelism"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [],
+      "companies": [],
+      "company_relation": "community-led",
+      "last_verified": "2026-11",
+      "linked_companies": []
+    }
+  },
+  {
+    "id": "community/pytorch/Torch-TensorRT/Torch-TensorRT",
+    "path": "community/pytorch/Torch-TensorRT/Torch-TensorRT.md",
+    "name": "Torch-TensorRT",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "Torch-TensorRT",
+      "linked_people": [],
+      "layer": "compiler",
+      "status": "active",
+      "code_availability": "public",
+      "repository": "https://github.com/pytorch/TensorRT",
+      "docs": "https://pytorch.org/TensorRT/",
+      "areas": [
+        "pytorch-compiler",
+        "torch-compile",
+        "tensorrt-backend",
+        "aot-export",
+        "gpu-inference"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [
+        "TensorRT"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "last_verified": "2026-10",
+      "linked_companies": [
+        "company/NVIDIA/NVIDIA"
+      ]
+    }
+  },
+  {
+    "id": "community/qhy991/EngineTailor/EngineTailor",
+    "path": "community/qhy991/EngineTailor/EngineTailor.md",
+    "name": "EngineTailor",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "EngineTailor",
+      "linked_people": [
+        "community/qhy991/EngineTailor/Haiyan Qin",
+        "community/qhy991/EngineTailor/Jinchen Han",
+        "community/qhy991/EngineTailor/Rui Wan",
+        "community/qhy991/EngineTailor/Shulin Zeng",
+        "community/qhy991/EngineTailor/Wang Kang",
+        "company/无问芯穹/戴国浩 Guohao Dai",
+        "company/无问芯穹/汪玉 Yu Wang"
+      ],
+      "linked_concepts": [
+        "concept/inference/optimization/Agentic Inference Optimization",
+        "concept/inference/optimization/Model-Specialized Inference Engine"
+      ],
+      "layer": "optimization",
+      "status": "active",
+      "maturity": "research-prototype",
+      "repository": "https://github.com/qhy991/EngineTailor",
+      "docs": "https://github.com/qhy991/EngineTailor/blob/main/docs/README.md",
+      "areas": [
+        "agentic-inference-optimization",
+        "model-specialized-inference-engine",
+        "kernel-optimization",
+        "agent-harness",
+        "correctness-gate",
+        "performance-optimization",
+        "recipe-reuse",
+        "edge-inference"
+      ],
+      "hardware": [
+        "nvidia",
+        "apple-silicon"
+      ],
+      "integrations": [
+        "Humanize",
+        "CUTLASS"
+      ],
+      "code_availability": "public",
+      "last_verified": "2026-12",
+      "linked_companies": []
+    }
+  },
+  {
+    "id": "community/qhy991/EngineTailor/Haiyan Qin",
+    "path": "community/qhy991/EngineTailor/Haiyan Qin.md",
+    "name": "Haiyan Qin",
+    "type": "person",
+    "category": "community",
+    "frontmatter": {
+      "type": "person",
+      "name": "Haiyan Qin",
+      "schools": [
+        "北京航空航天大学"
+      ],
+      "projects": [
+        "EngineTailor",
+        "ApxInf"
+      ],
+      "current_affiliations": [
+        "Beihang University"
+      ],
+      "areas": [
+        "ai-infrastructure",
+        "inference-optimization",
+        "kernel-optimization"
+      ],
+      "roles": [
+        "EngineTailor first author",
+        "ApxInf core developer"
+      ],
+      "confidence": "verified",
+      "last_verified": "2026-12"
+    }
+  },
+  {
+    "id": "community/qhy991/EngineTailor/Jinchen Han",
+    "path": "community/qhy991/EngineTailor/Jinchen Han.md",
+    "name": "Jinchen Han",
+    "type": "person",
+    "category": "community",
+    "frontmatter": {
+      "type": "person",
+      "name": "Jinchen Han",
+      "projects": [
+        "EngineTailor"
+      ],
+      "areas": [
+        "ai-infrastructure",
+        "inference-optimization",
+        "agentic-inference-optimization"
+      ],
+      "roles": [
+        "EngineTailor paper author"
+      ],
+      "confidence": "project-credit",
+      "last_verified": "2026-12"
+    }
+  },
+  {
+    "id": "community/qhy991/EngineTailor/Rui Wan",
+    "path": "community/qhy991/EngineTailor/Rui Wan.md",
+    "name": "Rui Wan",
+    "type": "person",
+    "category": "community",
+    "frontmatter": {
+      "type": "person",
+      "name": "Rui Wan",
+      "schools": [
+        "复旦大学"
+      ],
+      "projects": [
+        "EngineTailor"
+      ],
+      "areas": [
+        "ai-infrastructure",
+        "inference-optimization",
+        "agentic-inference-optimization"
+      ],
+      "roles": [
+        "EngineTailor paper author"
+      ],
+      "confidence": "project-credit",
+      "last_verified": "2026-12"
+    }
+  },
+  {
+    "id": "community/qhy991/EngineTailor/Shulin Zeng",
+    "path": "community/qhy991/EngineTailor/Shulin Zeng.md",
+    "name": "Shulin Zeng",
+    "type": "person",
+    "category": "community",
+    "frontmatter": {
+      "type": "person",
+      "name": "Shulin Zeng",
+      "projects": [
+        "EngineTailor"
+      ],
+      "areas": [
+        "ai-infrastructure",
+        "inference-optimization",
+        "agentic-inference-optimization"
+      ],
+      "roles": [
+        "EngineTailor paper author"
+      ],
+      "confidence": "project-credit",
+      "last_verified": "2026-12"
+    }
+  },
+  {
+    "id": "community/qhy991/EngineTailor/Wang Kang",
+    "path": "community/qhy991/EngineTailor/Wang Kang.md",
+    "name": "Wang Kang",
+    "type": "person",
+    "category": "community",
+    "frontmatter": {
+      "type": "person",
+      "name": "Wang Kang",
+      "schools": [
+        "北京航空航天大学"
+      ],
+      "projects": [
+        "EngineTailor"
+      ],
+      "areas": [
+        "ai-infrastructure",
+        "inference-optimization",
+        "agentic-inference-optimization"
+      ],
+      "roles": [
+        "EngineTailor paper author"
+      ],
+      "confidence": "project-credit",
+      "last_verified": "2026-12"
     }
   },
   {
@@ -20286,6 +21735,38 @@
     }
   },
   {
+    "id": "community/rdaum/Eider/Eider",
+    "path": "community/rdaum/Eider/Eider.md",
+    "name": "Eider",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "Eider",
+      "linked_people": [],
+      "layer": "inference-engine",
+      "status": "active",
+      "code_availability": "public",
+      "repository": "https://github.com/rdaum/eider",
+      "areas": [
+        "dgx-spark",
+        "rust-runtime",
+        "cuda-kernel",
+        "nvfp4",
+        "low-footprint",
+        "decision-inference"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [],
+      "companies": [],
+      "company_relation": "community-led",
+      "last_verified": "2026-10",
+      "linked_companies": []
+    }
+  },
+  {
     "id": "community/research/AgenticCANN/AgenticCANN",
     "path": "community/research/AgenticCANN/AgenticCANN.md",
     "name": "AgenticCANN",
@@ -20406,6 +21887,39 @@
       "last_verified": "2026-09",
       "linked_companies": [],
       "code_availability": "public"
+    }
+  },
+  {
+    "id": "community/sf-stav/veloGB10/veloGB10",
+    "path": "community/sf-stav/veloGB10/veloGB10.md",
+    "name": "veloGB10",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "veloGB10",
+      "linked_people": [],
+      "layer": "inference-engine",
+      "status": "active",
+      "code_availability": "public",
+      "repository": "https://github.com/sf-stav/veloGB10",
+      "areas": [
+        "dgx-spark",
+        "rust-runtime",
+        "tensor-parallel",
+        "roce",
+        "nvfp4",
+        "exl3",
+        "low-latency"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [],
+      "companies": [],
+      "company_relation": "community-led",
+      "last_verified": "2026-10",
+      "linked_companies": []
     }
   },
   {
@@ -21019,6 +22533,71 @@
     }
   },
   {
+    "id": "community/smth-fun/SEIS/SEIS",
+    "path": "community/smth-fun/SEIS/SEIS.md",
+    "name": "SEIS",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "SEIS",
+      "linked_people": [],
+      "linked_concepts": [
+        "concept/inference/optimization/Agentic Inference Optimization"
+      ],
+      "layer": "optimization",
+      "status": "active",
+      "maturity": "research-prototype",
+      "code_availability": "public",
+      "repository": "https://github.com/smth-fun/self-evolving-inference-system",
+      "docs": "https://github.com/nehzux/SEIS",
+      "areas": [
+        "self-evolving-inference-system",
+        "agentic-code-evolution",
+        "kernel-runtime-cooptimization",
+        "frozen-benchmark",
+        "experiment-memory"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "last_verified": "2026-11",
+      "linked_companies": []
+    }
+  },
+  {
+    "id": "community/spark-arena/SparkRun/SparkRun",
+    "path": "community/spark-arena/SparkRun/SparkRun.md",
+    "name": "SparkRun",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "SparkRun",
+      "linked_people": [],
+      "layer": "distributed-serving",
+      "status": "active",
+      "code_availability": "public",
+      "repository": "https://github.com/spark-arena/sparkrun",
+      "areas": [
+        "dgx-spark",
+        "deployment",
+        "multi-node-inference",
+        "recipe-management",
+        "cluster-management",
+        "model-serving"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [],
+      "companies": [],
+      "company_relation": "community-led",
+      "last_verified": "2026-10",
+      "linked_companies": []
+    }
+  },
+  {
     "id": "community/taco-project/FlexKV/FlexKV",
     "path": "community/taco-project/FlexKV/FlexKV.md",
     "name": "FlexKV",
@@ -21410,6 +22989,76 @@
     }
   },
   {
+    "id": "community/tpurtell/DS41RT/DS41RT",
+    "path": "community/tpurtell/DS41RT/DS41RT.md",
+    "name": "DS41RT",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "DS41RT",
+      "linked_people": [],
+      "layer": "inference-engine",
+      "status": "active",
+      "code_availability": "public",
+      "repository": "https://github.com/tpurtell/ds41rt",
+      "areas": [
+        "heterogeneous-inference",
+        "attention-ffn-disaggregation",
+        "dgx-spark",
+        "rtx-pro-6000",
+        "roce",
+        "speculative-decoding",
+        "moe-inference"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [],
+      "companies": [],
+      "company_relation": "community-led",
+      "last_verified": "2026-10",
+      "linked_companies": []
+    }
+  },
+  {
+    "id": "community/triton-inference-server/TensorRT-LLM-Backend/TensorRT-LLM-Backend",
+    "path": "community/triton-inference-server/TensorRT-LLM-Backend/TensorRT-LLM-Backend.md",
+    "name": "TensorRT-LLM Backend",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "TensorRT-LLM Backend",
+      "linked_people": [],
+      "layer": "distributed-serving",
+      "status": "maintenance",
+      "code_availability": "public",
+      "repository": "https://github.com/triton-inference-server/tensorrtllm_backend",
+      "docs": "https://github.com/triton-inference-server/tensorrtllm_backend/blob/main/README.md",
+      "areas": [
+        "triton-backend",
+        "model-serving",
+        "inflight-batching",
+        "tensorrt-llm"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [
+        "TensorRT-LLM",
+        "Triton Inference Server"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "last_verified": "2026-10",
+      "linked_companies": [
+        "company/NVIDIA/NVIDIA"
+      ]
+    }
+  },
+  {
     "id": "community/triton-inference-server/Triton-Inference-Server/Akhil Saraswathi",
     "path": "community/triton-inference-server/Triton-Inference-Server/Akhil Saraswathi.md",
     "name": "Akhil Saraswathi",
@@ -21506,7 +23155,9 @@
         "cpu"
       ],
       "integrations": [
-        "TensorRT-LLM"
+        "TensorRT-LLM",
+        "TensorRT-LLM Backend",
+        "vLLM Backend"
       ],
       "linked_companies": [
         "company/NVIDIA/NVIDIA"
@@ -21533,6 +23184,43 @@
       "roles": [
         "Active Contributor"
       ],
+      "linked_companies": [
+        "company/NVIDIA/NVIDIA"
+      ]
+    }
+  },
+  {
+    "id": "community/triton-inference-server/vLLM-Backend/vLLM-Backend",
+    "path": "community/triton-inference-server/vLLM-Backend/vLLM-Backend.md",
+    "name": "vLLM Backend",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "vLLM Backend",
+      "linked_people": [],
+      "layer": "distributed-serving",
+      "status": "active",
+      "code_availability": "public",
+      "repository": "https://github.com/triton-inference-server/vllm_backend",
+      "docs": "https://github.com/triton-inference-server/vllm_backend/blob/main/README.md",
+      "areas": [
+        "triton-backend",
+        "vllm-serving",
+        "inflight-batching",
+        "paged-attention"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [
+        "vLLM",
+        "Triton Inference Server"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "last_verified": "2026-10",
       "linked_companies": [
         "company/NVIDIA/NVIDIA"
       ]
@@ -21574,6 +23262,51 @@
       "last_verified": "2026-09",
       "linked_companies": [],
       "code_availability": "public"
+    }
+  },
+  {
+    "id": "community/uw-syfi/vibesys/VibeSys",
+    "path": "community/uw-syfi/vibesys/VibeSys.md",
+    "name": "VibeSys",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "VibeSys",
+      "aliases": [
+        "VibeServe"
+      ],
+      "linked_people": [],
+      "linked_concepts": [
+        "concept/inference/optimization/Agentic Inference Optimization",
+        "concept/inference/optimization/Model-Specialized Inference Engine"
+      ],
+      "layer": "optimization",
+      "status": "active",
+      "maturity": "research-prototype",
+      "code_availability": "public",
+      "repository": "https://github.com/uw-syfi/vibesys",
+      "docs": "https://github.com/uw-syfi/vibesys/tree/main/skills",
+      "areas": [
+        "llm-inference",
+        "dedicated-inference-engine",
+        "inference-framework-generation",
+        "agentic-inference-optimization",
+        "inference-rsi",
+        "agentic-code-evolution",
+        "workload-aware-serving",
+        "hardware-aware-optimization"
+      ],
+      "hardware": [
+        "nvidia",
+        "amd",
+        "aws-trainium"
+      ],
+      "integrations": [],
+      "companies": [],
+      "company_relation": "community-led",
+      "last_verified": "2026-11",
+      "linked_companies": []
     }
   },
   {
@@ -23712,6 +25445,89 @@
     }
   },
   {
+    "id": "community/xLLM-AI/xllm-workflow/xLLM Workflow",
+    "path": "community/xLLM-AI/xllm-workflow/xLLM Workflow.md",
+    "name": "xLLM Workflow",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "xLLM Workflow",
+      "linked_people": [],
+      "linked_concepts": [
+        "concept/inference/agent/Agent Skill",
+        "concept/inference/optimization/Agentic Inference Optimization"
+      ],
+      "layer": "optimization",
+      "status": "active",
+      "maturity": "research-prototype",
+      "code_availability": "public",
+      "repository": "https://github.com/xLLM-AI/xllm-workflow",
+      "docs": "https://github.com/xLLM-AI/xllm-workflow/blob/main/docs/architecture/skill-map.md",
+      "areas": [
+        "ascend-inference-engineering",
+        "agentic-optimization-loop",
+        "profiling-analysis",
+        "accuracy-validation",
+        "benchmark-protocol",
+        "experiment-lifecycle"
+      ],
+      "hardware": [
+        "ascend"
+      ],
+      "last_verified": "2026-11",
+      "linked_companies": []
+    }
+  },
+  {
+    "id": "community/xPU-IO/Phoenix/Phoenix",
+    "path": "community/xPU-IO/Phoenix/Phoenix.md",
+    "name": "Phoenix",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "Phoenix",
+      "linked_people": [
+        "university/上海交通大学/张一鸣 Yiming Zhang",
+        "university/厦门大学/Shi Qiu"
+      ],
+      "linked_concepts": [
+        "concept/storage/Direct Storage IO"
+      ],
+      "layer": "storage",
+      "open_source": true,
+      "repository": "https://github.com/xPU-IO/Phoenix",
+      "areas": [
+        "gpu-storage",
+        "direct-storage-io",
+        "nvme",
+        "p2p-dma",
+        "kv-cache",
+        "weight-loading",
+        "multi-vendor-gpu"
+      ],
+      "hardware": [
+        "NVIDIA GPU",
+        "MetaX GPU",
+        "AMD GPU",
+        "Iluvatar GPU"
+      ],
+      "people": [
+        "university/厦门大学/Shi Qiu",
+        "university/上海交通大学/张一鸣 Yiming Zhang"
+      ],
+      "integrations": [
+        "LMCache",
+        "vLLM"
+      ],
+      "governance": "xPU-IO hosted project; formal maintainer roster not publicly specified",
+      "last_verified": "2026-12",
+      "code_availability": "public",
+      "linked_companies": []
+    }
+  },
+  {
     "id": "community/xPU-IO/Tutti/Tutti",
     "path": "community/xPU-IO/Tutti/Tutti.md",
     "name": "Tutti",
@@ -23753,7 +25569,7 @@
         "university/上海交通大学/张一鸣 Yiming Zhang"
       ],
       "governance": "xPU-IO hosted project; public formal maintainer roster not yet specified",
-      "last_verified": "2026-09",
+      "last_verified": "2026-12",
       "linked_companies": [],
       "code_availability": "public"
     }
@@ -23778,8 +25594,8 @@
         "storage-runtime",
         "multi-vendor-gpu"
       ],
-      "governance": "GitHub organization hosting Tutti; formal maintainer roster is not publicly specified",
-      "last_verified": "2026-09",
+      "governance": "Tencent DCPD initiated open-source community; formal maintainer roster not publicly specified",
+      "last_verified": "2026-12",
       "linked_companies": []
     }
   },
@@ -25075,7 +26891,8 @@
         "SGLang"
       ],
       "projects": [
-        "MoE-Lightning"
+        "MoE-Lightning",
+        "EAT"
       ],
       "areas": [
         "llm-serving",
@@ -25088,7 +26905,7 @@
         "PhD Student"
       ],
       "confidence": "verified",
-      "last_verified": "2026-09",
+      "last_verified": "2026-11",
       "relations": [
         "{\"target\":\"company/Inferact/Ion Stoica\",\"type\":[\"advisor\",\"paper-coauthor\",\"research-collaboration\"],\"confidence\":\"high\",\"evidence\":[\"https://shiyicao.com/\",\"https://shiyicao.com/data/Resume.pdf\",\"https://doi.org/10.1145/3669940.3707267\"]}",
         "{\"target\":\"company/Inferact/Joseph Gonzalez\",\"type\":[\"advisor\",\"paper-coauthor\",\"research-collaboration\"],\"confidence\":\"high\",\"evidence\":[\"https://shiyicao.com/\",\"https://shiyicao.com/data/Resume.pdf\"]}",
@@ -25830,7 +27647,7 @@
       "website": "https://syfi.cs.washington.edu/",
       "country": "USA",
       "city": "Seattle, WA",
-      "last_verified": "2026-09"
+      "last_verified": "2026-11"
     }
   },
   {
@@ -26418,7 +28235,8 @@
       ],
       "projects": [
         "Tutti",
-        "GeminiFS"
+        "GeminiFS",
+        "Phoenix"
       ],
       "areas": [
         "storage-systems",
@@ -26431,10 +28249,11 @@
       "roles": [
         "Distinguished Professor",
         "Tutti Paper Author",
-        "GeminiFS Paper Author"
+        "GeminiFS Paper Author",
+        "Phoenix Paper Author"
       ],
       "confidence": "verified",
-      "last_verified": "2026-09",
+      "last_verified": "2026-12",
       "relations": [
         "{\"target\":\"university/厦门大学/Shi Qiu\",\"type\":[\"student\",\"paper-coauthor\",\"research-collaboration\"],\"project\":\"Tutti / GeminiFS\",\"confidence\":\"high\",\"evidence\":[\"https://www.qiushi.host/\",\"https://www.cs.sjtu.edu.cn/jiaoshiml/zhangyiming.html\",\"https://www.usenix.org/conference/fast25/presentation/qiu\",\"https://arxiv.org/abs/2605.03375\"]}"
       ]
@@ -27010,6 +28829,8 @@
         "Beihang University"
       ],
       "linked_people": [
+        "community/qhy991/EngineTailor/Haiyan Qin",
+        "community/qhy991/EngineTailor/Wang Kang",
         "community/yzygitzh/RoofLang/Peng Cheng",
         "company/深度求索/邵智宏 Zhihong Shao"
       ],
@@ -27562,7 +29383,8 @@
       ],
       "projects": [
         "Tutti",
-        "GeminiFS"
+        "GeminiFS",
+        "Phoenix"
       ],
       "areas": [
         "gpu-storage",
@@ -27577,10 +29399,11 @@
         "Ph.D. Student",
         "Tutti Paper Author",
         "GeminiFS Paper Author",
+        "Phoenix Paper Author",
         "Tutti Community Contact"
       ],
       "confidence": "verified",
-      "last_verified": "2026-09",
+      "last_verified": "2026-12",
       "relations": [
         "{\"target\":\"university/上海交通大学/张一鸣 Yiming Zhang\",\"type\":[\"advisor\",\"paper-coauthor\",\"research-collaboration\"],\"project\":\"Tutti / GeminiFS\",\"confidence\":\"high\",\"evidence\":[\"https://www.qiushi.host/\",\"https://www.usenix.org/conference/fast25/presentation/qiu\",\"https://arxiv.org/abs/2605.03375\"]}"
       ]
@@ -27858,6 +29681,7 @@
         "agentic-systems"
       ],
       "linked_people": [
+        "community/qhy991/EngineTailor/Rui Wan",
         "company/月之暗面/Guanduo Chen"
       ],
       "last_verified": "2026-09"
@@ -30083,9 +31907,12 @@
       ],
       "projects": [
         "DeepSeek Harness",
-        "Humanize"
+        "Humanize",
+        "EAT",
+        "RSI-Harness",
+        "InferRSI"
       ],
-      "last_verified": "2026-10"
+      "last_verified": "2026-11"
     }
   },
   {
@@ -30112,9 +31939,12 @@
       ],
       "projects": [
         "AI-Infra-Auto-Driven-SKILLS",
-        "Ascend Agent Skills"
+        "Ascend Agent Skills",
+        "InferRSI",
+        "MindIE Agent",
+        "xLLM Workflow"
       ],
-      "last_verified": "2026-10"
+      "last_verified": "2026-11"
     }
   },
   {
@@ -30226,6 +32056,7 @@
         "Multi-token Prediction"
       ],
       "projects": [
+        "DeepInfer",
         "vLLM",
         "SGLang",
         "Splash",
@@ -30282,7 +32113,8 @@
         "ModelSphere",
         "vllm-rlt",
         "OpenVINO GenAI",
-        "TensorRT-LLM"
+        "TensorRT-LLM",
+        "Evolving Infra"
       ],
       "last_verified": "2026-10"
     }
@@ -30323,9 +32155,10 @@
         "Tutti",
         "PegaFlow",
         "Splash",
-        "vLLM-Ascend"
+        "vLLM-Ascend",
+        "MFlashKV"
       ],
-      "last_verified": "2026-10"
+      "last_verified": "2026-12"
     }
   },
   {
@@ -30537,9 +32370,10 @@
         "Tutti",
         "YuanRong DataSystem",
         "Splash",
-        "vLLM-Ascend"
+        "vLLM-Ascend",
+        "MFlashKV"
       ],
-      "last_verified": "2026-10"
+      "last_verified": "2026-12"
     }
   },
   {
@@ -30570,13 +32404,55 @@
       ],
       "projects": [
         "MetaInfer",
+        "Kern",
+        "VibeSys",
         "RoofLang",
         "GEAK",
         "Hyperloom",
         "CANNBot",
-        "FlashInfer-Bench"
+        "FlashInfer-Bench",
+        "EAT",
+        "InferRSI",
+        "SEIS",
+        "msModeling",
+        "xLLM Workflow",
+        "EngineTailor"
       ],
-      "last_verified": "2026-10"
+      "last_verified": "2026-12"
+    }
+  },
+  {
+    "id": "concept/inference/optimization/Model-Specialized Inference Engine",
+    "path": "concept/inference/optimization/Model-Specialized Inference Engine.md",
+    "name": "Model-Specialized Inference Engine",
+    "type": "concept",
+    "category": "concept",
+    "frontmatter": {
+      "type": "concept",
+      "name": "Model-Specialized Inference Engine",
+      "aliases": [
+        "Inference Engine Specialization",
+        "Bespoke Inference Serving",
+        "Purpose-Built Inference Engine",
+        "专用推理引擎生成"
+      ],
+      "domain": "inference",
+      "topic": "optimization",
+      "related_concepts": [
+        "Agentic Inference Optimization",
+        "Agentic Kernel Optimization",
+        "Inference Scheduling",
+        "Parallelism",
+        "KV Cache Management"
+      ],
+      "projects": [
+        "Flare",
+        "Kern",
+        "MetaInfer",
+        "VibeSys",
+        "EngineTailor"
+      ],
+      "last_verified": "2026-12"
     }
   },
   {
@@ -30604,9 +32480,10 @@
         "P-D Disaggregation"
       ],
       "projects": [
+        "DeepInfer",
         "vLLM"
       ],
-      "last_verified": "2026-09"
+      "last_verified": "2026-10"
     }
   },
   {
@@ -30632,9 +32509,10 @@
         "Expert Parallelism"
       ],
       "projects": [
+        "DeepInfer",
         "vLLM"
       ],
-      "last_verified": "2026-09"
+      "last_verified": "2026-10"
     }
   },
   {
@@ -30661,6 +32539,7 @@
         "Tensor Parallelism"
       ],
       "projects": [
+        "DeepInfer",
         "vLLM",
         "DeepEP",
         "DeepEP-Ascend",
@@ -30881,7 +32760,8 @@
         "vllm-rlt",
         "GPUStack",
         "Ray Serve",
-        "vLLM Production Stack"
+        "vLLM Production Stack",
+        "Evolving Infra"
       ],
       "last_verified": "2026-10"
     }
@@ -30918,9 +32798,11 @@
         "AIBrix",
         "KServe",
         "MindIE-Motor",
-        "ModelSphere"
+        "ModelSphere",
+        "Kinference",
+        "Evolving Infra"
       ],
-      "last_verified": "2026-10"
+      "last_verified": "2026-11"
     }
   },
   {
@@ -30950,9 +32832,10 @@
         "llm-d",
         "NVIDIA Dynamo",
         "AIBrix",
-        "Gateway API Inference Extension"
+        "Gateway API Inference Extension",
+        "Kinference"
       ],
-      "last_verified": "2026-10"
+      "last_verified": "2026-11"
     }
   },
   {
@@ -30997,9 +32880,10 @@
         "ModelSphere",
         "GPUStack",
         "Ray Serve",
-        "vLLM Production Stack"
+        "vLLM Production Stack",
+        "Kinference"
       ],
-      "last_verified": "2026-10"
+      "last_verified": "2026-11"
     }
   },
   {
@@ -31124,7 +33008,8 @@
         "MindIE-Motor",
         "ModelSphere",
         "vllm-rlt",
-        "PegaFlow"
+        "PegaFlow",
+        "Evolving Infra"
       ],
       "last_verified": "2026-10"
     }
@@ -31347,6 +33232,7 @@
       ],
       "projects": [
         "KDA",
+        "ForgeKernel",
         "MetaInfer",
         "Croqtile",
         "GEAK",
@@ -31357,6 +33243,7 @@
         "KernelBlaster",
         "CUDA-Agent",
         "K-Search",
+        "EAT",
         "AdaExplore",
         "Astra",
         "CUDAMaster",
@@ -31374,7 +33261,7 @@
         "FlashInfer-Bench",
         "TIRx Harness"
       ],
-      "last_verified": "2026-10"
+      "last_verified": "2026-11"
     }
   },
   {
@@ -31747,9 +33634,10 @@
         "PegaFlow",
         "3FS",
         "Edge0",
-        "Splash"
+        "Splash",
+        "MFlashKV"
       ],
-      "last_verified": "2026-10"
+      "last_verified": "2026-12"
     }
   },
   {
@@ -31993,11 +33881,13 @@
         "Point-to-Point Transfer"
       ],
       "projects": [
+        "Phoenix",
         "Tutti",
         "NIXL",
-        "Mooncake"
+        "Mooncake",
+        "MFlashKV"
       ],
-      "last_verified": "2026-10"
+      "last_verified": "2026-12"
     }
   },
   {
@@ -32061,9 +33951,10 @@
         "PegaFlow",
         "LMCache",
         "FlexKV",
-        "Splash"
+        "Splash",
+        "MFlashKV"
       ],
-      "last_verified": "2026-10"
+      "last_verified": "2026-12"
     }
   }
 ]

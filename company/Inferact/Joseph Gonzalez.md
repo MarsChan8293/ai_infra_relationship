@@ -6,10 +6,10 @@ current_affiliations: ["UC Berkeley","Inferact"]
 schools:
   - "UC Berkeley"
 communities: [vLLM, SGLang, LMSYS]
-projects: [EAT]
-roles: [Professor, Sky Lab Founding Member, Inferact Founding Member, LMSYS Advisor]
 linked_companies:
   - "company/Inferact/Inferact"
+projects: [EAT]
+roles: [Professor, Sky Lab Founding Member, Inferact Founding Member, LMSYS Advisor]
 areas: ["llm-inference"]
 last_verified: "2026-11"
 relations:

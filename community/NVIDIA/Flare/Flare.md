@@ -4,6 +4,7 @@ name: Flare
 aliases: ["Hyperflare", "Flare Local Inference"]
 linked_concepts:
   - "concept/inference/optimization/Model-Specialized Inference Engine"
+linked_people: []
 layer: inference-engine
 status: active
 maturity: research-prototype
@@ -22,9 +23,10 @@ hardware:
   - nvidia
 integrations:
   - FlashInfer
-companies:
-  - NVIDIA
+companies: ["NVIDIA"]
 last_verified: "2026-11"
+linked_companies:
+  - "company/NVIDIA/NVIDIA"
 ---
 
 # Flare / Hyperflare
@@ -87,3 +89,21 @@ RTX PRO 5000 Blackwell 属于 SM120 类目标硬件，在架构方向上适合�
 - https://github.com/NVIDIA/hyperflare-inference/blob/main/README.md
 - https://github.com/NVIDIA/hyperflare-inference/blob/main/docs/core-design.md
 - https://github.com/NVIDIA/hyperflare-inference/blob/main/docs/model-preparation.md
+
+<!-- BEGIN AUTO PROJECT CONCEPTS -->
+## 关联概念（自动汇总）
+
+以下概念由 canonical Concept 节点的 `projects:` 反向汇总。它表示该 Concept 页面已有直接公开证据将本项目列为实现/支持者；本区块是派生视图，不应手工维护，也不会从 `areas` 或关键词自动推断。
+
+- [[concept/inference/optimization/Model-Specialized Inference Engine|Model-Specialized Inference Engine]]
+
+<!-- END AUTO PROJECT CONCEPTS -->
+
+<!-- BEGIN AUTO COMMUNITY COMPANY LINKS -->
+## 关联公司（自动汇总）
+
+以下关系由公司页与本社区/项目页的显式元数据双向汇总。仅表示可核验的组织级关联，不因员工个人贡献自动推断公司治理或所有权。
+
+- [[company/NVIDIA/NVIDIA|NVIDIA]]：公司页与社区/项目页均有显式记录。
+
+<!-- END AUTO COMMUNITY COMPANY LINKS -->

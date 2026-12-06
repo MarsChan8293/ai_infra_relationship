@@ -4,7 +4,7 @@
 
 - School nodes: 49
 - Schools with ≥1 linked person: 47
-- Reverse person-school associations: 226
+- Reverse person-school associations: 229
 - Audit errors: 0
 
 | School | Linked people |
@@ -19,6 +19,7 @@
 | [[university/University of Washington/University of Washington\|University of Washington]] | 6 |
 | [[university/Massachusetts Institute of Technology/Massachusetts Institute of Technology\|Massachusetts Institute of Technology]] | 5 |
 | [[university/Stanford University/Stanford University\|Stanford University]] | 4 |
+| [[university/北京航空航天大学/北京航空航天大学\|北京航空航天大学]] | 4 |
 | [[university/华南理工大学/华南理工大学\|华南理工大学]] | 4 |
 | [[university/厦门大学/厦门大学\|厦门大学]] | 4 |
 | [[university/UCLA/UCLA\|UCLA]] | 3 |
@@ -26,9 +27,9 @@
 | [[university/Harvard University/Harvard University\|Harvard University]] | 2 |
 | [[university/Stony Brook University/Stony Brook University\|Stony Brook University]] | 2 |
 | [[university/University of Texas at Austin/University of Texas at Austin\|University of Texas at Austin]] | 2 |
-| [[university/北京航空航天大学/北京航空航天大学\|北京航空航天大学]] | 2 |
 | [[university/北京邮电大学/北京邮电大学\|北京邮电大学]] | 2 |
 | [[university/四川大学/四川大学\|四川大学]] | 2 |
+| [[university/复旦大学/复旦大学\|复旦大学]] | 2 |
 | [[university/香港中文大学/香港中文大学\|香港中文大学]] | 2 |
 | [[university/香港科技大学/香港科技大学\|香港科技大学]] | 2 |
 | [[university/Binghamton University/Binghamton University\|Binghamton University]] | 1 |
@@ -51,7 +52,6 @@
 | [[university/中山大学/中山大学\|中山大学]] | 1 |
 | [[university/华中科技大学/华中科技大学\|华中科技大学]] | 1 |
 | [[university/南京大学/南京大学\|南京大学]] | 1 |
-| [[university/复旦大学/复旦大学\|复旦大学]] | 1 |
 | [[university/江南大学/江南大学\|江南大学]] | 1 |
 | [[university/电子科技大学/电子科技大学\|电子科技大学]] | 1 |
 | [[university/西交利物浦大学/西交利物浦大学\|西交利物浦大学]] | 1 |

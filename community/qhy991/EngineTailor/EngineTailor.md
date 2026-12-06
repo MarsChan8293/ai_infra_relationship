@@ -1,6 +1,17 @@
 ---
 type: project
 name: EngineTailor
+linked_people:
+  - "community/qhy991/EngineTailor/Haiyan Qin"
+  - "community/qhy991/EngineTailor/Jinchen Han"
+  - "community/qhy991/EngineTailor/Rui Wan"
+  - "community/qhy991/EngineTailor/Shulin Zeng"
+  - "community/qhy991/EngineTailor/Wang Kang"
+  - "company/无问芯穹/戴国浩 Guohao Dai"
+  - "company/无问芯穹/汪玉 Yu Wang"
+linked_concepts:
+  - "concept/inference/optimization/Agentic Inference Optimization"
+  - "concept/inference/optimization/Model-Specialized Inference Engine"
 layer: optimization
 status: active
 maturity: research-prototype
@@ -11,6 +22,7 @@ hardware: [nvidia, apple-silicon]
 integrations: [Humanize, CUTLASS]
 code_availability: public
 last_verified: "2026-12"
+linked_companies: []
 ---
 # EngineTailor
 
@@ -55,3 +67,28 @@ PolyForm Noncommercial 1.0.0；公开源码不等于 OSI 开源或商用许可�
 - https://qhy991.github.io/
 - https://github.com/qhy991/apxinf-metal
 - https://github.com/qhy991/apxinf-mario-demo
+
+<!-- BEGIN AUTO PROJECT PEOPLE -->
+## 关联人物（自动汇总）
+
+以下人物由其 `projects:` / `communities:`（含兼容旧字段）反向汇总，只表示公开可核验的项目或社区参与，不自动推断雇佣、同事或治理关系。
+
+- [[community/qhy991/EngineTailor/Haiyan Qin|Haiyan Qin]]：项目关联；人物页已明确记录该项目。
+- [[community/qhy991/EngineTailor/Jinchen Han|Jinchen Han]]：项目关联；人物页已明确记录该项目。
+- [[community/qhy991/EngineTailor/Rui Wan|Rui Wan]]：项目关联；人物页已明确记录该项目。
+- [[community/qhy991/EngineTailor/Shulin Zeng|Shulin Zeng]]：项目关联；人物页已明确记录该项目。
+- [[community/qhy991/EngineTailor/Wang Kang|Wang Kang]]：项目关联；人物页已明确记录该项目。
+- [[company/无问芯穹/戴国浩 Guohao Dai|戴国浩（Guohao Dai）]]：项目关联；人物页已明确记录该项目。
+- [[company/无问芯穹/汪玉 Yu Wang|汪玉（Yu Wang）]]：项目关联；人物页已明确记录该项目。
+
+<!-- END AUTO PROJECT PEOPLE -->
+
+<!-- BEGIN AUTO PROJECT CONCEPTS -->
+## 关联概念（自动汇总）
+
+以下概念由 canonical Concept 节点的 `projects:` 反向汇总。它表示该 Concept 页面已有直接公开证据将本项目列为实现/支持者；本区块是派生视图，不应手工维护，也不会从 `areas` 或关键词自动推断。
+
+- [[concept/inference/optimization/Agentic Inference Optimization|Agentic Inference Optimization]]
+- [[concept/inference/optimization/Model-Specialized Inference Engine|Model-Specialized Inference Engine]]
+
+<!-- END AUTO PROJECT CONCEPTS -->

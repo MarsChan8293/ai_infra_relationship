@@ -1,6 +1,7 @@
 ---
 type: project
 name: Buoyant Gateway
+linked_people: []
 layer: gateway
 status: active
 repository: https://github.com/BuoyantIO/gateway
@@ -12,6 +13,7 @@ integrations:
 code_availability: public
 maturity: unknown
 last_verified: "2026-12"
+linked_companies: []
 ---
 # Buoyant Gateway
 

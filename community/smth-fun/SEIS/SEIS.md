@@ -1,6 +1,9 @@
 ---
 type: project
 name: "SEIS"
+linked_people: []
+linked_concepts:
+  - "concept/inference/optimization/Agentic Inference Optimization"
 layer: optimization
 status: active
 maturity: research-prototype
@@ -16,6 +19,7 @@ areas:
 hardware:
   - nvidia
 last_verified: "2026-11"
+linked_companies: []
 ---
 
 # SEIS
@@ -43,3 +47,12 @@ SEIS（Self-Evolving Inference Systems）使用 Coding Agent 跨轮修改 mini-S
 - https://github.com/smth-fun/self-evolving-inference-system
 - https://github.com/nehzux/SEIS
 - https://arxiv.org/abs/2610.04646
+
+<!-- BEGIN AUTO PROJECT CONCEPTS -->
+## 关联概念（自动汇总）
+
+以下概念由 canonical Concept 节点的 `projects:` 反向汇总。它表示该 Concept 页面已有直接公开证据将本项目列为实现/支持者；本区块是派生视图，不应手工维护，也不会从 `areas` 或关键词自动推断。
+
+- [[concept/inference/optimization/Agentic Inference Optimization|Agentic Inference Optimization]]
+
+<!-- END AUTO PROJECT CONCEPTS -->

@@ -1,6 +1,7 @@
 ---
 type: project
 name: "Metrale Engine"
+linked_people: []
 layer: inference-engine
 status: active
 code_availability: public
@@ -19,6 +20,7 @@ integrations: []
 companies: []
 company_relation: community-led
 last_verified: "2026-10"
+linked_companies: []
 ---
 
 # Metrale Engine

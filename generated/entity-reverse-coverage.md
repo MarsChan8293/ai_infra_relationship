@@ -7,10 +7,10 @@
 - Company-person associations: 238
 - Email-domain-supported associations: 37
 - People with generated linked_companies: 235
-- Project/community nodes: 241
-- Project/community nodes with ≥1 linked person: 123
-- Project/community-person associations: 601
-- Non-company affiliations recognized and routed elsewhere: 109
+- Project/community nodes: 286
+- Project/community nodes with ≥1 linked person: 127
+- Project/community-person associations: 614
+- Non-company affiliations recognized and routed elsewhere: 110
 - Unresolved source values (backlog, non-fatal): 31
 - Audit errors: 0
 
@@ -96,6 +96,7 @@
 | [[community/volcano-sh/Volcano/Volcano\|Volcano]] | 8 |
 | [[community/vllm-project/AIBrix/AIBrix\|AIBrix]] | 7 |
 | [[community/NVIDIA/CUTLASS/CUTLASS\|CUTLASS]] | 7 |
+| [[community/qhy991/EngineTailor/EngineTailor\|EngineTailor]] | 7 |
 | [[community/flagos-ai/FlagGems/FlagGems\|FlagGems]] | 7 |
 | [[community/InfiniTensor/InfiniLM\|InfiniLM]] | 7 |
 | [[community/InfiniTensor/InfiniTensor\|InfiniTensor]] | 7 |
@@ -129,6 +130,7 @@
 | [[community/deepseek-ai/DeepSeek-Infra/DeepJIT\|DeepJIT]] | 3 |
 | [[community/LLMServe/DistServe/DistServe\|DistServe]] | 3 |
 | [[community/deepseek-ai/DeepSeek-Infra/DualPipe\|DualPipe]] | 3 |
+| [[community/UC Berkeley/EAT/EAT\|EAT]] | 3 |
 | [[community/FlashML-org/FreeToken/FreeToken\|FreeToken]] | 3 |
 | [[community/InfiniTensor/InfiniCCL\|InfiniCCL]] | 3 |
 | [[community/InternLM/LMDeploy/LMDeploy\|LMDeploy]] | 3 |
@@ -156,11 +158,13 @@
 | [[community/ollama/Ollama/Ollama\|Ollama]] | 2 |
 | [[community/siliconflow/OneDiff/OneDiff\|OneDiff]] | 2 |
 | [[community/Oneflow-Inc/OneFlow/OneFlow\|OneFlow]] | 2 |
+| [[community/xPU-IO/Phoenix/Phoenix\|Phoenix]] | 2 |
 | [[community/apache/Spark/Spark\|Spark]] | 2 |
 | [[community/tile-ai/TileScale/TileScale\|TileScale]] | 2 |
 | [[community/xPU-IO/Tutti/Tutti\|Tutti]] | 2 |
 | [[community/openEuler/openYuanRong/openYuanRong\|openYuanRong]] | 2 |
 | [[community/deepseek-ai/DeepSeek-Infra/smallpond\|smallpond]] | 2 |
+| [[community/infinigence/ApxInf/ApxInf\|ApxInf]] | 1 |
 | [[community/thu-pacman/Chitu/Chitu\|Chitu]] | 1 |
 | [[community/deepseek-ai/DeepSeek-Infra/EPLB\|EPLB]] | 1 |
 | [[community/flagos-ai/FlagAttention/FlagAttention\|FlagAttention]] | 1 |

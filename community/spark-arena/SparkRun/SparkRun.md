@@ -1,6 +1,7 @@
 ---
 type: project
 name: "SparkRun"
+linked_people: []
 layer: distributed-serving
 status: active
 code_availability: public
@@ -18,6 +19,7 @@ integrations: []
 companies: []
 company_relation: community-led
 last_verified: "2026-10"
+linked_companies: []
 ---
 
 # SparkRun

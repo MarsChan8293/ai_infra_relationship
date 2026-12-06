@@ -1,6 +1,9 @@
 ---
 type: project
 name: "msModeling"
+linked_people: []
+linked_concepts:
+  - "concept/inference/optimization/Agentic Inference Optimization"
 layer: optimization
 status: active
 maturity: research-prototype
@@ -17,6 +20,7 @@ areas:
 hardware:
   - ascend
 last_verified: "2026-11"
+linked_companies: []
 ---
 
 # msModeling
@@ -44,3 +48,12 @@ Serving 模拟在延迟/SLO 约束下搜索 PP、PD 及 Batch/并行策略；Opt
 - https://github.com/Ascend/msmodeling
 - https://github.com/Ascend/msmodeling/blob/main/docs/en/user_guide/msmodeling_optix_user_guide.md
 - https://github.com/Ascend/msmodeling/blob/main/README_EN.md
+
+<!-- BEGIN AUTO PROJECT CONCEPTS -->
+## 关联概念（自动汇总）
+
+以下概念由 canonical Concept 节点的 `projects:` 反向汇总。它表示该 Concept 页面已有直接公开证据将本项目列为实现/支持者；本区块是派生视图，不应手工维护，也不会从 `areas` 或关键词自动推断。
+
+- [[concept/inference/optimization/Agentic Inference Optimization|Agentic Inference Optimization]]
+
+<!-- END AUTO PROJECT CONCEPTS -->

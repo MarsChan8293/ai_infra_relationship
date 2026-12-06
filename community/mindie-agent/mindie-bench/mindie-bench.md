@@ -1,6 +1,7 @@
 ---
 type: project
 name: "mindie-bench"
+linked_people: []
 layer: benchmark
 status: active
 maturity: research-prototype
@@ -17,6 +18,7 @@ areas:
 hardware:
   - ascend
 last_verified: "2026-11"
+linked_companies: []
 ---
 
 # mindie-bench

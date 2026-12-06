@@ -2,8 +2,8 @@
 
 Automatically generated from every canonical Markdown node with `type: project` under `company/`, `community/`, and `university/`.
 
-- Projects: 231
-- Source roots: community 203 · company 14 · university 14
+- Projects: 275
+- Source roots: community 247 · company 14 · university 14
 - Fine-grained `layer` metadata is preserved in the table; portal sections fold those layers into a stable navigation taxonomy.
 - Concepts are not included; they remain in `ai_infra_docs/software/concepts`.
 
@@ -11,42 +11,57 @@ Automatically generated from every canonical Markdown node with `type: project` 
 
 | Layer | Projects |
 | --- | ---: |
-| [Inference Engine](#inference-engine) | 29 |
-| [Distributed Serving](#distributed-serving) | 25 |
-| [Gateway / Routing](#gateway) | 2 |
-| [KV Cache](#kv-cache) | 11 |
-| [Storage](#storage) | 2 |
+| [Inference Engine](#inference-engine) | 47 |
+| [Distributed Serving](#distributed-serving) | 31 |
+| [Gateway / Routing](#gateway) | 4 |
+| [KV Cache](#kv-cache) | 12 |
+| [Storage](#storage) | 3 |
 | [Communication / Data Movement](#communication) | 15 |
-| [Runtime / Framework](#runtime) | 38 |
+| [Runtime / Framework](#runtime) | 40 |
 | [Kernel / Operator](#kernel) | 13 |
-| [Compiler / DSL](#compiler) | 16 |
+| [Compiler / DSL](#compiler) | 17 |
 | [Training / Post-training](#training) | 16 |
 | [Scheduler / Orchestration](#scheduler) | 8 |
 | [Device / Resource](#device-resource) | 6 |
-| [Benchmark / Profiling](#benchmark) | 7 |
+| [Benchmark / Profiling](#benchmark) | 8 |
 | [Ecosystem](#ecosystem) | 2 |
-| [Inference Optimization](#optimization) | 33 |
+| [Inference Optimization](#optimization) | 45 |
 | [Other](#other) | 8 |
 
 ## inference-engine
 
-**Inference Engine** · 29 projects
+**Inference Engine** · 47 projects
 
 | Project | Exact layer | Status | Areas | Upstream / source | Integrations | People | Companies | Graph |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- |
+| [[community/infinigence/ApxInf/ApxInf]] | inference-engine | active | edge-inference, embodied-ai, vla, vlm, world-model | `infinigence` | 0 | 1 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=ApxInf) |
+| [[community/Avarok-Cybersecurity/Atlas/Atlas]] | inference-engine | active | rust-runtime, dedicated-inference-engine, dgx-spark, nvfp4, fp8 | `Avarok-Cybersecurity` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Atlas) |
+| [[community/jesdga95/Basalt/Basalt]] | inference-engine | active | blackwell-sm120, moe-expert-offload, nvidia-cuda, low-vram-inference, cpu-gpu-hybrid | `jesdga95` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Basalt) |
 | [[community/thu-pacman/Chitu/Chitu]] | inference-engine |  | llm-serving, inference-engine, heterogeneous-compute, quantization, distributed-serving | `thu-pacman` | 0 | 1 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Chitu) |
+| [[community/JustVugg/Colibri/Colibri]] | inference-engine | active | local-inference, moe-expert-offload, ssd-streaming, cpu-gpu-hybrid, dgx-spark | `JustVugg` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Colibri) |
+| [[community/deepseek-ai/DeepInfer/DeepInfer]] | inference-engine | active | deepseek-v4.1-flash, llm-inference, attention-data-parallel, context-parallelism, expert-parallelism | `deepseek-ai` | 5 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=DeepInfer) |
+| [[community/HawkBearPig/DGPP/DGPP]] | inference-engine | active | dgx-spark, cpp-cuda-runtime, tensor-parallel, roce, nvfp4 | `HawkBearPig` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=DGPP) |
+| [[community/antirez/ds4/ds4]] | inference-engine | active | dedicated-inference-engine, llm-inference, cuda-kernel, ssd-streaming, dgx-spark | `antirez` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=ds4) |
+| [[community/tpurtell/DS41RT/DS41RT]] | inference-engine | active | heterogeneous-inference, attention-ffn-disaggregation, dgx-spark, rtx-pro-6000, roce | `tpurtell` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=DS41RT) |
 | [[community/Edge0-AI/Edge0/Edge0]] | inference-engine | active | moe-inference, ssd-expert-offload, expert-streaming, routing-prediction, int4 | `Edge0-AI` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Edge0) |
+| [[community/rdaum/Eider/Eider]] | inference-engine | active | dgx-spark, rust-runtime, cuda-kernel, nvfp4, low-footprint | `rdaum` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Eider) |
+| [[community/NVIDIA/FasterTransformer/FasterTransformer]] | inference-engine | deprecated | transformer-inference, cuda-kernels, legacy-inference-engine | `NVIDIA` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=FasterTransformer) |
+| [[community/NVIDIA/Flare/Flare]] | inference-engine | active | local-inference, agent-serving, model-preparation, cuda-graph, kv-cache | `NVIDIA` | 1 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Flare) |
 | [[university/浙江大学/FloE]] | inference-engine |  | llm-inference, moe, memory-optimization, parameter-offload, pcie | `university:浙江大学` | 0 | 2 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=FloE) |
 | [[community/FlashML-org/FreeToken/FreeToken]] | inference-engine |  | llm-inference, moe-inference, edge-inference, cpu-gpu-coexecution, expert-caching | `FlashML-org` | 0 | 3 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=FreeToken) |
+| [[community/kindlingai/gr8/gr8]] | inference-engine | active | dgx-spark, native-cuda, roce, tensor-parallel, glm | `kindlingai` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=gr8) |
 | [[university/浙江大学/HMI]] | inference-engine |  | multi-tenant-serving, memory-management, parameter-swapping, prefetch, pipeline | `university:浙江大学` | 0 | 1 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=HMI) |
+| [[community/gpillon/Ignis/Ignis]] | inference-engine | active | rtx-pro-6000, blackwell-sm120, agent-serving, rust-runtime, nvfp4 | `gpillon` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Ignis) |
 | [[community/InfiniTensor/InfiniLM]] | inference-engine |  | llm-inference, paged-attention, cuda-graph, tensor-parallel, pipeline-parallel | `InfiniTensor` | 0 | 7 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=InfiniLM) |
 | [[community/InfiniTensor/InfiniTensor]] | inference-engine |  | inference-engine, tensor-compiler, hardware-backend, heterogeneous-compute, cuda-graph | `InfiniTensor` | 0 | 7 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=InfiniTensor) |
+| [[community/pegainfer-project/kern/kern]] | inference-engine | active | llm-inference, dedicated-inference-engine, inference-framework-generation, agentic-inference-optimization, inference-rsi | `pegainfer-project` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Kern) |
 | [[community/kvcache-ai/KTransformers/KTransformers]] | inference-engine | active | heterogeneous-inference, cpu-gpu-offload, moe-inference | `kvcache-ai` | 0 | 18 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=KTransformers) |
 | [[company/Together AI/Ladder Residual]] | inference-engine |  | llm-inference, tensor-parallelism, communication-overlap, distributed-inference, tensor-parallel-inference | `company:Together AI` | 0 | 1 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Ladder%20Residual) |
 | [[community/ModelTC/LightLLM/LightLLM]] | inference-engine | active | llm-serving, distributed-inference, token-generation | `ModelTC` | 0 | 9 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=LightLLM) |
 | [[university/香港中文大学/LiveServe]] | inference-engine |  | realtime-serving, multimodal-serving, kv-cache, scheduling, audio-serving | `university:香港中文大学` | 0 | 2 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=LiveServe) |
 | [[community/ggml-org/llama.cpp/llama.cpp]] | inference-engine | active | llm-inference, vlm-inference, local-inference, edge-inference, quantization | `ggml-org` | 0 | 1 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=llama.cpp) |
 | [[community/InternLM/LMDeploy/LMDeploy]] | inference-engine |  | llm-inference, model-serving, quantization, cuda-kernels, kv-cache | `InternLM` | 0 | 3 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=LMDeploy) |
+| [[community/Metrale/Metrale-Engine/Metrale-Engine]] | inference-engine | active | rust-runtime, cuda-kernel, dgx-spark, dedicated-inference-engine, nvfp4 | `Metrale` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Metrale%20Engine) |
 | [[community/Ascend/MindIE-LLM/MindIE-LLM]] | inference-engine | active | llm-inference, ascend-inference | `Ascend` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=MindIE-LLM) |
 | [[community/Ascend/MindIE-SD/MindIE-SD]] | inference-engine | active | diffusion-inference, ascend-inference | `Ascend` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=MindIE-SD) |
 | [[university/UC Berkeley/MoE-Lightning]] | inference-engine |  | moe-inference, heterogeneous-inference, cpu-gpu-offloading, memory-optimization | `university:UC Berkeley` | 0 | 3 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=MoE-Lightning) |
@@ -54,10 +69,13 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | [[company/Intel/OpenVINO GenAI]] | inference-engine |  | llm-inference, genai, continuous-batching, kv-cache, speculative-decoding | `company:Intel` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=OpenVINO%20GenAI) |
 | [[community/sgl-project/SGLang/SGLang]] | inference-engine | active | continuous-batching, radix-attention, prefix-caching, tensor-parallel, expert-parallel | `sgl-project` | 5 | 31 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=SGLang) |
 | [[community/siliconflow/SiliconLLM/SiliconLLM]] | inference-engine |  |  | `siliconflow` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=SiliconLLM) |
+| [[community/gittensor-ai-lab/SparkInfer/SparkInfer]] | inference-engine | active | rtx-pro-6000, blackwell-sm120, native-cuda, moe-inference, automated-optimization | `gittensor-ai-lab` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=SparkInfer) |
 | [[community/incoai/Splash/Splash]] | inference-engine | active | local-inference, apple-silicon, metal-kernels, speculative-decoding, continuous-batching | `incoai` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Splash) |
 | [[community/interestingLSY/swiftLLM/swiftLLM]] | inference-engine |  | llm-serving, inference-engine, triton, paged-attention, scheduling | `interestingLSY` | 0 | 1 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=SwiftLLM) |
 | [[community/ashhart/TensorFold/TensorFold]] | inference-engine | active | local-inference, openai-compatible-api, model-specific-kernels, speculative-decoding, multi-token-prediction | `ashhart` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=TensorFold) |
-| [[community/NVIDIA/TensorRT-LLM/TensorRT-LLM]] | inference-engine | active | tensorrt-engine, quantization, speculative-decoding, tensor-parallel, expert-parallel | `NVIDIA` | 1 | 10 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=TensorRT-LLM) |
+| [[community/NVIDIA/TensorRT-Edge-LLM/TensorRT-Edge-LLM]] | inference-engine | active | edge-inference, llm-inference, multimodal-inference, cpp-runtime, nvfp4 | `NVIDIA` | 2 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=TensorRT%20Edge-LLM) |
+| [[community/NVIDIA/TensorRT-LLM/TensorRT-LLM]] | inference-engine | active | tensorrt-engine, quantization, speculative-decoding, tensor-parallel, expert-parallel | `NVIDIA` | 4 | 10 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=TensorRT-LLM) |
+| [[community/sf-stav/veloGB10/veloGB10]] | inference-engine | active | dgx-spark, rust-runtime, tensor-parallel, roce, nvfp4 | `sf-stav` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=veloGB10) |
 | [[community/vllm-project/vLLM/vLLM]] | inference-engine | active | continuous-batching, paged-kv-cache, prefix-caching, speculative-decoding, tensor-parallel | `vllm-project` | 8 | 29 | 6 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=vLLM) |
 | [[community/vllm-project/vLLM-Ascend/vLLM-Ascend]] | inference-engine | active | ascend-inference, vllm-backend | `vllm-project` | 1 | 17 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=vLLM-Ascend) |
 | [[community/vllm-project/vLLM-Omni/vLLM-Omni]] | inference-engine |  | multimodal-inference, disaggregated-inference, diffusion-serving, realtime-serving, data-transfer | `vllm-project` | 0 | 7 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=vLLM-Omni) |
@@ -66,7 +84,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 
 ## distributed-serving
 
-**Distributed Serving** · 25 projects
+**Distributed Serving** · 31 projects
 
 | Project | Exact layer | Status | Areas | Upstream / source | Integrations | People | Companies | Graph |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- |
@@ -75,39 +93,47 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | [[community/bentoml/BentoML/BentoML]] | distributed-serving | active | model-serving, api-service, autoscaling, packaging | `bentoml` | 1 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=BentoML) |
 | [[company/月之暗面/checkpoint-engine]] | distributed-serving | active | reinforcement-learning, weight-transfer, checkpoint-loading, distributed-training, inference-serving | `company:月之暗面` | 3 | 2 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Checkpoint%20Engine) |
 | [[community/LLMServe/DistServe/DistServe]] | distributed-serving |  | llm-serving, prefill-decode-disaggregation, scheduling, slo, distributed-inference | `LLMServe` | 0 | 3 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=DistServe) |
+| [[community/mit-han-lab/Evolving Infra/Evolving Infra]] | distributed-serving | active | agent-adaptive-serving, dynamic-pd-allocation, inference-scheduling, agent-aware-kv-management, distributed-kv-cache | `mit-han-lab` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Evolving%20Infra) |
 | [[company/基流科技/Expert-as-a-Service]] | distributed-serving | unknown | moe-serving, expert-disaggregation, elastic-serving, fault-tolerance, p2p-communication | `company:基流科技` | 0 | 5 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Expert-as-a-Service) |
 | [[community/lmsys-org/FastChat/FastChat]] | distributed-serving |  | llm-serving, openai-compatible-api, model-serving, distributed-serving, evaluation | `lmsys-org` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=FastChat) |
 | [[university/清华大学/FastDecode]] | distributed-serving |  | llm-serving, heterogeneous-inference, kv-cache, cpu-gpu-pipeline | `university:清华大学` | 0 | 2 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=FastDecode) |
 | [[university/Carnegie Mellon University/Catalyst Group/FlexFlow Serve]] | distributed-serving | active | llm-serving, speculative-decoding, distributed-inference, cpu-offload, quantization | `university:Carnegie Mellon University` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=FlexFlow%20Serve) |
 | [[community/kubernetes-sigs/Gateway-API-Inference-Extension/Gateway-API-Inference-Extension]] | distributed-serving | active | inference-pool, inference-aware-routing, gateway-api, multi-cluster-routing, kubernetes | `kubernetes-sigs` | 2 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Gateway%20API%20Inference%20Extension) |
 | [[community/gpustack/GPUStack/GPUStack]] | distributed-serving | active | gpu-cluster, model-serving, inference-orchestration, heterogeneous-compute, model-gateway | `gpustack` | 9 | 5 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=GPUStack) |
+| [[community/openFuyao/InferNex/InferNex]] | distributed-serving | active | distributed-inference, inference-scheduling, kv-aware-routing, autoscaling, ascend-inference | `openFuyao` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=InferNex) |
 | [[community/kserve/KServe/KServe]] | distributed-serving | active | kubernetes-model-serving, llm-inference-service, autoscaling, inference-routing, kubernetes | `kserve` | 2 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=KServe) |
 | [[university/上海交通大学/KunServe]] | distributed-serving |  | llm-serving, memory-management, kv-cache, resource-management, elasticity | `university:上海交通大学` | 0 | 1 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=KunServe) |
 | [[community/BerriAI/LiteLLM/LiteLLM]] | distributed-serving | active | llm-gateway, provider-routing, rate-limiting, cost-tracking, openai-compatible-proxy | `BerriAI` | 0 | 4 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=LiteLLM) |
 | [[community/llm-d/llm-d/llm-d]] | distributed-serving | active | request-routing, kv-aware-routing, pd-disaggregation, worker-pool-orchestration, kubernetes | `llm-d` | 4 | 15 | 5 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=llm-d) |
 | [[community/Etelis/llm-d-resiliency-manager/llm-d-resiliency-manager]] | distributed-serving | active | fault-tolerance, failure-recovery, expert-parallel, rank-exclusion, routing-coordination | `Etelis` | 2 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=llm-d-resiliency-manager) |
 | [[community/LoongServe/LoongServe/LoongServe]] | distributed-serving |  | llm-serving, long-context, sequence-parallelism, kv-cache, scheduling | `LoongServe` | 0 | 4 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=LoongServe) |
+| [[community/ai-dynamo/ModelExpress/ModelExpress]] | distributed-serving | active | weight-loading, model-startup, p2p-rdma, jit-cache-transfer, gpudirect-storage | `ai-dynamo` | 5 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=ModelExpress) |
 | [[community/modelsphere/ModelSphere/ModelSphere]] | distributed-serving | active | kubernetes, llm-serving, cache-aware-routing, autoscaling, pd-disaggregation | `modelsphere` | 2 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=ModelSphere) |
-| [[community/ai-dynamo/Dynamo/Dynamo]] | distributed-serving | active | distributed-inference, disaggregated-serving, kv-aware-routing, cache-management, autoscaling | `ai-dynamo` | 4 | 11 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=NVIDIA%20Dynamo) |
+| [[community/ai-dynamo/Dynamo/Dynamo]] | distributed-serving | active | distributed-inference, disaggregated-serving, kv-aware-routing, cache-management, autoscaling | `ai-dynamo` | 5 | 11 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=NVIDIA%20Dynamo) |
 | [[community/ome-projects/OME/OME]] | distributed-serving | unknown | inference-serving | `ome-projects` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=OME) |
 | [[community/ray-project/Ray-Serve/Ray-Serve]] | distributed-serving | active | distributed-serving, autoscaling, multi-model, pd-disaggregation, prefix-aware-routing | `ray-project` | 2 | 1 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Ray%20Serve) |
 | [[community/lmsys-org/S-LoRA/S-LoRA]] | distributed-serving |  | llm-serving, lora, adapter-serving, memory-management, batching | `lmsys-org` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=S-LoRA) |
-| [[community/triton-inference-server/Triton-Inference-Server/Triton-Inference-Server]] | distributed-serving | active | model-serving, dynamic-batching, multi-framework-serving | `triton-inference-server` | 1 | 4 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Triton%20Inference%20Server) |
+| [[community/spark-arena/SparkRun/SparkRun]] | distributed-serving | active | dgx-spark, deployment, multi-node-inference, recipe-management, cluster-management | `spark-arena` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=SparkRun) |
+| [[community/triton-inference-server/TensorRT-LLM-Backend/TensorRT-LLM-Backend]] | distributed-serving | maintenance | triton-backend, model-serving, inflight-batching, tensorrt-llm | `triton-inference-server` | 2 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=TensorRT-LLM%20Backend) |
+| [[community/triton-inference-server/Triton-Inference-Server/Triton-Inference-Server]] | distributed-serving | active | model-serving, dynamic-batching, multi-framework-serving | `triton-inference-server` | 3 | 4 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Triton%20Inference%20Server) |
+| [[community/triton-inference-server/vLLM-Backend/vLLM-Backend]] | distributed-serving | active | triton-backend, vllm-serving, inflight-batching, paged-attention | `triton-inference-server` | 2 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=vLLM%20Backend) |
 | [[community/vllm-project/production-stack/vLLM Production Stack]] | distributed-serving | active | vllm-production-deployment, kubernetes, request-routing, kv-cache-offloading, observability | `vllm-project` | 2 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=vLLM%20Production%20Stack) |
 | [[community/xLLM-AI/xLLM-service/xLLM-service]] | distributed-serving | active | cluster-serving, request-scheduling, pd-disaggregation, epd-disaggregation, online-offline-scheduling | `xLLM-AI` | 1 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=xLLM-service) |
 
 ## gateway
 
-**Gateway / Routing** · 2 projects
+**Gateway / Routing** · 4 projects
 
 | Project | Exact layer | Status | Areas | Upstream / source | Integrations | People | Companies | Graph |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- |
+| [[community/BuoyantIO/gateway/Buoyant Gateway]] | gateway | active | kubernetes, request-routing, llm-serving | `BuoyantIO` | 2 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Buoyant%20Gateway) |
 | [[community/deepseek-ai/DeepSeek-Infra/deepseek-recipe]] | gateway |  | llm-serving, api-protocol, prompt-encoding, response-parsing, rust | `deepseek-ai` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=deepseek-recipe) |
+| [[community/Kinference-AI/kinference/Kinference]] | gateway | active | kubernetes, llm-serving, request-routing, kv-aware-routing, load-aware-routing | `Kinference-AI` | 3 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Kinference) |
 | [[community/lmsys-org/RouteLLM/RouteLLM]] | gateway |  | llm-routing, inference-cost, model-selection, preference-learning, serving | `lmsys-org` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=RouteLLM) |
 
 ## kv-cache
 
-**KV Cache** · 11 projects
+**KV Cache** · 12 projects
 
 | Project | Exact layer | Status | Areas | Upstream / source | Integrations | People | Companies | Graph |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- |
@@ -118,6 +144,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | [[community/LMCache/LMCache/LMCache]] | kv-cache | active | kv-cache, distributed-kv-cache, offloading, storage-backend, p2p | `LMCache` | 3 | 19 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=LMCache) |
 | [[community/Deep-Spark/lmcache-iluvatar/lmcache-iluvatar]] | kv-cache |  |  | `Deep-Spark` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=lmcache-iluvatar) |
 | [[community/Ascend/MemCache/MemCache]] | kv-cache |  | kv-cache, distributed-storage, prefix-cache, memory-pooling, disaggregated-serving | `Ascend` | 0 | 14 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=MemCache) |
+| [[community/MiniMax-AI/MFlashKV/MFlashKV]] | kv-cache | active | kv-cache, gpu-storage, nvme, ssd-offload, storage-runtime | `MiniMax-AI` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=MFlashKV) |
 | [[community/kvcache-ai/Mooncake/Mooncake]] | kv-cache | active | kv-cache, disaggregated-serving, rdma, data-movement, distributed-storage | `kvcache-ai` | 2 | 21 | 2 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Mooncake) |
 | [[community/novitalabs/pegaflow/pegaflow]] | kv-cache | active | kv-cache, kv-offloading, tiered-cache, rdma, ssd-cache | `novitalabs` | 3 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=PegaFlow) |
 | [[community/xPU-IO/Tutti/Tutti]] | kv-cache |  | kv-cache, gpu-storage, nvme, ssd-offload, llm-serving | `xPU-IO` | 0 | 2 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Tutti) |
@@ -125,12 +152,13 @@ Automatically generated from every canonical Markdown node with `type: project` 
 
 ## storage
 
-**Storage** · 2 projects
+**Storage** · 3 projects
 
 | Project | Exact layer | Status | Areas | Upstream / source | Integrations | People | Companies | Graph |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- |
 | [[community/deepseek-ai/DeepSeek-Infra/3FS]] | storage | active | distributed-file-system, high-throughput-storage, linux | `deepseek-ai` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=3FS) |
 | [[university/厦门大学/GeminiFS]] | storage |  | gpu-storage, filesystem, nvme, direct-storage, ml-systems | `university:厦门大学` | 0 | 2 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=GeminiFS) |
+| [[community/xPU-IO/Phoenix/Phoenix]] | storage |  | gpu-storage, direct-storage-io, nvme, p2p-dma, kv-cache | `xPU-IO` | 2 | 2 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Phoenix) |
 
 ## communication
 
@@ -147,7 +175,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | [[company/月之暗面/MoonEP]] | communication | active | expert-parallelism, communication, moe | `company:月之暗面` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=MoonEP) |
 | [[community/MetaX-MACA/MXDeepEP/MXDeepEP]] | communication |  |  | `MetaX-MACA` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=MXDeepEP) |
 | [[community/NVIDIA/NCCL/NCCL]] | communication | active | all-reduce, all-gather, reduce-scatter, broadcast, point-to-point | `NVIDIA` | 3 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=NCCL) |
-| [[community/ai-dynamo/NIXL/NIXL]] | communication | active | point-to-point-transfer, memory-storage-abstraction, plugin-backends, gpu-direct, storage | `ai-dynamo` | 3 | 9 | 2 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=NIXL) |
+| [[community/ai-dynamo/NIXL/NIXL]] | communication | active | point-to-point-transfer, memory-storage-abstraction, plugin-backends, gpu-direct, storage | `ai-dynamo` | 4 | 9 | 2 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=NIXL) |
 | [[community/ROCm/RCCL/RCCL]] | communication | active | all-reduce, all-gather, reduce-scatter, all-to-all, point-to-point | `ROCm` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=RCCL) |
 | [[community/kvcache-ai/Mooncake/TENT]] | communication |  | data-movement, rdma, heterogeneous-interconnect, fault-tolerance, disaggregated-serving | `kvcache-ai` | 0 | 5 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=TENT) |
 | [[community/OpenUCX/UCX/UCX]] | communication | active | rdma, tcp, shared-memory, gpu-memory, communication-abstraction | `OpenUCX` | 1 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=UCX) |
@@ -156,7 +184,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 
 ## runtime
 
-**Runtime / Framework** · 38 projects
+**Runtime / Framework** · 40 projects
 
 | Project | Exact layer | Status | Areas | Upstream / source | Integrations | People | Companies | Graph |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- |
@@ -191,6 +219,8 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | [[community/openEuler/openYuanRong/openYuanRong]] | runtime |  | serverless, distributed-runtime, scheduling, distributed-data, ai-infrastructure | `openEuler` | 0 | 2 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=openYuanRong) |
 | [[community/Ascend/ops-transformer/ops-transformer]] | runtime | active | transformer-operators, ascend-kernels | `Ascend` | 0 | 3 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=ops-transformer) |
 | [[community/flagos-ai/sglang-plugin-FL/sglang-plugin-FL]] | runtime | active | sglang, heterogeneous-inference, hardware-backend, llm-serving, sglang-plugin | `flagos-ai` | 1 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=sglang-plugin-FL) |
+| [[community/NVIDIA/TensorRT/TensorRT]] | runtime | active | inference-compiler, engine-builder, onnx-parser, plugin-runtime, quantization | `NVIDIA` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=TensorRT) |
+| [[community/NVIDIA/TensorRT-RTX/TensorRT-RTX]] | runtime | active | rtx-inference, jit-optimization, engine-portability, model-deployment | `NVIDIA` | 1 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=TensorRT-RTX) |
 | [[community/lightseekorg/TokenSpeed/TokenSpeed]] | runtime | active | inference-optimization, performance-tooling | `lightseekorg` | 0 | 1 | 4 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=TokenSpeed) |
 | [[community/MooreThreads/torch_musa/torch_musa]] | runtime |  |  | `MooreThreads` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=torch_musa) |
 | [[community/huggingface/Transformers/Transformers]] | runtime | active | model-runtime, text-generation, assisted-generation, speculative-decoding | `huggingface` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Transformers) |
@@ -221,7 +251,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 
 ## compiler
 
-**Compiler / DSL** · 16 projects
+**Compiler / DSL** · 17 projects
 
 | Project | Exact layer | Status | Areas | Upstream / source | Integrations | People | Companies | Graph |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- |
@@ -239,6 +269,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | [[community/tile-ai/TileLang/TileLang-Ascend]] | compiler | active | kernel-dsl, ascend, ascend-a2, ascend-a3, ascendc | `tile-ai` | 2 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=TileLang-Ascend) |
 | [[community/tile-ai/TileLang/TileLang-MLIR-Ascend]] | compiler | active | kernel-dsl, mlir, ascendnpu-ir, ascend, ascend-a2 | `tile-ai` | 2 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=TileLang-MLIR-Ascend) |
 | [[community/mlc-ai/TIRx-Harness/TIRx-Harness]] | compiler | active | agentic-gpu-programming, kernel-authoring, compiler-analysis, correctness-analysis, remote-execution | `mlc-ai` | 1 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=TIRx%20Harness) |
+| [[community/pytorch/Torch-TensorRT/Torch-TensorRT]] | compiler | active | pytorch-compiler, torch-compile, tensorrt-backend, aot-export, gpu-inference | `pytorch` | 1 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Torch-TensorRT) |
 | [[community/triton-lang/Triton/Triton]] | compiler | active | gpu-kernel-dsl, compiler, jit, mlir | `triton-lang` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Triton) |
 | [[community/Lizn-zn/VeriTile/VeriTile]] | compiler | active | formal-verification, triton-style-dsl, kernel-correctness, kernel-refinement, lean4 | `Lizn-zn` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=VeriTile) |
 
@@ -295,7 +326,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 
 ## benchmark
 
-**Benchmark / Profiling** · 7 projects
+**Benchmark / Profiling** · 8 projects
 
 | Project | Exact layer | Status | Areas | Upstream / source | Integrations | People | Companies | Graph |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- |
@@ -304,6 +335,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | [[community/sgl-project/genai-bench/genai-bench]] | benchmark | unknown | benchmarking | `sgl-project` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=genai-bench) |
 | [[community/gpustack/gguf-parser-go/gguf-parser-go]] | benchmark | active | gguf, memory-estimation, throughput-estimation, model-profiling, resource-planning | `gpustack` | 2 | 1 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=GGUF%20Parser) |
 | [[community/SemiAnalysisAI/InferenceX/InferenceX]] | benchmark | active | llm-inference, agentic-inference, continuous-benchmarking, performance-per-dollar, performance-per-watt | `SemiAnalysisAI` | 4 | 4 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=InferenceX) |
+| [[community/mindie-agent/mindie-bench/mindie-bench]] | benchmark | active | ascend-agent-benchmark, isolated-evaluation, correctness-gate, performance-gate, behavioral-oracle | `mindie-agent` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=mindie-bench) |
 | [[community/deepseek-ai/DeepSeek-Infra/profile-data]] | benchmark |  | profiling, moe, expert-parallel, prefill, decode | `deepseek-ai` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=profile-data) |
 | [[community/Gxj230958/TritonAscendBench/TritonAscendBench]] | benchmark | active | kernel-migration, triton-ascend, ascend-910b, correctness, performance | `Gxj230958` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=TritonAscendBench) |
 
@@ -318,7 +350,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 
 ## optimization
 
-**Inference Optimization** · 33 projects
+**Inference Optimization** · 45 projects
 
 | Project | Exact layer | Status | Areas | Upstream / source | Integrations | People | Companies | Graph |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- |
@@ -337,9 +369,13 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | [[community/BytedTsinghua-SIA/CUDA-Agent/CUDA-Agent]] | optimization | active | agentic-kernel-optimization, agentic-rl, cuda, kernel-generation, correctness-verification | `BytedTsinghua-SIA` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=CUDA-Agent) |
 | [[community/清华大学/CUDAMaster/CUDAMaster]] | optimization | unknown | agentic-kernel-optimization, multi-agent, cuda, hardware-aware, profiling | `清华大学` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=CUDAMaster) |
 | [[community/deepseek-ai/DeepSpec/DeepSpec]] | optimization |  | llm-inference, speculative-decoding, draft-model, inference-acceleration | `deepseek-ai` | 0 | 4 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=DeepSpec) |
+| [[community/UC Berkeley/EAT/EAT]] | optimization | active | multi-agent, agent-team-evolution, supervisor-agent, agentic-kernel-optimization, agentic-inference-optimization | `UC Berkeley` | 0 | 3 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=EAT) |
+| [[community/qhy991/EngineTailor/EngineTailor]] | optimization | active | agentic-inference-optimization, model-specialized-inference-engine, kernel-optimization, agent-harness, correctness-gate | `qhy991` | 2 | 7 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=EngineTailor) |
 | [[community/flashinfer-ai/FlashInfer-Bench/FlashInfer-Bench]] | optimization | active | agentic-kernel-optimization, kernel-benchmark, correctness-validation, production-deployment, llm-inference | `flashinfer-ai` | 3 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=FlashInfer-Bench) |
+| [[community/OpenBMB/ForgeKernel/ForgeKernel]] | optimization | active | agentic-kernel-optimization, self-evolving-kernels, architecture-first-curriculum, gpu-profiling, correctness-gate | `OpenBMB` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=ForgeKernel) |
 | [[community/AMD-AGI/GEAK/GEAK]] | optimization | active | agentic-inference-optimization, agentic-kernel-optimization, multi-agent, deterministic-workflow, vllm | `AMD-AGI` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=GEAK) |
 | [[community/AMD-AGI/Hyperloom/Hyperloom]] | optimization | active | agentic-inference-optimization, agentic-kernel-optimization, multi-agent, e2e-validation, recipe-memory | `AMD-AGI` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Hyperloom) |
+| [[community/InferMatrixLab/InferRSI/InferRSI]] | optimization | active | agentic-inference-optimization, controlled-benchmark, correctness-gate, performance-evidence, optimization-campaign | `InferMatrixLab` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=InferRSI) |
 | [[community/UC Berkeley/K-Search/K-Search]] | optimization | active | agentic-kernel-optimization, world-model, tree-search, cuda, flashinfer | `UC Berkeley` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=K-Search) |
 | [[community/NVIDIA/KDA/KDA]] | optimization | active | agentic-kernel-optimization, cuda-kernel, profiling, benchmarking, performance-engineering | `NVIDIA` | 5 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=KDA) |
 | [[community/meta-pytorch/KernelAgent/KernelAgent]] | optimization | active | agentic-kernel-optimization, triton, multi-agent, ncu, roofline | `meta-pytorch` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=KernelAgent) |
@@ -349,12 +385,20 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | [[community/lmsys-org/Lookahead-Decoding/Lookahead-Decoding]] | optimization |  | speculative-decoding, parallel-decoding, llm-inference, latency-optimization | `lmsys-org` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Lookahead%20Decoding) |
 | [[community/kaist-flexml-lab/LoopSpec/LoopSpec]] | optimization | active | self-speculative-decoding, recurrent-language-model, looped-transformer, pipelined-decoding, lossless-decoding | `kaist-flexml-lab` | 1 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=LoopSpec) |
 | [[community/MetaInfer/MetaInfer]] | optimization | active | llm-inference, inference-framework-generation, ai-infra-agent, kernel-optimization, model-porting | `MetaInfer` | 0 | 7 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=MetaInfer) |
+| [[community/mindie-agent/mindie-agent/MindIE Agent]] | optimization | active | ascend-coding-agent, remote-npu-execution, inference-engineering, profiling-diagnostics, knowledge-reuse | `mindie-agent` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=MindIE%20Agent) |
+| [[community/NVIDIA/Model-Optimizer/Model-Optimizer]] | optimization | active | nvfp4-quantization, fp8-quantization, ptq, qat, pruning | `NVIDIA` | 4 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Model%20Optimizer) |
+| [[community/Ascend/msmodeling/msModeling]] | optimization | active | ascend-performance-modeling, serving-autotuning, agent-closed-loop-optimization, parallelism-search, serving-simulation | `Ascend` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=msModeling) |
 | [[community/Ascend/msModelSlim/msModelSlim]] | optimization | active | model-compression, quantization | `Ascend` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=msModelSlim) |
 | [[community/kaistmm/OmniKVQuant/OmniKVQuant]] | optimization | active | kv-cache-quantization, omni-llm, 2bit-kv-cache, training-free, triton-kernel | `kaistmm` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=OmniKVQuant) |
 | [[community/yzygitzh/RoofLang/RoofLang]] | optimization | active | inference-optimization, system-architecture-search, graph-ir, roofline-modeling, discrete-event-simulation | `yzygitzh` | 0 | 4 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=RoofLang) |
+| [[community/OpenRSI-Foundation/RSI-Harness/RSI-Harness]] | optimization | active | recursive-self-improvement, agent-experiment-harness, isolated-judge, long-horizon-optimization, distributed-experiment | `OpenRSI-Foundation` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=RSI-Harness) |
+| [[community/smth-fun/SEIS/SEIS]] | optimization | active | self-evolving-inference-system, agentic-code-evolution, kernel-runtime-cooptimization, frozen-benchmark, experiment-memory | `smth-fun` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=SEIS) |
+| [[community/SakanaAI/ShinkaEvolve/ShinkaEvolve]] | optimization | active | llm-guided-program-evolution, evolutionary-search, agentic-code-mutation, candidate-archive, parallel-evaluation | `SakanaAI` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=ShinkaEvolve) |
 | [[community/sgl-project/SpecForge/SpecForge]] | optimization |  | speculative-decoding, draft-model-training, llm-inference, distributed-training | `sgl-project` | 0 | 1 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=SpecForge) |
 | [[community/NVIDIA/TileGym/TileGym]] | optimization | active | agentic-kernel-development, agent-skills, cutile, kernel-autotuning, benchmarking | `NVIDIA` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=TileGym) |
+| [[community/uw-syfi/vibesys/VibeSys]] | optimization | active | llm-inference, dedicated-inference-engine, inference-framework-generation, agentic-inference-optimization, inference-rsi | `uw-syfi` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=VibeSys) |
 | [[university/Carnegie Mellon University/Catalyst Group/XGrammar]] | optimization | active | structured-generation, constrained-decoding, llm-inference, speculative-decoding | `university:Carnegie Mellon University` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=XGrammar) |
+| [[community/xLLM-AI/xllm-workflow/xLLM Workflow]] | optimization | active | ascend-inference-engineering, agentic-optimization-loop, profiling-analysis, accuracy-validation, benchmark-protocol | `xLLM-AI` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=xLLM%20Workflow) |
 
 ## other
 

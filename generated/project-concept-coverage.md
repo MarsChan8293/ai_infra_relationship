@@ -3,11 +3,11 @@
 由 scripts/audit-project-concept-coverage.py 自动生成。Concept 节点的 projects 字段是人工事实源；Project 页的 linked_concepts 是派生反向视图。
 
 - Status: **pass**
-- Concepts: 78
-- Concepts with project evidence: 78
-- Project-like nodes: 241
-- Projects linked to concepts: 111
-- Concept → Project assertions: 416
+- Concepts: 79
+- Concepts with project evidence: 79
+- Project-like nodes: 286
+- Projects linked to concepts: 128
+- Concept → Project assertions: 454
 - Unresolved project refs: 0
 - Reverse-link mismatches: 0
 
@@ -42,6 +42,7 @@
 | [[community/novitalabs/chord/chord|Chord]] | kernel | [[concept/inference/parallelism/Expert Parallelism|Expert Parallelism]] · [[concept/kernel/gemm/GEMM|GEMM]] · [[concept/kernel/gemm/Grouped GEMM|Grouped GEMM]] · [[concept/kernel/programming/JIT Kernel Compilation|JIT Kernel Compilation]] · [[concept/quantization/Weight-Only Quantization|Weight-Only Quantization]] | 5 |
 | [[community/deepseek-ai/DeepSeek-Infra/DeepGEMM-Ascend|DeepGEMM-Ascend]] | runtime | [[concept/kernel/gemm/GEMM|GEMM]] · [[concept/kernel/gemm/Grouped GEMM|Grouped GEMM]] · [[concept/kernel/programming/JIT Kernel Compilation|JIT Kernel Compilation]] · [[concept/quantization/FP4 Quantization|FP4 Quantization]] · [[concept/quantization/FP8 Quantization|FP8 Quantization]] | 5 |
 | [[community/inclusionAI/humming/humming|Humming]] | kernel | [[concept/inference/parallelism/Expert Parallelism|Expert Parallelism]] · [[concept/kernel/gemm/GEMM|GEMM]] · [[concept/kernel/gemm/Grouped GEMM|Grouped GEMM]] · [[concept/kernel/programming/JIT Kernel Compilation|JIT Kernel Compilation]] · [[concept/quantization/Weight-Only Quantization|Weight-Only Quantization]] | 5 |
+| [[community/MiniMax-AI/MFlashKV/MFlashKV|MFlashKV]] | kv-cache | [[concept/inference/kv-cache/KV Cache Offloading|KV Cache Offloading]] · [[concept/inference/kv-cache/Tiered KV Cache|Tiered KV Cache]] · [[concept/memory/SSD-NVMe Tier|SSD/NVMe Tier]] · [[concept/storage/Direct Storage IO|Direct Storage I/O]] · [[concept/storage/SSD-Backed KV Cache|SSD-Backed KV Cache]] | 5 |
 | [[community/ai-dynamo/NIXL/NIXL|NIXL]] | communication | [[concept/communication/data-movement/Data Movement|Data Movement]] · [[concept/communication/data-movement/GPUDirect RDMA|GPUDirect RDMA]] · [[concept/communication/data-movement/Point-to-Point Transfer|Point-to-Point Transfer]] · [[concept/communication/data-movement/RDMA|RDMA]] · [[concept/storage/Direct Storage IO|Direct Storage I/O]] | 5 |
 | [[community/deepseek-ai/DeepSeek-Infra/TileKernels|TileKernels]] | kernel | [[concept/kernel/optimization/Kernel Fusion|Kernel Fusion]] · [[concept/quantization/FP4 Quantization|FP4 Quantization]] · [[concept/quantization/FP8 Quantization|FP8 Quantization]] · [[concept/quantization/Quantization|Quantization]] · [[concept/quantization/Weight-Activation Quantization|Weight-Activation Quantization]] | 5 |
 | [[community/tile-ai/TileLang/TileLang-MLIR-Ascend|TileLang-MLIR-Ascend]] | compiler | [[concept/compiler/Compiler Lowering|Compiler Lowering]] · [[concept/compiler/Kernel Compiler Pipeline|Kernel Compiler Pipeline]] · [[concept/kernel/attention/Attention Kernel|Attention Kernel]] · [[concept/kernel/gemm/GEMM|GEMM]] · [[concept/kernel/programming/Kernel DSL|Kernel DSL]] | 5 |
@@ -50,11 +51,10 @@
 | [[community/NVIDIA/CUTLASS/CUTLASS|CUTLASS]] | runtime | [[concept/compiler/Layout Optimization|Layout Optimization]] · [[concept/kernel/gemm/Grouped GEMM|Grouped GEMM]] · [[concept/kernel/programming/JIT Kernel Compilation|JIT Kernel Compilation]] · [[concept/kernel/programming/Kernel DSL|Kernel DSL]] | 4 |
 | [[community/deepseek-ai/DeepSeek-Infra/DeepEP|DeepEP]] | communication | [[concept/communication/collectives/All-to-All|All-to-All]] · [[concept/communication/collectives/Collective Communication|Collective Communication]] · [[concept/communication/data-movement/RDMA|RDMA]] · [[concept/inference/parallelism/Expert Parallelism|Expert Parallelism]] | 4 |
 | [[community/deepseek-ai/DeepSeek-Infra/DeepEP-Ascend|DeepEP-Ascend]] | communication | [[concept/communication/collectives/All-to-All|All-to-All]] · [[concept/communication/collectives/Collective Communication|Collective Communication]] · [[concept/inference/parallelism/Expert Parallelism|Expert Parallelism]] · [[concept/kernel/programming/JIT Kernel Compilation|JIT Kernel Compilation]] | 4 |
+| [[community/deepseek-ai/DeepInfer/DeepInfer|DeepInfer]] | inference-engine | [[concept/inference/decoding/Speculative Decoding|Speculative Decoding]] · [[concept/inference/parallelism/Context Parallelism|Context Parallelism]] · [[concept/inference/parallelism/Data Parallelism|Data Parallelism]] · [[concept/inference/parallelism/Expert Parallelism|Expert Parallelism]] | 4 |
+| [[community/mit-han-lab/Evolving Infra/Evolving Infra|Evolving Infra]] | distributed-serving | [[concept/inference/kv-cache/KV Cache Management|KV Cache Management]] · [[concept/inference/scheduling/Inference Scheduling|Inference Scheduling]] · [[concept/inference/scheduling/KV-Aware Routing|KV-Aware Routing]] · [[concept/inference/serving/P-D Disaggregation|P-D Disaggregation]] | 4 |
 | [[community/deepseek-ai/DeepSeek-Infra/FlashMLA|FlashMLA]] | runtime | [[concept/kernel/attention/Attention Kernel|Attention Kernel]] · [[concept/kernel/attention/Sparse Attention|Sparse Attention]] · [[concept/quantization/FP4 Quantization|FP4 Quantization]] · [[concept/quantization/FP8 Quantization|FP8 Quantization]] | 4 |
 | [[community/Ascend/msModelSlim/msModelSlim|msModelSlim]] | optimization | [[concept/quantization/FP4 Quantization|FP4 Quantization]] · [[concept/quantization/FP8 Quantization|FP8 Quantization]] · [[concept/quantization/Quantization|Quantization]] · [[concept/quantization/Weight-Activation Quantization|Weight-Activation Quantization]] | 4 |
-| [[community/InfiniTensor/NineToothed|NineToothed]] | compiler | [[concept/compiler/Autotuning|Autotuning]] · [[concept/compiler/Compiler Lowering|Compiler Lowering]] · [[concept/compiler/Kernel Compiler Pipeline|Kernel Compiler Pipeline]] · [[concept/compiler/Layout Optimization|Layout Optimization]] | 4 |
-| [[company/Intel/OpenVINO GenAI|OpenVINO GenAI]] | inference-engine | [[concept/inference/decoding/Speculative Decoding|Speculative Decoding]] · [[concept/inference/kv-cache/KV Cache Management|KV Cache Management]] · [[concept/inference/kv-cache/Prefix Caching|Prefix Caching]] · [[concept/inference/serving/Continuous Batching|Continuous Batching]] | 4 |
-| [[community/vllm-project/vLLM-Ascend/vLLM-Ascend|vLLM-Ascend]] | inference-engine | [[concept/inference/kv-cache/KV Cache Management|KV Cache Management]] · [[concept/inference/kv-cache/KV Cache Offloading|KV Cache Offloading]] · [[concept/inference/kv-cache/KV Cache Transfer|KV Cache Transfer]] · [[concept/inference/kv-cache/Tiered KV Cache|Tiered KV Cache]] | 4 |
 
 ## Concepts without project evidence
 
@@ -83,7 +83,7 @@
 | memory-hierarchy | 4 | 4 |
 | memory-pooling | 2 | 2 |
 | memory-topology | 1 | 1 |
-| optimization | 3 | 3 |
+| optimization | 4 | 4 |
 | parallelism | 7 | 7 |
 | quantization | 5 | 5 |
 | reliability | 1 | 1 |

@@ -2,26 +2,26 @@
 
 Automatically generated from canonical `type: concept` nodes under `concept/`.
 
-- Concepts: 78
+- Concepts: 79
 - Domains: 9
 
 Stable portal: [[concept]] · Implementation view: [[community/Software|Software]]
 
 ## Inference
 
-27 concepts.
+28 concepts.
 
 ### Agent Knowledge
 
 | Concept | Aliases | Parent | Related | Projects | Graph |
 | --- | --- | --- | ---: | ---: | --- |
-| [[concept/inference/agent/Agent Skill|Agent Skill]] | Agent Skills, Coding Agent Skill, Domain Skill, 智能体技能 |  | 3 | 2 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Agent%20Skill) |
+| [[concept/inference/agent/Agent Skill|Agent Skill]] | Agent Skills, Coding Agent Skill, Domain Skill, 智能体技能 |  | 3 | 5 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Agent%20Skill) |
 
 ### Agent Runtime
 
 | Concept | Aliases | Parent | Related | Projects | Graph |
 | --- | --- | --- | ---: | ---: | --- |
-| [[concept/inference/agent/Agent Harness|Agent Harness]] | Agent Runtime Harness, Agent Execution Harness, 智能体运行时框架 |  | 2 | 2 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Agent%20Harness) |
+| [[concept/inference/agent/Agent Harness|Agent Harness]] | Agent Runtime Harness, Agent Execution Harness, 智能体运行时框架 |  | 2 | 5 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Agent%20Harness) |
 
 ### Decoding
 
@@ -30,34 +30,35 @@ Stable portal: [[concept]] · Implementation view: [[community/Software|Software
 | [[concept/inference/decoding/Multi-token Prediction|Multi-token Prediction]] | Multi-Token Prediction, MTP, Multi Token Prediction, 多Token预测 |  | 1 | 2 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Multi-token%20Prediction) |
 | [[concept/inference/decoding/N-gram Speculation|N-gram Speculation]] | N-gram Speculative Decoding, Prompt Lookup Decoding, Prompt Lookup Speculation, N-gram投机解码 | Speculative Decoding | 1 | 1 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=N-gram%20Speculation) |
 | [[concept/inference/decoding/Self-Speculative Decoding|Self-Speculative Decoding]] | Self Speculative Decoding, Self-Drafting, 自投机解码 | Speculative Decoding | 1 | 2 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Self-Speculative%20Decoding) |
-| [[concept/inference/decoding/Speculative Decoding|Speculative Decoding]] | Speculative Sampling, Spec Decode, 投机解码, 投机推理 |  | 3 | 13 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Speculative%20Decoding) |
+| [[concept/inference/decoding/Speculative Decoding|Speculative Decoding]] | Speculative Sampling, Spec Decode, 投机解码, 投机推理 |  | 3 | 14 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Speculative%20Decoding) |
 
 ### Kv Cache
 
 | Concept | Aliases | Parent | Related | Projects | Graph |
 | --- | --- | --- | ---: | ---: | --- |
 | [[concept/inference/kv-cache/KV Cache|KV Cache]] | Key-Value Cache, KV缓存 |  | 2 | 3 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=KV%20Cache) |
-| [[concept/inference/kv-cache/KV Cache Management|KV Cache Management]] | KV管理, KV缓存管理 | KV Cache | 6 | 13 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=KV%20Cache%20Management) |
-| [[concept/inference/kv-cache/KV Cache Offloading|KV Cache Offloading]] | KV Offloading, KV Cache 卸载, KV缓存卸载 | KV Cache Management | 5 | 10 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=KV%20Cache%20Offloading) |
+| [[concept/inference/kv-cache/KV Cache Management|KV Cache Management]] | KV管理, KV缓存管理 | KV Cache | 6 | 14 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=KV%20Cache%20Management) |
+| [[concept/inference/kv-cache/KV Cache Offloading|KV Cache Offloading]] | KV Offloading, KV Cache 卸载, KV缓存卸载 | KV Cache Management | 5 | 11 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=KV%20Cache%20Offloading) |
 | [[concept/inference/kv-cache/KV Cache Sharing|KV Cache Sharing]] | KV Sharing, Shared KV Cache, KV缓存共享 | KV Cache Management | 2 | 5 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=KV%20Cache%20Sharing) |
 | [[concept/inference/kv-cache/KV Cache Transfer|KV Cache Transfer]] | KV Transfer, KV缓存传输 | KV Cache Management | 3 | 12 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=KV%20Cache%20Transfer) |
 | [[concept/inference/kv-cache/Prefix Caching|Prefix Caching]] | Automatic Prefix Caching, APC, Prefix KV Caching, 前缀缓存 | KV Cache Management | 2 | 6 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Prefix%20Caching) |
 | [[concept/inference/kv-cache/Remote KV Store|Remote KV Store]] | Remote KV Cache Store, Distributed KV Store, Remote KV Cache, 远程KV存储 | KV Cache Management | 4 | 6 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Remote%20KV%20Store) |
-| [[concept/inference/kv-cache/Tiered KV Cache|Tiered KV Cache]] | Hierarchical KV Cache, Multi-tier KV Cache, 分层KV缓存 | KV Cache Management | 5 | 11 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Tiered%20KV%20Cache) |
+| [[concept/inference/kv-cache/Tiered KV Cache|Tiered KV Cache]] | Hierarchical KV Cache, Multi-tier KV Cache, 分层KV缓存 | KV Cache Management | 5 | 12 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Tiered%20KV%20Cache) |
 
 ### Optimization
 
 | Concept | Aliases | Parent | Related | Projects | Graph |
 | --- | --- | --- | ---: | ---: | --- |
-| [[concept/inference/optimization/Agentic Inference Optimization|Agentic Inference Optimization]] | AI Infra Optimization Agent, Autonomous Inference Optimization, Agentic AI Infra Optimization, 智能体推理优化 |  | 7 | 6 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Agentic%20Inference%20Optimization) |
+| [[concept/inference/optimization/Agentic Inference Optimization|Agentic Inference Optimization]] | AI Infra Optimization Agent, Autonomous Inference Optimization, Agentic AI Infra Optimization, 智能体推理优化 |  | 7 | 14 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Agentic%20Inference%20Optimization) |
+| [[concept/inference/optimization/Model-Specialized Inference Engine|Model-Specialized Inference Engine]] | Inference Engine Specialization, Bespoke Inference Serving, Purpose-Built Inference Engine, 专用推理引擎生成 |  | 5 | 5 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Model-Specialized%20Inference%20Engine) |
 
 ### Parallelism
 
 | Concept | Aliases | Parent | Related | Projects | Graph |
 | --- | --- | --- | ---: | ---: | --- |
-| [[concept/inference/parallelism/Context Parallelism|Context Parallelism]] | CP, Context Parallel, 上下文并行 | Parallelism | 3 | 1 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Context%20Parallelism) |
-| [[concept/inference/parallelism/Data Parallelism|Data Parallelism]] | DP, Replica Parallelism, 数据并行 | Parallelism | 1 | 1 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Data%20Parallelism) |
-| [[concept/inference/parallelism/Expert Parallelism|Expert Parallelism]] | EP, MoE Expert Parallelism, 专家并行 | Parallelism | 2 | 5 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Expert%20Parallelism) |
+| [[concept/inference/parallelism/Context Parallelism|Context Parallelism]] | CP, Context Parallel, 上下文并行 | Parallelism | 3 | 2 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Context%20Parallelism) |
+| [[concept/inference/parallelism/Data Parallelism|Data Parallelism]] | DP, Replica Parallelism, 数据并行 | Parallelism | 1 | 2 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Data%20Parallelism) |
+| [[concept/inference/parallelism/Expert Parallelism|Expert Parallelism]] | EP, MoE Expert Parallelism, 专家并行 | Parallelism | 2 | 6 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Expert%20Parallelism) |
 | [[concept/inference/parallelism/Parallelism|Parallelism]] | Model Parallelism, 分布式并行, 并行切分 |  | 6 | 1 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Parallelism) |
 | [[concept/inference/parallelism/Pipeline Parallelism|Pipeline Parallelism]] | PP, Pipeline Model Parallelism, 流水线并行 | Parallelism | 1 | 2 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Pipeline%20Parallelism) |
 | [[concept/inference/parallelism/Sequence Parallelism|Sequence Parallelism]] | SP, Sequence Parallel, 序列并行 | Parallelism | 2 | 1 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Sequence%20Parallelism) |
@@ -76,7 +77,7 @@ Stable portal: [[concept]] · Implementation view: [[community/Software|Software
 | [[concept/inference/serving/Chunked Prefill|Chunked Prefill]] | Prefill Chunking, Chunked Prompt Prefill, 分块预填充 |  | 2 | 1 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Chunked%20Prefill) |
 | [[concept/inference/serving/Continuous Batching|Continuous Batching]] | In-flight Batching, Iteration-level Batching, 连续批处理 |  | 2 | 5 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Continuous%20Batching) |
 | [[concept/inference/serving/Disaggregated Serving|Disaggregated Serving]] | Disaggregated Inference Serving, 分离式推理服务 |  | 2 | 6 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Disaggregated%20Serving) |
-| [[concept/inference/serving/P-D Disaggregation|P-D Disaggregation]] | PD Disaggregation, P/D Disaggregation, Prefill-Decode Disaggregation, Prefill Decode Disaggregation | Disaggregated Serving | 2 | 10 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=P-D%20Disaggregation) |
+| [[concept/inference/serving/P-D Disaggregation|P-D Disaggregation]] | PD Disaggregation, P/D Disaggregation, Prefill-Decode Disaggregation, Prefill Decode Disaggregation | Disaggregated Serving | 2 | 11 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=P-D%20Disaggregation) |
 
 ## Memory
 
@@ -89,7 +90,7 @@ Stable portal: [[concept]] · Implementation view: [[community/Software|Software
 | [[concept/memory/HBM|HBM]] | High Bandwidth Memory, 高带宽内存 | Memory Hierarchy | 3 | 4 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=HBM) |
 | [[concept/memory/Host Memory|Host Memory]] | CPU Memory, System Memory, Host DRAM, 主机内存 | Memory Hierarchy | 3 | 8 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Host%20Memory) |
 | [[concept/memory/Memory Hierarchy|Memory Hierarchy]] | Hierarchical Memory, Multi-tier Memory, Storage Tiering, Tiered Storage |  | 5 | 6 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Memory%20Hierarchy) |
-| [[concept/memory/SSD-NVMe Tier|SSD/NVMe Tier]] | SSD Tier, NVMe Tier, NVMe SSD, NVMe | Memory Hierarchy | 6 | 10 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=SSD%2FNVMe%20Tier) |
+| [[concept/memory/SSD-NVMe Tier|SSD/NVMe Tier]] | SSD Tier, NVMe Tier, NVMe SSD, NVMe | Memory Hierarchy | 6 | 11 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=SSD%2FNVMe%20Tier) |
 
 ### Memory Pooling
 
@@ -136,10 +137,10 @@ Stable portal: [[concept]] · Implementation view: [[community/Software|Software
 | Concept | Aliases | Parent | Related | Projects | Graph |
 | --- | --- | --- | ---: | ---: | --- |
 | [[concept/inference/scheduling/Autoscaling|Autoscaling]] | Inference Autoscaling, LLM Autoscaling, 自动扩缩容 | Inference Scheduling | 2 | 7 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Autoscaling) |
-| [[concept/inference/scheduling/Inference Scheduling|Inference Scheduling]] | LLM Inference Scheduling, 推理调度, LLM推理调度 |  | 3 | 9 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Inference%20Scheduling) |
-| [[concept/inference/scheduling/KV-Aware Routing|KV-Aware Routing]] | KV Cache-Aware Routing, Prefix-Cache Aware Routing, Prefix-Aware Routing, KV感知路由 | Request Routing | 3 | 6 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=KV-Aware%20Routing) |
-| [[concept/inference/scheduling/Load-Aware Routing|Load-Aware Routing]] | Least-Loaded Routing, Load-Sensitive Routing, 负载感知路由 | Request Routing | 2 | 4 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Load-Aware%20Routing) |
-| [[concept/inference/scheduling/Request Routing|Request Routing]] | Inference Request Routing, Inference-Aware Routing, LLM-Aware Routing, Model-Aware Routing | Inference Scheduling | 3 | 11 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Request%20Routing) |
+| [[concept/inference/scheduling/Inference Scheduling|Inference Scheduling]] | LLM Inference Scheduling, 推理调度, LLM推理调度 |  | 3 | 10 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Inference%20Scheduling) |
+| [[concept/inference/scheduling/KV-Aware Routing|KV-Aware Routing]] | KV Cache-Aware Routing, Prefix-Cache Aware Routing, Prefix-Aware Routing, KV感知路由 | Request Routing | 3 | 8 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=KV-Aware%20Routing) |
+| [[concept/inference/scheduling/Load-Aware Routing|Load-Aware Routing]] | Least-Loaded Routing, Load-Sensitive Routing, 负载感知路由 | Request Routing | 2 | 5 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Load-Aware%20Routing) |
+| [[concept/inference/scheduling/Request Routing|Request Routing]] | Inference Request Routing, Inference-Aware Routing, LLM-Aware Routing, Model-Aware Routing | Inference Scheduling | 3 | 12 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Request%20Routing) |
 
 ## Kernel
 
@@ -165,7 +166,7 @@ Stable portal: [[concept]] · Implementation view: [[community/Software|Software
 
 | Concept | Aliases | Parent | Related | Projects | Graph |
 | --- | --- | --- | ---: | ---: | --- |
-| [[concept/kernel/optimization/Agentic Kernel Optimization|Agentic Kernel Optimization]] | Kernel Optimization Agent, Autonomous Kernel Optimization, Agentic Kernel Tuning, 智能体算子优化 |  | 6 | 27 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Agentic%20Kernel%20Optimization) |
+| [[concept/kernel/optimization/Agentic Kernel Optimization|Agentic Kernel Optimization]] | Kernel Optimization Agent, Autonomous Kernel Optimization, Agentic Kernel Tuning, 智能体算子优化 |  | 6 | 29 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Agentic%20Kernel%20Optimization) |
 | [[concept/kernel/optimization/Kernel Fusion|Kernel Fusion]] | Operator Fusion, Fused Kernel, 算子融合 |  | 4 | 4 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Kernel%20Fusion) |
 
 ### Verification
@@ -242,7 +243,7 @@ Stable portal: [[concept]] · Implementation view: [[community/Software|Software
 
 | Concept | Aliases | Parent | Related | Projects | Graph |
 | --- | --- | --- | ---: | ---: | --- |
-| [[concept/storage/Direct Storage IO|Direct Storage I/O]] | Direct Storage, GPU Direct Storage, GPUDirect Storage, GDS |  | 3 | 3 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Direct%20Storage%20I%2FO) |
+| [[concept/storage/Direct Storage IO|Direct Storage I/O]] | Direct Storage, GPU Direct Storage, GPUDirect Storage, GDS |  | 3 | 5 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Direct%20Storage%20I%2FO) |
 
 ### Distributed Storage
 
@@ -254,4 +255,4 @@ Stable portal: [[concept]] · Implementation view: [[community/Software|Software
 
 | Concept | Aliases | Parent | Related | Projects | Graph |
 | --- | --- | --- | ---: | ---: | --- |
-| [[concept/storage/SSD-Backed KV Cache|SSD-Backed KV Cache]] | SSD KV Cache, NVMe KV Cache, SSD-backed KV, SSD后端KV缓存 |  | 4 | 7 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=SSD-Backed%20KV%20Cache) |
+| [[concept/storage/SSD-Backed KV Cache|SSD-Backed KV Cache]] | SSD KV Cache, NVMe KV Cache, SSD-backed KV, SSD后端KV缓存 |  | 4 | 8 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=SSD-Backed%20KV%20Cache) |

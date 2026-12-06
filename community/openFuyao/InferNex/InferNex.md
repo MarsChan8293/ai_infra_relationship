@@ -2,17 +2,14 @@
 type: project
 name: InferNex
 status: active
+linked_people: []
 last_verified: "2026-10"
 layer: distributed-serving
 areas: [distributed-inference, inference-scheduling, kv-aware-routing, autoscaling, ascend-inference]
 hardware: [ascend]
 repository: https://gitcode.com/openFuyao/InferNex
 code_availability: public
-linked_concepts:
-  - "concept/inference/serving/P-D Disaggregation"
-  - "concept/inference/scheduling/KV-Aware Routing"
-  - "concept/inference/scheduling/Autoscaling"
-  - "concept/inference/scheduling/Inference Scheduling"
+linked_companies: []
 ---
 # InferNex
 

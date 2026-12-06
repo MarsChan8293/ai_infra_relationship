@@ -4,7 +4,9 @@ name: openFuyao
 aliases: [openFuyao, 开源扶摇]
 linked_projects:
   - "community/openFuyao/InferNex/InferNex"
+linked_people: []
 last_verified: "2026-10"
+linked_companies: []
 ---
 # openFuyao（开源扶摇）
 

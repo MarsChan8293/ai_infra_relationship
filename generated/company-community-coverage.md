@@ -3,11 +3,11 @@
 由 `scripts/audit-company-community-links.py` 自动生成。人工事实来自公司 `projects:` / `communities:` 与社区/项目 `companies:` / `company:`；派生镜像分别写入 `linked_projects:` 与 `linked_companies:`。员工个人参与不会自动升级为公司级关系。模型团队/模型项目会被识别为合法的公司项目值，但不进入本社区关系层。
 
 - Company nodes: 58
-- Companies with ≥1 linked project/community: 45
-- Project/community nodes: 241
-- Project/community nodes with ≥1 linked company: 122
-- Bidirectional association pairs: 141
-- Explicitly asserted on both sides: 141
+- Companies with ≥1 linked project/community: 46
+- Project/community nodes: 286
+- Project/community nodes with ≥1 linked company: 134
+- Bidirectional association pairs: 153
+- Explicitly asserted on both sides: 153
 - Company-side only explicit assertions: 0
 - Entity-side only explicit assertions: 0
 - Recognized non-community project targets: 4
@@ -51,20 +51,30 @@
 | [[company/Novita AI/Novita AI\|Novita AI]] | [[community/novitalabs/pegaflow/pegaflow\|PegaFlow]] | project |  | both |
 | [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/NVIDIA/AVO/AVO\|AVO]] | project |  | both |
 | [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/NVIDIA/CUTLASS/CUTLASS\|CUTLASS]] | project |  | both |
+| [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/NVIDIA/FasterTransformer/FasterTransformer\|FasterTransformer]] | project |  | both |
+| [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/NVIDIA/Flare/Flare\|Flare]] | project |  | both |
 | [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/Project-HAMi/HAMi/HAMi\|HAMi]] | project | cross-company-maintainer-network | both |
 | [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/NVIDIA/KDA/KDA\|KDA]] | project |  | both |
 | [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/NVIDIA/KernelBlaster/KernelBlaster\|KernelBlaster]] | project |  | both |
 | [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/llm-d/llm-d/llm-d\|llm-d]] | project | founding-contributors | both |
 | [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/NVIDIA/Megatron-LM/Megatron-LM\|Megatron-LM]] | project |  | both |
+| [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/NVIDIA/Model-Optimizer/Model-Optimizer\|Model Optimizer]] | project |  | both |
+| [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/ai-dynamo/ModelExpress/ModelExpress\|ModelExpress]] | project |  | both |
 | [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/NVIDIA/NCCL/NCCL\|NCCL]] | project |  | both |
 | [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/ai-dynamo/NIXL/NIXL\|NIXL]] | project | company-led | both |
 | [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/ai-dynamo/Dynamo/Dynamo\|NVIDIA Dynamo]] | project | company-led | both |
 | [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/NVIDIA/GPU-Operator/NVIDIA-GPU-Operator\|NVIDIA GPU Operator]] | project |  | both |
 | [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/NVIDIA/k8s-device-plugin/NVIDIA-k8s-device-plugin\|NVIDIA k8s-device-plugin]] | project |  | both |
+| [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/NVIDIA/TensorRT/TensorRT\|TensorRT]] | project |  | both |
+| [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/NVIDIA/TensorRT-Edge-LLM/TensorRT-Edge-LLM\|TensorRT Edge-LLM]] | project |  | both |
 | [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/NVIDIA/TensorRT-LLM/TensorRT-LLM\|TensorRT-LLM]] | project | company-led | both |
+| [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/triton-inference-server/TensorRT-LLM-Backend/TensorRT-LLM-Backend\|TensorRT-LLM Backend]] | project |  | both |
+| [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/NVIDIA/TensorRT-RTX/TensorRT-RTX\|TensorRT-RTX]] | project |  | both |
 | [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/NVIDIA/TileGym/TileGym\|TileGym]] | project |  | both |
 | [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/lightseekorg/TokenSpeed/TokenSpeed\|TokenSpeed]] | project | cross-company-co-creation | both |
+| [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/pytorch/Torch-TensorRT/Torch-TensorRT\|Torch-TensorRT]] | project |  | both |
 | [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/triton-inference-server/Triton-Inference-Server/Triton-Inference-Server\|Triton Inference Server]] | project | company-led | both |
+| [[company/NVIDIA/NVIDIA\|NVIDIA]] | [[community/triton-inference-server/vLLM-Backend/vLLM-Backend\|vLLM Backend]] | project |  | both |
 | [[company/Ollama/Ollama\|Ollama]] | [[community/ollama/Ollama/Ollama\|Ollama]] | project | company-originated | both |
 | [[company/RadixArk/RadixArk\|RadixArk]] | [[community/radixark/Miles/Miles\|Miles]] | project | company-led | both |
 | [[company/RadixArk/RadixArk\|RadixArk]] | [[community/sgl-project/SGLang/SGLang\|SGLang]] | project | core-maintainer-network | both |
@@ -107,6 +117,7 @@
 | [[company/摩尔线程/摩尔线程\|摩尔线程]] | [[community/MooreThreads/MATE/MATE\|MATE]] | project | company-led | both |
 | [[company/摩尔线程/摩尔线程\|摩尔线程]] | [[community/MooreThreads/torch_musa/torch_musa\|torch_musa]] | project | company-led | both |
 | [[company/摩尔线程/摩尔线程\|摩尔线程]] | [[community/MooreThreads/vllm-musa/vllm-musa\|vllm-musa]] | project | company-led | both |
+| [[company/无问芯穹/无问芯穹\|无问芯穹]] | [[community/infinigence/ApxInf/ApxInf\|ApxInf]] | project |  | both |
 | [[company/月之暗面/月之暗面\|月之暗面]] | [[company/月之暗面/checkpoint-engine\|Checkpoint Engine]] | project |  | both |
 | [[company/月之暗面/月之暗面\|月之暗面]] | [[community/kvcache-ai/KVCache.AI/KVCache.AI\|KVCache.AI]] | community | industry-academia-co-development | both |
 | [[company/月之暗面/月之暗面\|月之暗面]] | [[community/kvcache-ai/Mooncake/Mooncake\|Mooncake]] | project | industry-academia-co-development | both |
@@ -124,6 +135,7 @@
 | [[company/深度求索/深度求索\|深度求索]] | [[community/deepseek-ai/DeepSeek-Infra/DeepEP-Ascend\|DeepEP-Ascend]] | project |  | both |
 | [[company/深度求索/深度求索\|深度求索]] | [[community/deepseek-ai/DeepSeek-Infra/DeepGEMM\|DeepGEMM]] | project | company-led | both |
 | [[company/深度求索/深度求索\|深度求索]] | [[community/deepseek-ai/DeepSeek-Infra/DeepGEMM-Ascend\|DeepGEMM-Ascend]] | project |  | both |
+| [[company/深度求索/深度求索\|深度求索]] | [[community/deepseek-ai/DeepInfer/DeepInfer\|DeepInfer]] | project |  | both |
 | [[company/深度求索/深度求索\|深度求索]] | [[community/deepseek-ai/DeepSeek-Infra/DeepJIT\|DeepJIT]] | project | company-led | both |
 | [[company/深度求索/深度求索\|深度求索]] | [[community/deepseek-ai/DeepSeek-Harness/DeepSeek-Harness\|DeepSeek Harness]] | project |  | both |
 | [[company/深度求索/深度求索\|深度求索]] | [[community/deepseek-ai/DeepSeek-Infra/DeepSeek-Infra\|DeepSeek Infra]] | project-collection | company-led | both |

@@ -2,21 +2,21 @@
 
 由 `scripts/audit-typed-relations.py` 自动生成。`typed_person_link_coverage` 只表示人物页中已解析的人物 wikilink 有多少被结构化关系覆盖，不代表事实完整度。
 
-- Typed relation edges: 1057
-- Person nodes with typed relations: 161 / 444
+- Typed relation edges: 1126
+- Person nodes with typed relations: 161 / 449
 - Hard errors: 0
 - Warnings: 35
-- Concept → Project assertions read from Markdown: 416
-- Derived Project → Concept support edges: 416
+- Concept → Project assertions read from Markdown: 454
+- Derived Project → Concept support edges: 454
 
 ## Relation types
 
-- `project-concept-support`: 416
+- `project-concept-support`: 454
 - `paper-coauthor`: 237
 - `research-collaboration`: 174
 - `coworker`: 168
+- `project-integration`: 146
 - `open-source-collaboration`: 115
-- `project-integration`: 115
 - `technical-collaboration`: 60
 - `mentor-network`: 58
 - `cofounder`: 54
@@ -77,13 +77,13 @@
 
 | Person | Bridge | Person links | Typed | Additional typed | Coverage |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [[company/Inferact/Ion Stoica\|Ion Stoica]] | 19.820 | 16 | 17 | 1 | 100.0% |
+| [[company/Inferact/Ion Stoica\|Ion Stoica]] | 20.209 | 16 | 17 | 1 | 100.0% |
 | [[company/趋境科技/武永卫 Yongwei Wu\|武永卫]] | 18.687 | 12 | 12 | 1 | 91.7% |
 | [[company/清程极智/翟季冬 Jidong Zhai\|翟季冬]] | 16.194 | 12 | 13 | 3 | 83.3% |
 | [[university/清华大学/Mingxing Zhang\|章明星]] | 15.500 | 4 | 4 | 0 | 100.0% |
 | [[community/vllm-project/vLLM/游凯超 Kaichao You\|游凯超]] | 14.855 | 16 | 16 | 0 | 100.0% |
 | [[community/vllm-project/vLLM/李卓翰 Zhuohan Li\|李卓翰]] | 14.274 | 4 | 4 | 0 | 100.0% |
-| [[company/Inferact/Joseph Gonzalez\|Joseph Gonzalez]] | 13.570 | 7 | 7 | 0 | 100.0% |
+| [[company/Inferact/Joseph Gonzalez\|Joseph Gonzalez]] | 13.998 | 7 | 7 | 0 | 100.0% |
 | [[community/vllm-project/vLLM/Chen Zhang\|Chen Zhang]] | 12.948 | 8 | 7 | 0 | 87.5% |
 | [[company/TensorMesh/杜昆泰 Kuntai Du\|杜昆泰]] | 12.672 | 8 | 6 | 0 | 75.0% |
 | [[company/RadixArk/盛颖 Ying Sheng\|盛颖]] | 12.598 | 7 | 7 | 0 | 100.0% |

@@ -119,6 +119,7 @@ MetaInfer 位于 **AI-for-AI-Infra / inference optimization automation** 这一�
 
 - [[concept/inference/optimization/Agentic Inference Optimization|Agentic Inference Optimization]]
 - [[concept/kernel/optimization/Agentic Kernel Optimization|Agentic Kernel Optimization]]
+- [[concept/inference/optimization/Model-Specialized Inference Engine|Model-Specialized Inference Engine]]
 
 <!-- END AUTO PROJECT CONCEPTS -->
 

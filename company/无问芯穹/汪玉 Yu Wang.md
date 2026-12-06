@@ -6,10 +6,10 @@ aliases: [汪玉, Yu Wang]
 current_affiliations: ["Tsinghua University","Infinigence AI"]
 schools:
   - "清华大学"
-projects: [EngineTailor]
-roles: [Professor, Initiator]
 linked_companies:
   - "company/无问芯穹/无问芯穹"
+projects: [EngineTailor]
+roles: [Professor, Initiator]
 areas: [efficient-computing, hardware-software-codesign, ai-infrastructure]
 last_verified: "2026-09"
 relations:

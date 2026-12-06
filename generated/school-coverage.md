@@ -2,11 +2,11 @@
 
 由 `scripts/audit-school-links.py` 自动生成。`schools:` 只表示可核验的教育、任职或访问研究关联，不自动推断导师、同学或同门关系。
 
-- Person nodes: 444
-- People with ≥1 school: 175
-- People without known school: 269
-- Coverage: 39.4%
-- Person-school associations: 226
+- Person nodes: 449
+- People with ≥1 school: 178
+- People without known school: 271
+- Coverage: 39.6%
+- Person-school associations: 229
 - School nodes: 49
 - Audit errors: 0
 
@@ -24,12 +24,13 @@
 | University of Washington | 6 |
 | Massachusetts Institute of Technology | 5 |
 | Stanford University | 4 |
+| 北京航空航天大学 | 4 |
 | 厦门大学 | 4 |
 | 华南理工大学 | 4 |
 | UCLA | 3 |
 | Harvard University | 2 |
 | 北京邮电大学 | 2 |
-| 北京航空航天大学 | 2 |
+| 复旦大学 | 2 |
 | 四川大学 | 2 |
 | Stony Brook University | 2 |
 | Georgia Institute of Technology | 2 |
@@ -43,7 +44,6 @@
 | 西交利物浦大学 | 1 |
 | Columbia University | 1 |
 | 南京大学 | 1 |
-| UC Davis | 1 |
 
 ## High-value people still missing a verified school association
 

@@ -2,6 +2,14 @@
 type: project
 name: "EAT"
 aliases: ["Evolving Agent Teams"]
+linked_people:
+  - "company/Inferact/Ion Stoica"
+  - "company/Inferact/Joseph Gonzalez"
+  - "university/UC Berkeley/Shiyi Cao"
+linked_concepts:
+  - "concept/inference/agent/Agent Harness"
+  - "concept/inference/optimization/Agentic Inference Optimization"
+  - "concept/kernel/optimization/Agentic Kernel Optimization"
 layer: optimization
 status: active
 maturity: research-prototype
@@ -11,6 +19,7 @@ areas: ["multi-agent", "agent-team-evolution", "supervisor-agent", "agentic-kern
 hardware: ["nvidia", "amd", "apple-silicon"]
 last_verified: "2026-11"
 code_availability: public
+linked_companies: []
 ---
 
 # EAT（Evolving Agent Teams）
@@ -68,3 +77,25 @@ EAT 是 UC Berkeley 研究团队提出并开源的 **自演化 Agent Team Harnes
 - https://github.com/caoshiyi/eat-kernels
 - https://huggingface.co/datasets/eva98/eat-gym
 - https://huggingface.co/datasets/eva98/eat-evolution-traces
+
+<!-- BEGIN AUTO PROJECT PEOPLE -->
+## 关联人物（自动汇总）
+
+以下人物由其 `projects:` / `communities:`（含兼容旧字段）反向汇总，只表示公开可核验的项目或社区参与，不自动推断雇佣、同事或治理关系。
+
+- [[company/Inferact/Ion Stoica|Ion Stoica]]：[[university/UC Berkeley/Robert Nishihara|Robert Nishihara]]：Ray creator / Anyscale co-founder；其正式博士导师是 Michael Jordan，因此 Ion ↔ Robert 只建共同研究 / 开源 / 创业强边，不伪造 advisor/student。
+- [[company/Inferact/Joseph Gonzalez|Joseph Gonzalez]]：https://github.com/caoshiyi/EAT
+- [[university/UC Berkeley/Shiyi Cao|Shiyi Cao]]：[[community/UC Berkeley/EAT/EAT|EAT（Evolving Agent Teams）]]：NeurIPS 2026 第一作者，研究由 Supervisor 诊断停滞、自动重构 coding agent team 的通用优化 Harness；公开实现涵盖 GPU kernels 与推理系统代码优化。
+
+<!-- END AUTO PROJECT PEOPLE -->
+
+<!-- BEGIN AUTO PROJECT CONCEPTS -->
+## 关联概念（自动汇总）
+
+以下概念由 canonical Concept 节点的 `projects:` 反向汇总。它表示该 Concept 页面已有直接公开证据将本项目列为实现/支持者；本区块是派生视图，不应手工维护，也不会从 `areas` 或关键词自动推断。
+
+- [[concept/inference/agent/Agent Harness|Agent Harness]]
+- [[concept/inference/optimization/Agentic Inference Optimization|Agentic Inference Optimization]]
+- [[concept/kernel/optimization/Agentic Kernel Optimization|Agentic Kernel Optimization]]
+
+<!-- END AUTO PROJECT CONCEPTS -->

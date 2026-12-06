@@ -7,10 +7,10 @@ current_affiliations: ["无问芯穹"]
 schools:
   - "上海交通大学"
   - "清华大学"
-projects: [EngineTailor]
-roles: [Co-Founder, Chief Scientist]
 linked_companies:
   - "company/无问芯穹/无问芯穹"
+projects: [EngineTailor]
+roles: [Co-Founder, Chief Scientist]
 areas: [ai-systems, hardware-software-codesign, sparse-computing]
 last_verified: "2026-09"
 relations:

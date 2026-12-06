@@ -1,6 +1,11 @@
 ---
 type: project
 name: "InferRSI"
+linked_people: []
+linked_concepts:
+  - "concept/inference/agent/Agent Harness"
+  - "concept/inference/agent/Agent Skill"
+  - "concept/inference/optimization/Agentic Inference Optimization"
 layer: optimization
 status: active
 maturity: research-prototype
@@ -15,6 +20,7 @@ areas:
   - optimization-campaign
   - skill-library
 last_verified: "2026-11"
+linked_companies: []
 ---
 
 # InferRSI
@@ -58,3 +64,14 @@ openJiuwen 的 `agent-infer` 项目在仓库根目录以外的 **`inferrsi/` 子
 - https://github.com/openJiuwen-ai/agent-infer/blob/main/docs/zh/reference/inferrsi.md
 - https://github.com/InferMatrixLab/InferRSI/blob/main/docs/quickstart.md
 - https://github.com/InferMatrixLab/InferRSI/blob/main/src/inferrsi/knowledge/data/skill_library/README.md
+
+<!-- BEGIN AUTO PROJECT CONCEPTS -->
+## 关联概念（自动汇总）
+
+以下概念由 canonical Concept 节点的 `projects:` 反向汇总。它表示该 Concept 页面已有直接公开证据将本项目列为实现/支持者；本区块是派生视图，不应手工维护，也不会从 `areas` 或关键词自动推断。
+
+- [[concept/inference/agent/Agent Harness|Agent Harness]]
+- [[concept/inference/agent/Agent Skill|Agent Skill]]
+- [[concept/inference/optimization/Agentic Inference Optimization|Agentic Inference Optimization]]
+
+<!-- END AUTO PROJECT CONCEPTS -->

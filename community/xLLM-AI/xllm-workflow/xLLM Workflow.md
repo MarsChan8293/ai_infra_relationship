@@ -1,6 +1,10 @@
 ---
 type: project
 name: "xLLM Workflow"
+linked_people: []
+linked_concepts:
+  - "concept/inference/agent/Agent Skill"
+  - "concept/inference/optimization/Agentic Inference Optimization"
 layer: optimization
 status: active
 maturity: research-prototype
@@ -17,6 +21,7 @@ areas:
 hardware:
   - ascend
 last_verified: "2026-11"
+linked_companies: []
 ---
 
 # xLLM Workflow
@@ -44,3 +49,13 @@ last_verified: "2026-11"
 - https://github.com/xLLM-AI/xllm-workflow
 - https://github.com/xLLM-AI/xllm-workflow/blob/main/docs/architecture/skill-map.md
 - https://github.com/xLLM-AI/xllm-workflow/blob/main/README.md
+
+<!-- BEGIN AUTO PROJECT CONCEPTS -->
+## 关联概念（自动汇总）
+
+以下概念由 canonical Concept 节点的 `projects:` 反向汇总。它表示该 Concept 页面已有直接公开证据将本项目列为实现/支持者；本区块是派生视图，不应手工维护，也不会从 `areas` 或关键词自动推断。
+
+- [[concept/inference/agent/Agent Skill|Agent Skill]]
+- [[concept/inference/optimization/Agentic Inference Optimization|Agentic Inference Optimization]]
+
+<!-- END AUTO PROJECT CONCEPTS -->

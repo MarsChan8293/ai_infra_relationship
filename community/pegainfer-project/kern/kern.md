@@ -2,6 +2,10 @@
 type: project
 name: Kern
 aliases: ["kern", "pegainfer kern"]
+linked_people: []
+linked_concepts:
+  - "concept/inference/optimization/Agentic Inference Optimization"
+  - "concept/inference/optimization/Model-Specialized Inference Engine"
 layer: inference-engine
 status: active
 maturity: research-prototype
@@ -23,10 +27,8 @@ hardware:
 integrations: []
 companies: []
 company_relation: community-led
-linked_concepts:
-  - "concept/inference/optimization/Agentic Inference Optimization"
-  - "concept/inference/optimization/Model-Specialized Inference Engine"
 last_verified: "2026-11"
+linked_companies: []
 ---
 
 # Kern
@@ -62,3 +64,13 @@ last_verified: "2026-11"
 - https://github.com/pegainfer-project/kern/blob/master/docs/sglang.md
 - https://github.com/pegainfer-project/kern/blob/master/docs/serve.md
 - https://github.com/pegainfer-project/kern/blob/master/docs/registry.md
+
+<!-- BEGIN AUTO PROJECT CONCEPTS -->
+## 关联概念（自动汇总）
+
+以下概念由 canonical Concept 节点的 `projects:` 反向汇总。它表示该 Concept 页面已有直接公开证据将本项目列为实现/支持者；本区块是派生视图，不应手工维护，也不会从 `areas` 或关键词自动推断。
+
+- [[concept/inference/optimization/Agentic Inference Optimization|Agentic Inference Optimization]]
+- [[concept/inference/optimization/Model-Specialized Inference Engine|Model-Specialized Inference Engine]]
+
+<!-- END AUTO PROJECT CONCEPTS -->

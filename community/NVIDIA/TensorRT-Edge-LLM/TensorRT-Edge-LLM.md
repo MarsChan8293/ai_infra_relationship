@@ -1,6 +1,7 @@
 ---
 type: project
 name: TensorRT Edge-LLM
+linked_people: []
 layer: inference-engine
 status: active
 code_availability: public
@@ -18,9 +19,10 @@ hardware:
 integrations:
   - "TensorRT"
   - "Model Optimizer"
-companies:
-  - NVIDIA
+companies: ["NVIDIA"]
 last_verified: "2026-10"
+linked_companies:
+  - "company/NVIDIA/NVIDIA"
 ---
 
 # TensorRT Edge-LLM
@@ -46,3 +48,12 @@ TensorRT Edge-LLM 是 NVIDIA 针对 Jetson、DRIVE 和 DGX Spark 的端侧 LLM/V
 - https://github.com/NVIDIA/TensorRT-Edge-LLM
 - https://nvidia.github.io/TensorRT-Edge-LLM/latest/user_guide/getting_started/support-matrix.html
 - https://nvidia.github.io/TensorRT-Edge-LLM/latest/developer_guide/software-design/cpp-runtime-overview.html
+
+<!-- BEGIN AUTO COMMUNITY COMPANY LINKS -->
+## 关联公司（自动汇总）
+
+以下关系由公司页与本社区/项目页的显式元数据双向汇总。仅表示可核验的组织级关联，不因员工个人贡献自动推断公司治理或所有权。
+
+- [[company/NVIDIA/NVIDIA|NVIDIA]]：公司页与社区/项目页均有显式记录。
+
+<!-- END AUTO COMMUNITY COMPANY LINKS -->

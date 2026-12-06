@@ -64,20 +64,30 @@ projects:
 linked_projects:
   - "community/NVIDIA/AVO/AVO"
   - "community/NVIDIA/CUTLASS/CUTLASS"
+  - "community/NVIDIA/FasterTransformer/FasterTransformer"
+  - "community/NVIDIA/Flare/Flare"
   - "community/Project-HAMi/HAMi/HAMi"
   - "community/NVIDIA/KDA/KDA"
   - "community/NVIDIA/KernelBlaster/KernelBlaster"
   - "community/llm-d/llm-d/llm-d"
   - "community/NVIDIA/Megatron-LM/Megatron-LM"
+  - "community/NVIDIA/Model-Optimizer/Model-Optimizer"
+  - "community/ai-dynamo/ModelExpress/ModelExpress"
   - "community/NVIDIA/NCCL/NCCL"
   - "community/ai-dynamo/NIXL/NIXL"
   - "community/ai-dynamo/Dynamo/Dynamo"
   - "community/NVIDIA/GPU-Operator/NVIDIA-GPU-Operator"
   - "community/NVIDIA/k8s-device-plugin/NVIDIA-k8s-device-plugin"
+  - "community/NVIDIA/TensorRT/TensorRT"
+  - "community/NVIDIA/TensorRT-Edge-LLM/TensorRT-Edge-LLM"
   - "community/NVIDIA/TensorRT-LLM/TensorRT-LLM"
+  - "community/triton-inference-server/TensorRT-LLM-Backend/TensorRT-LLM-Backend"
+  - "community/NVIDIA/TensorRT-RTX/TensorRT-RTX"
   - "community/NVIDIA/TileGym/TileGym"
   - "community/lightseekorg/TokenSpeed/TokenSpeed"
+  - "community/pytorch/Torch-TensorRT/Torch-TensorRT"
   - "community/triton-inference-server/Triton-Inference-Server/Triton-Inference-Server"
+  - "community/triton-inference-server/vLLM-Backend/vLLM-Backend"
 ---
 # NVIDIA
 
@@ -153,19 +163,29 @@ NVIDIA 是当前 AI 计算基础设施最核心的 GPU、互联与软件平台�
 
 - [[community/NVIDIA/AVO/AVO|AVO]]：公司页与社区/项目页均有显式记录。
 - [[community/NVIDIA/CUTLASS/CUTLASS|CUTLASS]]：公司页与社区/项目页均有显式记录。
+- [[community/NVIDIA/FasterTransformer/FasterTransformer|FasterTransformer]]：公司页与社区/项目页均有显式记录。
+- [[community/NVIDIA/Flare/Flare|Flare]]：公司页与社区/项目页均有显式记录。
 - [[community/Project-HAMi/HAMi/HAMi|HAMi]]：公司页与社区/项目页均有显式记录；关系：`cross-company-maintainer-network`。
 - [[community/NVIDIA/KDA/KDA|KDA]]：公司页与社区/项目页均有显式记录。
 - [[community/NVIDIA/KernelBlaster/KernelBlaster|KernelBlaster]]：公司页与社区/项目页均有显式记录。
 - [[community/llm-d/llm-d/llm-d|llm-d]]：公司页与社区/项目页均有显式记录；关系：`founding-contributors`。
 - [[community/NVIDIA/Megatron-LM/Megatron-LM|Megatron-LM]]：公司页与社区/项目页均有显式记录。
+- [[community/NVIDIA/Model-Optimizer/Model-Optimizer|Model Optimizer]]：公司页与社区/项目页均有显式记录。
+- [[community/ai-dynamo/ModelExpress/ModelExpress|ModelExpress]]：公司页与社区/项目页均有显式记录。
 - [[community/NVIDIA/NCCL/NCCL|NCCL]]：公司页与社区/项目页均有显式记录。
 - [[community/ai-dynamo/NIXL/NIXL|NIXL]]：公司页与社区/项目页均有显式记录；关系：`company-led`。
 - [[community/ai-dynamo/Dynamo/Dynamo|NVIDIA Dynamo]]：公司页与社区/项目页均有显式记录；关系：`company-led`。
 - [[community/NVIDIA/GPU-Operator/NVIDIA-GPU-Operator|NVIDIA GPU Operator]]：公司页与社区/项目页均有显式记录。
 - [[community/NVIDIA/k8s-device-plugin/NVIDIA-k8s-device-plugin|NVIDIA k8s-device-plugin]]：公司页与社区/项目页均有显式记录。
+- [[community/NVIDIA/TensorRT/TensorRT|TensorRT]]：公司页与社区/项目页均有显式记录。
+- [[community/NVIDIA/TensorRT-Edge-LLM/TensorRT-Edge-LLM|TensorRT Edge-LLM]]：公司页与社区/项目页均有显式记录。
 - [[community/NVIDIA/TensorRT-LLM/TensorRT-LLM|TensorRT-LLM]]：公司页与社区/项目页均有显式记录；关系：`company-led`。
+- [[community/triton-inference-server/TensorRT-LLM-Backend/TensorRT-LLM-Backend|TensorRT-LLM Backend]]：公司页与社区/项目页均有显式记录。
+- [[community/NVIDIA/TensorRT-RTX/TensorRT-RTX|TensorRT-RTX]]：公司页与社区/项目页均有显式记录。
 - [[community/NVIDIA/TileGym/TileGym|TileGym]]：公司页与社区/项目页均有显式记录。
 - [[community/lightseekorg/TokenSpeed/TokenSpeed|TokenSpeed]]：公司页与社区/项目页均有显式记录；关系：`cross-company-co-creation`。
+- [[community/pytorch/Torch-TensorRT/Torch-TensorRT|Torch-TensorRT]]：公司页与社区/项目页均有显式记录。
 - [[community/triton-inference-server/Triton-Inference-Server/Triton-Inference-Server|Triton Inference Server]]：公司页与社区/项目页均有显式记录；关系：`company-led`。
+- [[community/triton-inference-server/vLLM-Backend/vLLM-Backend|vLLM Backend]]：公司页与社区/项目页均有显式记录。
 
 <!-- END AUTO COMPANY COMMUNITY LINKS -->

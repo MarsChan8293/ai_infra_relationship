@@ -7,8 +7,7 @@ category: gpu-storage
 areas: [gpu-storage, nvme, kv-cache, storage-runtime, multi-vendor-gpu]
 governance: Tencent DCPD initiated open-source community; formal maintainer roster not publicly specified
 last_verified: "2026-12"
-linked_companies:
-  - "company/腾讯/腾讯"
+linked_companies: []
 ---
 # xPU-IO
 
@@ -35,6 +34,6 @@ xPU-IO 官方网站明确说明该开源社区由腾讯 DCPD 发起，面向 AI 
 
 以下人物由其 `projects:` / `communities:`（含兼容旧字段）反向汇总，只表示公开可核验的项目或社区参与，不自动推断雇佣、同事或治理关系。
 
-- [[university/厦门大学/Shi Qiu|Shi Qiu]]：[[community/xPU-IO/Tutti/Tutti|Tutti]]：2026 论文第一作者；项目将 GPU-centric storage 继续推进到 SSD-backed KV cache / long-context LLM serving。
+- [[university/厦门大学/Shi Qiu|Shi Qiu]]：[[community/xPU-IO/Phoenix/Phoenix|Phoenix]]：SC 2025 论文第二作者；2026-11-09 在 LMCache 官方博客署名介绍 Phoenix 集成。论文署名与文章贡献不等于正式 maintainer。
 
 <!-- END AUTO PROJECT PEOPLE -->

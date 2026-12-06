@@ -6,12 +6,12 @@ current_affiliations: ["UC Berkeley","Sky Computing Lab","Anyscale","Databricks"
 schools:
   - "UC Berkeley"
 communities: [vLLM, SGLang, Ray, LMSYS]
-projects: [EAT]
-roles: [Professor, Sky Lab Director, Anyscale Executive Chairman, Databricks Executive Chairman, Inferact Founding Member, LMSYS Advisor]
 linked_companies:
   - "company/Anyscale/Anyscale"
   - "company/Databricks/Databricks"
   - "company/Inferact/Inferact"
+projects: [EAT]
+roles: [Professor, Sky Lab Director, Anyscale Executive Chairman, Databricks Executive Chairman, Inferact Founding Member, LMSYS Advisor]
 areas: [llm-inference, distributed-systems, cloud-computing, ai-systems, agent-systems]
 last_verified: "2026-11"
 relations:

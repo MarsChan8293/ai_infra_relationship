@@ -13,6 +13,7 @@ areas: ["agentic-kernel-optimization", "self-evolving-kernels", "architecture-fi
 hardware: ["nvidia"]
 last_verified: "2026-11"
 code_availability: public
+linked_companies: []
 ---
 
 # ForgeKernel
@@ -66,3 +67,12 @@ ForgeKernel 是 [[company/面壁智能/ForgeTrain|ForgeTrain]] 同属的 OpenBMB
 - https://github.com/OpenBMB/ForgeKernel/blob/main/README.md
 - https://github.com/OpenBMB/ForgeKernel/blob/main/kernels/README.md
 - https://arxiv.org/abs/2610.36434
+
+<!-- BEGIN AUTO PROJECT CONCEPTS -->
+## 关联概念（自动汇总）
+
+以下概念由 canonical Concept 节点的 `projects:` 反向汇总。它表示该 Concept 页面已有直接公开证据将本项目列为实现/支持者；本区块是派生视图，不应手工维护，也不会从 `areas` 或关键词自动推断。
+
+- [[concept/kernel/optimization/Agentic Kernel Optimization|Agentic Kernel Optimization]]
+
+<!-- END AUTO PROJECT CONCEPTS -->
