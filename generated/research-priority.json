@@ -9,7 +9,7 @@
     "verify"
   ],
   "budget": 10,
-  "candidate_count": 2354,
+  "candidate_count": 2351,
   "selected_actions": [
     {
       "action_id": "community/novitalabs/pegaflow/pegaflow::maintainers",
@@ -2526,80 +2526,6 @@
       }
     },
     {
-      "action_id": "community/NVIDIA/KDA/KDA::maintainers",
-      "action_key": "project:maintainers:person",
-      "source": {
-        "id": "community/NVIDIA/KDA/KDA",
-        "name": "KDA",
-        "type": "project",
-        "family": "project"
-      },
-      "relation": "maintainers",
-      "target_families": [
-        "person"
-      ],
-      "strategies": [
-        "governance_maintainers_codeowners",
-        "github_or_gitcode_contributors"
-      ],
-      "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
-      "bucket": "bridge",
-      "priority": 9.425,
-      "cost": 0.9,
-      "coverage": {
-        "existing": 0,
-        "desired": 4,
-        "gap": 1.0
-      },
-      "signals": {
-        "infra_relevance": 2.9,
-        "evidence_quality": 1.3,
-        "url_count": 4,
-        "bridge_score": 8.37,
-        "novelty": 1.0,
-        "frontier_potential": 0.383,
-        "uncertainty": 0.55,
-        "redundancy_penalty": 0.176,
-        "distance": null,
-        "distance_penalty": 0.0,
-        "history_yield_adjustment": 0.103,
-        "history_status_adjustment": 0.0,
-        "history_eligible": true
-      },
-      "reasons": [
-        "coverage 0/4",
-        "source type Project",
-        "infra: serving/inference, kernel, ascend",
-        "opens underrepresented target types",
-        "bridge 8.4"
-      ],
-      "base_priority": 9.322,
-      "eligible": true,
-      "history": {
-        "exact_attempts": 0,
-        "latest": null,
-        "action_key_stats": {
-          "attempts": 68,
-          "statuses": {
-            "partial": 47,
-            "success": 5,
-            "unresolved": 16
-          },
-          "mean_status_value": 0.198,
-          "mean_reward": 2.665,
-          "reward_signal": 0.583,
-          "yield_adjustment": 0.103
-        },
-        "key_yield_adjustment": 0.103,
-        "exact_status_adjustment": 0.0
-      },
-      "operator": "discover",
-      "trigger": {
-        "kind": "bridge",
-        "detail": "bridge_score=8.370"
-      }
-    },
-    {
       "action_id": "community/Edge0-AI/Edge0/Edge0::maintainers",
       "action_key": "project:maintainers:person",
       "source": {
@@ -2763,11 +2689,11 @@
       }
     },
     {
-      "action_id": "community/deepseek-ai/DeepSeek-Harness/DeepSeek-Harness::maintainers",
+      "action_id": "community/alibaba/Atrex Kernel Agent/Atrex Kernel Agent::maintainers",
       "action_key": "project:maintainers:person",
       "source": {
-        "id": "community/deepseek-ai/DeepSeek-Harness/DeepSeek-Harness",
-        "name": "DeepSeek Harness",
+        "id": "community/alibaba/Atrex Kernel Agent/Atrex Kernel Agent",
+        "name": "Atrex Kernel Agent",
         "type": "project",
         "family": "project"
       },
@@ -2781,7 +2707,7 @@
       ],
       "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
       "bucket": "bridge",
-      "priority": 9.408,
+      "priority": 9.418,
       "cost": 0.9,
       "coverage": {
         "existing": 0,
@@ -2789,14 +2715,14 @@
         "gap": 1.0
       },
       "signals": {
-        "infra_relevance": 2.85,
+        "infra_relevance": 2.9,
         "evidence_quality": 1.3,
-        "url_count": 5,
-        "bridge_score": 8.007,
+        "url_count": 6,
+        "bridge_score": 8.522,
         "novelty": 1.0,
-        "frontier_potential": 0.435,
+        "frontier_potential": 0.364,
         "uncertainty": 0.55,
-        "redundancy_penalty": 0.156,
+        "redundancy_penalty": 0.184,
         "distance": null,
         "distance_penalty": 0.0,
         "history_yield_adjustment": 0.103,
@@ -2806,11 +2732,11 @@
       "reasons": [
         "coverage 0/4",
         "source type Project",
-        "infra: serving/inference, scheduler, ascend",
+        "infra: serving/inference, kernel, ascend",
         "opens underrepresented target types",
-        "bridge 8.0"
+        "bridge 8.5"
       ],
-      "base_priority": 9.305,
+      "base_priority": 9.315,
       "eligible": true,
       "history": {
         "exact_attempts": 0,
@@ -2833,7 +2759,81 @@
       "operator": "discover",
       "trigger": {
         "kind": "bridge",
-        "detail": "bridge_score=8.007"
+        "detail": "bridge_score=8.522"
+      }
+    },
+    {
+      "action_id": "community/NVIDIA/KDA/KDA::maintainers",
+      "action_key": "project:maintainers:person",
+      "source": {
+        "id": "community/NVIDIA/KDA/KDA",
+        "name": "KDA",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "maintainers",
+      "target_families": [
+        "person"
+      ],
+      "strategies": [
+        "governance_maintainers_codeowners",
+        "github_or_gitcode_contributors"
+      ],
+      "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
+      "bucket": "bridge",
+      "priority": 9.418,
+      "cost": 0.9,
+      "coverage": {
+        "existing": 0,
+        "desired": 4,
+        "gap": 1.0
+      },
+      "signals": {
+        "infra_relevance": 2.9,
+        "evidence_quality": 1.3,
+        "url_count": 4,
+        "bridge_score": 8.522,
+        "novelty": 1.0,
+        "frontier_potential": 0.364,
+        "uncertainty": 0.55,
+        "redundancy_penalty": 0.184,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "history_yield_adjustment": 0.103,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "coverage 0/4",
+        "source type Project",
+        "infra: serving/inference, kernel, ascend",
+        "opens underrepresented target types",
+        "bridge 8.5"
+      ],
+      "base_priority": 9.315,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 68,
+          "statuses": {
+            "partial": 47,
+            "success": 5,
+            "unresolved": 16
+          },
+          "mean_status_value": 0.198,
+          "mean_reward": 2.665,
+          "reward_signal": 0.583,
+          "yield_adjustment": 0.103
+        },
+        "key_yield_adjustment": 0.103,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "discover",
+      "trigger": {
+        "kind": "bridge",
+        "detail": "bridge_score=8.522"
       }
     },
     {
@@ -3149,6 +3149,80 @@
       "trigger": {
         "kind": "bridge",
         "detail": "bridge_score=7.570"
+      }
+    },
+    {
+      "action_id": "community/deepseek-ai/DeepSeek-Harness/DeepSeek-Harness::maintainers",
+      "action_key": "project:maintainers:person",
+      "source": {
+        "id": "community/deepseek-ai/DeepSeek-Harness/DeepSeek-Harness",
+        "name": "DeepSeek Harness",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "maintainers",
+      "target_families": [
+        "person"
+      ],
+      "strategies": [
+        "governance_maintainers_codeowners",
+        "github_or_gitcode_contributors"
+      ],
+      "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
+      "bucket": "bridge",
+      "priority": 9.397,
+      "cost": 0.9,
+      "coverage": {
+        "existing": 0,
+        "desired": 4,
+        "gap": 1.0
+      },
+      "signals": {
+        "infra_relevance": 2.85,
+        "evidence_quality": 1.3,
+        "url_count": 5,
+        "bridge_score": 8.2,
+        "novelty": 1.0,
+        "frontier_potential": 0.407,
+        "uncertainty": 0.55,
+        "redundancy_penalty": 0.166,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "history_yield_adjustment": 0.103,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "coverage 0/4",
+        "source type Project",
+        "infra: serving/inference, scheduler, ascend",
+        "opens underrepresented target types",
+        "bridge 8.2"
+      ],
+      "base_priority": 9.294,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 68,
+          "statuses": {
+            "partial": 47,
+            "success": 5,
+            "unresolved": 16
+          },
+          "mean_status_value": 0.198,
+          "mean_reward": 2.665,
+          "reward_signal": 0.583,
+          "yield_adjustment": 0.103
+        },
+        "key_yield_adjustment": 0.103,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "discover",
+      "trigger": {
+        "kind": "bridge",
+        "detail": "bridge_score=8.200"
       }
     },
     {
@@ -4918,7 +4992,7 @@
       ],
       "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
       "bucket": "bridge",
-      "priority": 9.198,
+      "priority": 9.191,
       "cost": 0.9,
       "coverage": {
         "existing": 0,
@@ -4929,11 +5003,11 @@
         "infra_relevance": 2.65,
         "evidence_quality": 1.1,
         "url_count": 2,
-        "bridge_score": 8.27,
+        "bridge_score": 8.422,
         "novelty": 1.0,
-        "frontier_potential": 0.383,
+        "frontier_potential": 0.364,
         "uncertainty": 0.619,
-        "redundancy_penalty": 0.176,
+        "redundancy_penalty": 0.184,
         "distance": null,
         "distance_penalty": 0.0,
         "history_yield_adjustment": 0.103,
@@ -4945,9 +5019,9 @@
         "source type Project",
         "infra: serving/inference, kernel, distributed",
         "opens underrepresented target types",
-        "bridge 8.3"
+        "bridge 8.4"
       ],
-      "base_priority": 9.095,
+      "base_priority": 9.088,
       "eligible": true,
       "history": {
         "exact_attempts": 0,
@@ -4970,7 +5044,7 @@
       "operator": "discover",
       "trigger": {
         "kind": "bridge",
-        "detail": "bridge_score=8.270"
+        "detail": "bridge_score=8.422"
       }
     },
     {
@@ -4992,7 +5066,7 @@
       ],
       "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
       "bucket": "bridge",
-      "priority": 9.183,
+      "priority": 9.161,
       "cost": 0.9,
       "coverage": {
         "existing": 0,
@@ -5003,11 +5077,11 @@
         "infra_relevance": 2.75,
         "evidence_quality": 1.3,
         "url_count": 6,
-        "bridge_score": 6.022,
+        "bridge_score": 6.285,
         "novelty": 1.0,
-        "frontier_potential": 0.514,
+        "frontier_potential": 0.469,
         "uncertainty": 0.55,
-        "redundancy_penalty": 0.129,
+        "redundancy_penalty": 0.143,
         "distance": null,
         "distance_penalty": 0.0,
         "history_yield_adjustment": 0.103,
@@ -5019,9 +5093,9 @@
         "source type Project",
         "infra: serving/inference, scheduler, kernel",
         "opens underrepresented target types",
-        "bridge 6.0"
+        "bridge 6.3"
       ],
-      "base_priority": 9.08,
+      "base_priority": 9.058,
       "eligible": true,
       "history": {
         "exact_attempts": 0,
@@ -5044,7 +5118,7 @@
       "operator": "discover",
       "trigger": {
         "kind": "bridge",
-        "detail": "bridge_score=6.022"
+        "detail": "bridge_score=6.285"
       }
     },
     {
@@ -5315,79 +5389,6 @@
         "opens underrepresented target types"
       ],
       "base_priority": 8.974,
-      "eligible": true,
-      "history": {
-        "exact_attempts": 0,
-        "latest": null,
-        "action_key_stats": {
-          "attempts": 68,
-          "statuses": {
-            "partial": 47,
-            "success": 5,
-            "unresolved": 16
-          },
-          "mean_status_value": 0.198,
-          "mean_reward": 2.665,
-          "reward_signal": 0.583,
-          "yield_adjustment": 0.103
-        },
-        "key_yield_adjustment": 0.103,
-        "exact_status_adjustment": 0.0
-      },
-      "operator": "discover",
-      "trigger": {
-        "kind": "coverage_gap",
-        "detail": "coverage_gap=1.000"
-      }
-    },
-    {
-      "action_id": "community/openFuyao/InferNex/InferNex::maintainers",
-      "action_key": "project:maintainers:person",
-      "source": {
-        "id": "community/openFuyao/InferNex/InferNex",
-        "name": "InferNex",
-        "type": "project",
-        "family": "project"
-      },
-      "relation": "maintainers",
-      "target_families": [
-        "person"
-      ],
-      "strategies": [
-        "governance_maintainers_codeowners",
-        "github_or_gitcode_contributors"
-      ],
-      "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
-      "bucket": "exploitation",
-      "priority": 9.074,
-      "cost": 0.9,
-      "coverage": {
-        "existing": 0,
-        "desired": 4,
-        "gap": 1.0
-      },
-      "signals": {
-        "infra_relevance": 4.0,
-        "evidence_quality": 1.3,
-        "url_count": 4,
-        "bridge_score": 4.085,
-        "novelty": 1.0,
-        "frontier_potential": 0.469,
-        "uncertainty": 0.55,
-        "redundancy_penalty": 0.143,
-        "distance": null,
-        "distance_penalty": 0.0,
-        "history_yield_adjustment": 0.103,
-        "history_status_adjustment": 0.0,
-        "history_eligible": true
-      },
-      "reasons": [
-        "coverage 0/4",
-        "source type Project",
-        "infra: serving/inference, kv-cache, scheduler",
-        "opens underrepresented target types"
-      ],
-      "base_priority": 8.971,
       "eligible": true,
       "history": {
         "exact_attempts": 0,
