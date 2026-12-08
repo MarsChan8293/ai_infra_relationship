@@ -1,6 +1,10 @@
 ---
 type: project
 name: kern-rsi-demo
+linked_people: []
+linked_concepts:
+  - "concept/inference/optimization/Agentic Inference Optimization"
+  - "concept/kernel/optimization/Agentic Kernel Optimization"
 layer: optimization
 status: active
 maturity: research-prototype
@@ -12,6 +16,7 @@ hardware: [nvidia]
 integrations: [Kern, FlashInfer, Humanize]
 companies: []
 last_verified: "2026-12"
+linked_companies: []
 ---
 
 # kern-rsi-demo
@@ -49,3 +54,13 @@ README 声明 NVIDIA Ampere 至 Blackwell（SM80/86/89/90/100/103/120/121）、�
 - https://github.com/pegainfer-project/kern-rsi-demo/blob/main/.gitmodules
 - https://github.com/pegainfer-project/kern-rsi-demo/blob/main/workload.toml
 - https://github.com/pegainfer-project/kern-rsi-demo/commits/main/
+
+<!-- BEGIN AUTO PROJECT CONCEPTS -->
+## 关联概念（自动汇总）
+
+以下概念由 canonical Concept 节点的 `projects:` 反向汇总。它表示该 Concept 页面已有直接公开证据将本项目列为实现/支持者；本区块是派生视图，不应手工维护，也不会从 `areas` 或关键词自动推断。
+
+- [[concept/inference/optimization/Agentic Inference Optimization|Agentic Inference Optimization]]
+- [[concept/kernel/optimization/Agentic Kernel Optimization|Agentic Kernel Optimization]]
+
+<!-- END AUTO PROJECT CONCEPTS -->

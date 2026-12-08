@@ -21347,6 +21347,43 @@
     }
   },
   {
+    "id": "community/pegainfer-project/infront/infront",
+    "path": "community/pegainfer-project/infront/infront.md",
+    "name": "infront",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "infront",
+      "linked_people": [],
+      "linked_concepts": [
+        "concept/inference/scheduling/Inference Scheduling"
+      ],
+      "layer": "runtime",
+      "status": "active",
+      "maturity": "research-prototype",
+      "code_availability": "public",
+      "repository": "https://github.com/pegainfer-project/infront",
+      "docs": "https://github.com/pegainfer-project/infront",
+      "areas": [
+        "inference-serving",
+        "serving-frontend",
+        "scheduler-interface",
+        "request-lifecycle",
+        "enginecore-protocol",
+        "rust",
+        "python-binding"
+      ],
+      "hardware": [],
+      "integrations": [
+        "vLLM"
+      ],
+      "companies": [],
+      "last_verified": "2026-12",
+      "linked_companies": []
+    }
+  },
+  {
     "id": "community/pegainfer-project/kern/kern",
     "path": "community/pegainfer-project/kern/kern.md",
     "name": "Kern",
@@ -21388,6 +21425,47 @@
       "companies": [],
       "company_relation": "community-led",
       "last_verified": "2026-11",
+      "linked_companies": []
+    }
+  },
+  {
+    "id": "community/pegainfer-project/kern-rsi-demo/kern-rsi-demo",
+    "path": "community/pegainfer-project/kern-rsi-demo/kern-rsi-demo.md",
+    "name": "kern-rsi-demo",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "kern-rsi-demo",
+      "linked_people": [],
+      "linked_concepts": [
+        "concept/inference/optimization/Agentic Inference Optimization",
+        "concept/kernel/optimization/Agentic Kernel Optimization"
+      ],
+      "layer": "optimization",
+      "status": "active",
+      "maturity": "research-prototype",
+      "code_availability": "public",
+      "repository": "https://github.com/pegainfer-project/kern-rsi-demo",
+      "docs": "https://github.com/pegainfer-project/kern-rsi-demo/tree/main/loop",
+      "areas": [
+        "agentic-inference-optimization",
+        "agentic-kernel-optimization",
+        "inference-rsi",
+        "workload-weighted-benchmark",
+        "correctness-gate",
+        "performance-gate"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [
+        "Kern",
+        "FlashInfer",
+        "Humanize"
+      ],
+      "companies": [],
+      "last_verified": "2026-12",
       "linked_companies": []
     }
   },
@@ -32403,6 +32481,7 @@
         "Autotuning"
       ],
       "projects": [
+        "kern-rsi-demo",
         "MetaInfer",
         "Kern",
         "VibeSys",
@@ -32752,6 +32831,7 @@
         "P-D Disaggregation"
       ],
       "projects": [
+        "infront",
         "llm-d",
         "NVIDIA Dynamo",
         "AIBrix",
@@ -32763,7 +32843,7 @@
         "vLLM Production Stack",
         "Evolving Infra"
       ],
-      "last_verified": "2026-10"
+      "last_verified": "2026-12"
     }
   },
   {
@@ -33231,6 +33311,7 @@
         "Backend Code Generation"
       ],
       "projects": [
+        "kern-rsi-demo",
         "KDA",
         "ForgeKernel",
         "MetaInfer",
@@ -33261,7 +33342,7 @@
         "FlashInfer-Bench",
         "TIRx Harness"
       ],
-      "last_verified": "2026-11"
+      "last_verified": "2026-12"
     }
   },
   {

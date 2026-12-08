@@ -2,8 +2,8 @@
 
 Automatically generated from every canonical Markdown node with `type: project` under `company/`, `community/`, and `university/`.
 
-- Projects: 275
-- Source roots: community 247 · company 14 · university 14
+- Projects: 277
+- Source roots: community 249 · company 14 · university 14
 - Fine-grained `layer` metadata is preserved in the table; portal sections fold those layers into a stable navigation taxonomy.
 - Concepts are not included; they remain in `ai_infra_docs/software/concepts`.
 
@@ -17,7 +17,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | [KV Cache](#kv-cache) | 12 |
 | [Storage](#storage) | 3 |
 | [Communication / Data Movement](#communication) | 15 |
-| [Runtime / Framework](#runtime) | 40 |
+| [Runtime / Framework](#runtime) | 41 |
 | [Kernel / Operator](#kernel) | 13 |
 | [Compiler / DSL](#compiler) | 17 |
 | [Training / Post-training](#training) | 16 |
@@ -25,7 +25,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | [Device / Resource](#device-resource) | 6 |
 | [Benchmark / Profiling](#benchmark) | 8 |
 | [Ecosystem](#ecosystem) | 2 |
-| [Inference Optimization](#optimization) | 45 |
+| [Inference Optimization](#optimization) | 46 |
 | [Other](#other) | 8 |
 
 ## inference-engine
@@ -184,7 +184,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 
 ## runtime
 
-**Runtime / Framework** · 40 projects
+**Runtime / Framework** · 41 projects
 
 | Project | Exact layer | Status | Areas | Upstream / source | Integrations | People | Companies | Graph |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- |
@@ -211,6 +211,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | [[community/Deep-Spark/iluvatar-corex-ixrt/iluvatar-corex-ixrt]] | runtime |  |  | `Deep-Spark` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=iluvatar-corex-ixrt) |
 | [[community/InfiniTensor/InfiniCore]] | runtime |  | heterogeneous-compute, runtime, operators, collective-communication, hardware-backend | `InfiniTensor` | 0 | 6 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=InfiniCore) |
 | [[community/InfiniTensor/InfiniRT]] | runtime |  | runtime, device-abstraction, memory-management, heterogeneous-compute, cuda | `InfiniTensor` | 0 | 1 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=InfiniRT) |
+| [[community/pegainfer-project/infront/infront]] | runtime | active | inference-serving, serving-frontend, scheduler-interface, request-lifecycle, enginecore-protocol | `pegainfer-project` | 1 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=infront) |
 | [[community/Ascend/MindIE-Motor/MindIE-Motor]] | runtime | active | inference-runtime, ascend-runtime | `Ascend` | 0 | 1 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=MindIE-Motor) |
 | [[community/sgl-project/mini-SGLang/mini-SGLang]] | runtime |  | llm-serving, radix-cache, chunked-prefill, overlap-scheduling, tensor-parallelism | `sgl-project` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=mini-SGLang) |
 | [[company/Naive AI/NaiveRT]] | runtime | active | single-stream-decode, long-context-rl, speculative-decoding, mega-kernel-fusion, programmatic-dependent-launch | `company:Naive AI` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=NaiveRT) |
@@ -350,7 +351,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 
 ## optimization
 
-**Inference Optimization** · 45 projects
+**Inference Optimization** · 46 projects
 
 | Project | Exact layer | Status | Areas | Upstream / source | Integrations | People | Companies | Graph |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- |
@@ -378,6 +379,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | [[community/InferMatrixLab/InferRSI/InferRSI]] | optimization | active | agentic-inference-optimization, controlled-benchmark, correctness-gate, performance-evidence, optimization-campaign | `InferMatrixLab` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=InferRSI) |
 | [[community/UC Berkeley/K-Search/K-Search]] | optimization | active | agentic-kernel-optimization, world-model, tree-search, cuda, flashinfer | `UC Berkeley` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=K-Search) |
 | [[community/NVIDIA/KDA/KDA]] | optimization | active | agentic-kernel-optimization, cuda-kernel, profiling, benchmarking, performance-engineering | `NVIDIA` | 5 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=KDA) |
+| [[community/pegainfer-project/kern-rsi-demo/kern-rsi-demo]] | optimization | active | agentic-inference-optimization, agentic-kernel-optimization, inference-rsi, workload-weighted-benchmark, correctness-gate | `pegainfer-project` | 3 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=kern-rsi-demo) |
 | [[community/meta-pytorch/KernelAgent/KernelAgent]] | optimization | active | agentic-kernel-optimization, triton, multi-agent, ncu, roofline | `meta-pytorch` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=KernelAgent) |
 | [[community/NVIDIA/KernelBlaster/KernelBlaster]] | optimization | active | agentic-kernel-optimization, memory-augmented-icl, reinforcement-learning, cuda, profiling | `NVIDIA` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=KernelBlaster) |
 | [[community/Meta/KernelEvolve/KernelEvolve]] | optimization | unknown | agentic-kernel-optimization, tree-search, evolutionary-search, optimization-memory, production-kernels | `Meta` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=KernelEvolve) |

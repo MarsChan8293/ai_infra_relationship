@@ -5,9 +5,9 @@
 - Status: **pass**
 - Concepts: 79
 - Concepts with project evidence: 79
-- Project-like nodes: 286
-- Projects linked to concepts: 128
-- Concept → Project assertions: 454
+- Project-like nodes: 288
+- Projects linked to concepts: 130
+- Concept → Project assertions: 457
 - Unresolved project refs: 0
 - Reverse-link mismatches: 0
 

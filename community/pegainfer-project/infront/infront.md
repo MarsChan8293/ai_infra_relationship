@@ -1,6 +1,9 @@
 ---
 type: project
 name: infront
+linked_people: []
+linked_concepts:
+  - "concept/inference/scheduling/Inference Scheduling"
 layer: runtime
 status: active
 maturity: research-prototype
@@ -12,6 +15,7 @@ hardware: []
 integrations: [vLLM]
 companies: []
 last_verified: "2026-12"
+linked_companies: []
 ---
 
 # infront
@@ -48,3 +52,12 @@ last_verified: "2026-12"
 - https://github.com/pegainfer-project/infront/tree/main/infront-py
 - https://github.com/pegainfer-project/infront/commits/main/
 - https://github.com/vllm-project/vllm/tree/main/rust
+
+<!-- BEGIN AUTO PROJECT CONCEPTS -->
+## 关联概念（自动汇总）
+
+以下概念由 canonical Concept 节点的 `projects:` 反向汇总。它表示该 Concept 页面已有直接公开证据将本项目列为实现/支持者；本区块是派生视图，不应手工维护，也不会从 `areas` 或关键词自动推断。
+
+- [[concept/inference/scheduling/Inference Scheduling|Inference Scheduling]]
+
+<!-- END AUTO PROJECT CONCEPTS -->
