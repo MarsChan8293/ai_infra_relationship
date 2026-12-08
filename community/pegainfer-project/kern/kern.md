@@ -57,7 +57,15 @@ linked_companies: []
 
 当前公开 Runtime 主要绑定 NVIDIA CUDA 驱动和 GPU；**不将 Ascend/CANN 标为原生支持**。移植 910C / 950PR 时可借鉴 typed manifest、state ownership、正确性门禁和 GPU/模型特定 package，但需要重建 backend、collective、graph capture 以及异构数值测试。浮点容差或 KL 一致性与 logits / KV 逐位一致验收不等价。
 
+## 同组织衍生项目（2026-12）
+
+- [[community/pegainfer-project/kern-rsi-demo/kern-rsi-demo|kern-rsi-demo]]：直接使用 Kern submodule，基于 Qwen3-4B Manifest 与真实流量加权 GPU seconds 运行多 Agent 优化、ABBA 和独立晋级闭环。
+- [[community/pegainfer-project/infront/infront|infront]]：从 pegainfer 抽出的 Serving frontend adapter，复用 vLLM Rust frontend；与 Kern 同 upstream namespace、架构互补，但尚未确认 Kern 直接集成。
+
 ## Sources
+
+- https://github.com/pegainfer-project/kern-rsi-demo
+- https://github.com/pegainfer-project/infront
 
 - https://github.com/pegainfer-project/kern
 - https://github.com/pegainfer-project/kern/blob/master/docs/vllm-rsi-example.md

@@ -17,6 +17,7 @@ related_concepts:
   - KV Cache Management
   - Autotuning
 projects:
+  - "kern-rsi-demo"
   - "MetaInfer"
   - "Kern"
   - "VibeSys"
@@ -117,7 +118,11 @@ Agentic Inference Optimization 的搜索空间可以覆盖多个层级：
 
 [[community/qhy991/EngineTailor/EngineTailor|EngineTailor]] 以 target-scoped minimal complete engine 为优化对象，隔离 Agent 提案与受保护的独立验收，跨 target 复用条件化 recipes，重新 qualification；直接支持 Humanize flow。
 
+[[community/pegainfer-project/kern-rsi-demo/kern-rsi-demo|kern-rsi-demo]] 以 Kern Manifest 上真实 workload 加权 GPU seconds 为优化目标，通过 Coordinator、隔离 Worker、单 GPU lease、ABBA 与独立门禁控制晋级；是可运行的单 GPU 研究示例，不代表分布式生产优化。
+
 ## Sources
+
+- https://github.com/pegainfer-project/kern-rsi-demo/blob/main/loop/README.md
 
 - https://github.com/qhy991/EngineTailor
 - https://arxiv.org/html/2611.37129v1

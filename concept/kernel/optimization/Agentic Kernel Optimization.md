@@ -16,6 +16,7 @@ related_concepts:
   - Kernel Compiler Pipeline
   - Backend Code Generation
 projects:
+  - "kern-rsi-demo"
   - "KDA"
   - "ForgeKernel"
   - "MetaInfer"
@@ -45,7 +46,7 @@ projects:
   - "CAKE"
   - "FlashInfer-Bench"
   - "TIRx Harness"
-last_verified: "2026-11"
+last_verified: "2026-12"
 ---
 
 # Agentic Kernel Optimization
@@ -157,7 +158,11 @@ CUTLASS、FlashInfer、DeepGEMM 等主要提供高性能实现；Agentic Kernel 
 - microbenchmark 提升不能替代 E2E inference validation；
 - backend-specific optimization knowledge 与通用 orchestration 分层。
 
+[[community/pegainfer-project/kern-rsi-demo/kern-rsi-demo|kern-rsi-demo]] 将算子优化候选按模型流量 Shape 加权成本评估，同时检查 guard Shape 性能及端到端 logits 数值，避免只优化单一 microbenchmark。
+
 ## Sources
+
+- https://github.com/pegainfer-project/kern-rsi-demo/blob/main/loop/README.md
 
 - https://github.com/NVlabs/kda
 - https://github.com/caoshiyi/EAT

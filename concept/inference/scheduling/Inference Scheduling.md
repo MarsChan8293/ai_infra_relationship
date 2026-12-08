@@ -12,6 +12,7 @@ related_concepts:
   - "Autoscaling"
   - "P-D Disaggregation"
 projects:
+  - "infront"
   - "llm-d"
   - "NVIDIA Dynamo"
   - "AIBrix"
@@ -22,7 +23,7 @@ projects:
   - "Ray Serve"
   - "vLLM Production Stack"
   - "Evolving Infra"
-last_verified: 2026-10
+last_verified: "2026-12"
 ---
 
 # Inference Scheduling
@@ -64,7 +65,11 @@ LLM 请求具有输入长度、输出长度、KV 命中、模型/LoRA、优先�
 
 [[community/mit-han-lab/Evolving Infra/Evolving Infra|Evolving Infra]] 使用考虑子 Agent 和 context management 的在线成本模型动态调整 P/D 资源比例，并配合 Router 调度到对应 worker。
 
+[[community/pegainfer-project/infront/infront|infront]] 提供引擎内请求调度的 Scheduler contract、RequestLedger、共享 drive loop 和指标快照；具体 admission、batching、GPU execution 与 KV 策略由接入的 Scheduler 实现，而非 infront 提供集群调度算法。
+
 ## Sources
+
+- https://github.com/pegainfer-project/infront
 
 - https://github.com/mit-han-lab/EvolvingInfra
 - https://arxiv.org/abs/2611.12304

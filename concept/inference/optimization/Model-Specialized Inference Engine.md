@@ -51,7 +51,12 @@ last_verified: "2026-12"
 
 可参考 Flare 的 Build/Serve 边界、Kern 的类型化 Manifest、MetaInfer 的任务化代码生成、VibeSys 的假设驱动进化和独立 Judge，设计统一的 Model-Hardware-Engine Spec + Evaluator。这里属于建议组合，**不是这些上游项目已经实现的互操作集成**。
 
+[[community/pegainfer-project/infront/infront|infront]] 为专用引擎提供可复用 Serving frontend 与 Scheduler contract；它不是专用模型执行引擎生成器。[[community/pegainfer-project/kern-rsi-demo/kern-rsi-demo|kern-rsi-demo]] 则演示 Kern 模型包的真实 workload 加权 Agent 优化闭环，属于 Kern 的直接下游示例。
+
 ## Sources
+
+- https://github.com/pegainfer-project/infront
+- https://github.com/pegainfer-project/kern-rsi-demo
 
 - https://github.com/qhy991/EngineTailor
 - https://arxiv.org/html/2611.37129v1
