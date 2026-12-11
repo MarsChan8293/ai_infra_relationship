@@ -1,6 +1,7 @@
 ---
 type: project
 name: "msServiceProfiler"
+linked_people: []
 layer: optimization
 status: active
 maturity: unknown
@@ -17,6 +18,7 @@ areas:
 hardware:
   - ascend
 last_verified: "2026-12"
+linked_companies: []
 ---
 
 # msServiceProfiler

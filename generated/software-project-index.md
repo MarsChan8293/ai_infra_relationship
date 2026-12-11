@@ -2,8 +2,8 @@
 
 Automatically generated from every canonical Markdown node with `type: project` under `company/`, `community/`, and `university/`.
 
-- Projects: 277
-- Source roots: community 249 · company 14 · university 14
+- Projects: 281
+- Source roots: community 253 · company 14 · university 14
 - Fine-grained `layer` metadata is preserved in the table; portal sections fold those layers into a stable navigation taxonomy.
 - Concepts are not included; they remain in `ai_infra_docs/software/concepts`.
 
@@ -25,7 +25,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | [Device / Resource](#device-resource) | 6 |
 | [Benchmark / Profiling](#benchmark) | 8 |
 | [Ecosystem](#ecosystem) | 2 |
-| [Inference Optimization](#optimization) | 46 |
+| [Inference Optimization](#optimization) | 50 |
 | [Other](#other) | 8 |
 
 ## inference-engine
@@ -351,7 +351,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 
 ## optimization
 
-**Inference Optimization** · 46 projects
+**Inference Optimization** · 50 projects
 
 | Project | Exact layer | Status | Areas | Upstream / source | Integrations | People | Companies | Graph |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- |
@@ -362,9 +362,11 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | [[community/Ascend/agent-skills/Ascend Agent Skills]] | optimization | active | agent-skills, agentic-kernel-optimization, ascendc, triton-ascend, catlass | `Ascend` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Ascend%20Agent%20Skills) |
 | [[community/南京大学/AscendCraft/AscendCraft]] | optimization | unknown | agentic-kernel-optimization, ascendc, dsl, transcompilation, kernel-generation | `南京大学` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=AscendCraft) |
 | [[community/research/AscendOptimizer/AscendOptimizer]] | optimization | unknown | agentic-kernel-optimization, ascendc, episodic-memory, profiling-in-the-loop, evolutionary-search | `research` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=AscendOptimizer) |
+| [[community/cxs0507/AscendRoad/AscendRoad]] | optimization | active | serving-autotuning, pd-disaggregation, distributed-deployment, serving-simulation, agent-skill | `cxs0507` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=AscendRoad) |
 | [[community/Stanford University/Astra/Astra]] | optimization | unknown | agentic-kernel-optimization, multi-agent, cuda, sglang, profiling | `Stanford University` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Astra) |
 | [[community/alibaba/Atrex Kernel Agent/Atrex Kernel Agent]] | optimization | active | agentic-kernel-optimization, measurement-supervisor, profiling, correctness-gate, performance-evaluation | `alibaba` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Atrex%20Kernel%20Agent) |
 | [[community/NVIDIA/AVO/AVO]] | optimization | unknown | agentic-kernel-optimization, evolutionary-search, agentic-variation-operators, attention, cuda | `NVIDIA` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=AVO) |
+| [[community/mindie-agent/awesome-mindie-skills/awesome-mindie-skills]] | optimization | active | agent-skill, inference-engineering, pd-disaggregation, benchmark, kv-cache-pooling | `mindie-agent` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=awesome-mindie-skills) |
 | [[community/Ascend/CANNBot/CANNBot]] | optimization | active | agentic-inference-optimization, agentic-kernel-optimization, ascendc, triton-ascend, pytorch-npu | `Ascend` | 1 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=CANNBot) |
 | [[community/华为/Compiler-Grounded Hierarchical Diagnosis/Compiler-Grounded Hierarchical Diagnosis]] | optimization | unknown | agentic-kernel-optimization, triton-ascend, compiler-feedback, ir-diagnosis, profiling | `华为` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Compiler-Grounded%20Hierarchical%20Diagnosis) |
 | [[community/BytedTsinghua-SIA/CUDA-Agent/CUDA-Agent]] | optimization | active | agentic-kernel-optimization, agentic-rl, cuda, kernel-generation, correctness-verification | `BytedTsinghua-SIA` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=CUDA-Agent) |
@@ -389,8 +391,10 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | [[community/MetaInfer/MetaInfer]] | optimization | active | llm-inference, inference-framework-generation, ai-infra-agent, kernel-optimization, model-porting | `MetaInfer` | 0 | 7 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=MetaInfer) |
 | [[community/mindie-agent/mindie-agent/MindIE Agent]] | optimization | active | ascend-coding-agent, remote-npu-execution, inference-engineering, profiling-diagnostics, knowledge-reuse | `mindie-agent` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=MindIE%20Agent) |
 | [[community/NVIDIA/Model-Optimizer/Model-Optimizer]] | optimization | active | nvfp4-quantization, fp8-quantization, ptq, qat, pruning | `NVIDIA` | 4 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Model%20Optimizer) |
+| [[community/Ascend/msagent/msAgent]] | optimization | active | agent-skill, cluster-profiling, slow-rank-detection, communication-diagnostics, computation-diagnostics | `Ascend` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=msAgent) |
 | [[community/Ascend/msmodeling/msModeling]] | optimization | active | ascend-performance-modeling, serving-autotuning, agent-closed-loop-optimization, parallelism-search, serving-simulation | `Ascend` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=msModeling) |
 | [[community/Ascend/msModelSlim/msModelSlim]] | optimization | active | model-compression, quantization | `Ascend` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=msModelSlim) |
+| [[community/Ascend/msserviceprofiler/msServiceProfiler]] | optimization | active | serving-profiling, serving-autotuning, pso-search, distributed-deployment, benchmark | `Ascend` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=msServiceProfiler) |
 | [[community/kaistmm/OmniKVQuant/OmniKVQuant]] | optimization | active | kv-cache-quantization, omni-llm, 2bit-kv-cache, training-free, triton-kernel | `kaistmm` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=OmniKVQuant) |
 | [[community/yzygitzh/RoofLang/RoofLang]] | optimization | active | inference-optimization, system-architecture-search, graph-ir, roofline-modeling, discrete-event-simulation | `yzygitzh` | 0 | 4 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=RoofLang) |
 | [[community/OpenRSI-Foundation/RSI-Harness/RSI-Harness]] | optimization | active | recursive-self-improvement, agent-experiment-harness, isolated-judge, long-horizon-optimization, distributed-experiment | `OpenRSI-Foundation` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=RSI-Harness) |

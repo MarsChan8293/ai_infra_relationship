@@ -7,7 +7,7 @@
 - Company-person associations: 238
 - Email-domain-supported associations: 37
 - People with generated linked_companies: 235
-- Project/community nodes: 288
+- Project/community nodes: 292
 - Project/community nodes with ≥1 linked person: 127
 - Project/community-person associations: 614
 - Non-company affiliations recognized and routed elsewhere: 110

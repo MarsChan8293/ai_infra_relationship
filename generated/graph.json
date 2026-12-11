@@ -7272,7 +7272,7 @@
         "companies": [
           "华为"
         ],
-        "last_verified": "2026-10",
+        "last_verified": "2026-12",
         "linked_companies": [
           "company/华为/华为"
         ],
@@ -8001,7 +8001,7 @@
         "linked_people": [
           "community/Ascend/MemCache/吕有辉"
         ],
-        "last_verified": "2026-09",
+        "last_verified": "2026-12",
         "companies": [
           "华为"
         ],
@@ -8031,9 +8031,13 @@
       "frontmatter": {
         "type": "project",
         "name": "MindIE-SD",
+        "linked_concepts": [
+          "concept/inference/agent/Agent Skill",
+          "concept/inference/optimization/Agentic Inference Optimization"
+        ],
         "status": "active",
         "linked_people": [],
-        "last_verified": "2026-09",
+        "last_verified": "2026-12",
         "companies": [
           "华为"
         ],
@@ -8213,6 +8217,40 @@
       }
     },
     {
+      "id": "community/Ascend/msagent/msAgent",
+      "path": "community/Ascend/msagent/msAgent.md",
+      "name": "msAgent",
+      "type": "project",
+      "category": "community",
+      "frontmatter": {
+        "type": "project",
+        "name": "msAgent",
+        "linked_people": [],
+        "linked_concepts": [
+          "concept/inference/agent/Agent Skill"
+        ],
+        "layer": "optimization",
+        "status": "active",
+        "maturity": "unknown",
+        "code_availability": "public",
+        "repository": "https://github.com/Ascend/msagent",
+        "docs": "https://github.com/Ascend/msagent/blob/master/skills/README.md",
+        "areas": [
+          "agent-skill",
+          "cluster-profiling",
+          "slow-rank-detection",
+          "communication-diagnostics",
+          "computation-diagnostics",
+          "ascend-performance-analysis"
+        ],
+        "hardware": [
+          "ascend"
+        ],
+        "last_verified": "2026-12",
+        "linked_companies": []
+      }
+    },
+    {
       "id": "community/Ascend/msmodeling/msModeling",
       "path": "community/Ascend/msmodeling/msModeling.md",
       "name": "msModeling",
@@ -8242,7 +8280,38 @@
         "hardware": [
           "ascend"
         ],
-        "last_verified": "2026-11",
+        "last_verified": "2026-12",
+        "linked_companies": []
+      }
+    },
+    {
+      "id": "community/Ascend/msserviceprofiler/msServiceProfiler",
+      "path": "community/Ascend/msserviceprofiler/msServiceProfiler.md",
+      "name": "msServiceProfiler",
+      "type": "project",
+      "category": "community",
+      "frontmatter": {
+        "type": "project",
+        "name": "msServiceProfiler",
+        "linked_people": [],
+        "layer": "optimization",
+        "status": "active",
+        "maturity": "unknown",
+        "code_availability": "public",
+        "repository": "https://github.com/Ascend/msserviceprofiler",
+        "docs": "https://github.com/Ascend/msserviceprofiler/blob/master/docs/zh/user_guide/serviceparam_optimizer_instruct.md",
+        "areas": [
+          "serving-profiling",
+          "serving-autotuning",
+          "pso-search",
+          "distributed-deployment",
+          "benchmark",
+          "performance-diagnostics"
+        ],
+        "hardware": [
+          "ascend"
+        ],
+        "last_verified": "2026-12",
         "linked_companies": []
       }
     },
@@ -8986,7 +9055,7 @@
           "optimization-campaign",
           "skill-library"
         ],
-        "last_verified": "2026-11",
+        "last_verified": "2026-12",
         "linked_companies": []
       }
     },
@@ -14013,6 +14082,41 @@
         "integrations": [],
         "linked_companies": [],
         "code_availability": "public"
+      }
+    },
+    {
+      "id": "community/cxs0507/AscendRoad/AscendRoad",
+      "path": "community/cxs0507/AscendRoad/AscendRoad.md",
+      "name": "AscendRoad",
+      "type": "project",
+      "category": "community",
+      "frontmatter": {
+        "type": "project",
+        "name": "AscendRoad",
+        "linked_people": [],
+        "linked_concepts": [
+          "concept/inference/agent/Agent Skill",
+          "concept/inference/optimization/Agentic Inference Optimization"
+        ],
+        "layer": "optimization",
+        "status": "active",
+        "maturity": "unknown",
+        "code_availability": "public",
+        "repository": "https://gitcode.com/cxs0507/AscendRoad",
+        "docs": "https://gitcode.com/cxs0507/AscendRoad",
+        "areas": [
+          "serving-autotuning",
+          "pd-disaggregation",
+          "distributed-deployment",
+          "serving-simulation",
+          "agent-skill",
+          "ascend-inference"
+        ],
+        "hardware": [
+          "ascend"
+        ],
+        "last_verified": "2026-12",
+        "linked_companies": []
       }
     },
     {
@@ -20535,6 +20639,40 @@
       }
     },
     {
+      "id": "community/mindie-agent/awesome-mindie-skills/awesome-mindie-skills",
+      "path": "community/mindie-agent/awesome-mindie-skills/awesome-mindie-skills.md",
+      "name": "awesome-mindie-skills",
+      "type": "project",
+      "category": "community",
+      "frontmatter": {
+        "type": "project",
+        "name": "awesome-mindie-skills",
+        "linked_people": [],
+        "linked_concepts": [
+          "concept/inference/agent/Agent Skill"
+        ],
+        "layer": "optimization",
+        "status": "active",
+        "maturity": "unknown",
+        "code_availability": "public",
+        "repository": "https://github.com/mindie-agent/awesome-mindie-skills",
+        "docs": "https://github.com/mindie-agent/awesome-mindie-skills",
+        "areas": [
+          "agent-skill",
+          "inference-engineering",
+          "pd-disaggregation",
+          "benchmark",
+          "kv-cache-pooling",
+          "skill-catalog"
+        ],
+        "hardware": [
+          "ascend"
+        ],
+        "last_verified": "2026-12",
+        "linked_companies": []
+      }
+    },
+    {
       "id": "community/mindie-agent/mindie-agent/MindIE Agent",
       "path": "community/mindie-agent/mindie-agent/MindIE Agent.md",
       "name": "MindIE Agent",
@@ -20564,7 +20702,7 @@
         "hardware": [
           "ascend"
         ],
-        "last_verified": "2026-11",
+        "last_verified": "2026-12",
         "linked_companies": []
       }
     },
@@ -32021,9 +32159,13 @@
           "Ascend Agent Skills",
           "InferRSI",
           "MindIE Agent",
-          "xLLM Workflow"
+          "xLLM Workflow",
+          "AscendRoad",
+          "msAgent",
+          "awesome-mindie-skills",
+          "MindIE-SD"
         ],
-        "last_verified": "2026-11"
+        "last_verified": "2026-12"
       }
     },
     {
@@ -32496,7 +32638,9 @@
           "SEIS",
           "msModeling",
           "xLLM Workflow",
-          "EngineTailor"
+          "EngineTailor",
+          "AscendRoad",
+          "MindIE-SD"
         ],
         "last_verified": "2026-12"
       }
@@ -34388,6 +34532,21 @@
     },
     {
       "source": "community/Ascend/CANNBot/CANNBot",
+      "target": "community/Ascend/MindIE-Motor/MindIE-Motor",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/Ascend/CANNBot/CANNBot",
+      "target": "community/Ascend/msagent/msAgent",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/Ascend/CANNBot/CANNBot",
+      "target": "community/cxs0507/AscendRoad/AscendRoad",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/Ascend/CANNBot/CANNBot",
       "target": "company/华为/华为",
       "kind": "wikilink"
     },
@@ -34993,6 +35152,11 @@
     },
     {
       "source": "community/Ascend/MindIE-Motor/MindIE-Motor",
+      "target": "community/Ascend/CANNBot/CANNBot",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/Ascend/MindIE-Motor/MindIE-Motor",
       "target": "community/Ascend/MemCache/吕有辉",
       "kind": "wikilink"
     },
@@ -35004,6 +35168,31 @@
     {
       "source": "community/Ascend/MindIE-Motor/MindIE-Motor",
       "target": "community/Ascend/MindIE-Motor/LinWei100",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/Ascend/MindIE-Motor/MindIE-Motor",
+      "target": "community/Ascend/msagent/msAgent",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/Ascend/MindIE-Motor/MindIE-Motor",
+      "target": "community/Ascend/msmodeling/msModeling",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/Ascend/MindIE-Motor/MindIE-Motor",
+      "target": "community/Ascend/msserviceprofiler/msServiceProfiler",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/Ascend/MindIE-Motor/MindIE-Motor",
+      "target": "community/InferMatrixLab/InferRSI/InferRSI",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/Ascend/MindIE-Motor/MindIE-Motor",
+      "target": "community/cxs0507/AscendRoad/AscendRoad",
       "kind": "wikilink"
     },
     {
@@ -35074,6 +35263,16 @@
     {
       "source": "community/Ascend/MindIE-SD/MindIE-SD",
       "target": "company/华为/华为",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/Ascend/MindIE-SD/MindIE-SD",
+      "target": "concept/inference/agent/Agent Skill",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/Ascend/MindIE-SD/MindIE-SD",
+      "target": "concept/inference/optimization/Agentic Inference Optimization",
       "kind": "wikilink"
     },
     {
@@ -35167,8 +35366,43 @@
       "kind": "wikilink"
     },
     {
+      "source": "community/Ascend/msagent/msAgent",
+      "target": "community/Ascend/MindIE-Motor/MindIE-Motor",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/Ascend/msagent/msAgent",
+      "target": "community/Ascend/msserviceprofiler/msServiceProfiler",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/Ascend/msagent/msAgent",
+      "target": "community/mindie-agent/mindie-agent/MindIE Agent",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/Ascend/msagent/msAgent",
+      "target": "concept/inference/agent/Agent Skill",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/Ascend/msmodeling/msModeling",
+      "target": "community/Ascend/MindIE-Motor/MindIE-Motor",
+      "kind": "wikilink"
+    },
+    {
       "source": "community/Ascend/msmodeling/msModeling",
       "target": "community/Ascend/msModelSlim/msModelSlim",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/Ascend/msmodeling/msModeling",
+      "target": "community/Ascend/msserviceprofiler/msServiceProfiler",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/Ascend/msmodeling/msModeling",
+      "target": "community/cxs0507/AscendRoad/AscendRoad",
       "kind": "wikilink"
     },
     {
@@ -35183,6 +35417,31 @@
     },
     {
       "source": "community/Ascend/msmodeling/msModeling",
+      "target": "concept/inference/optimization/Agentic Inference Optimization",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/Ascend/msserviceprofiler/msServiceProfiler",
+      "target": "community/Ascend/MindIE-Motor/MindIE-Motor",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/Ascend/msserviceprofiler/msServiceProfiler",
+      "target": "community/Ascend/msagent/msAgent",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/Ascend/msserviceprofiler/msServiceProfiler",
+      "target": "community/Ascend/msmodeling/msModeling",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/Ascend/msserviceprofiler/msServiceProfiler",
+      "target": "community/cxs0507/AscendRoad/AscendRoad",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/Ascend/msserviceprofiler/msServiceProfiler",
       "target": "concept/inference/optimization/Agentic Inference Optimization",
       "kind": "wikilink"
     },
@@ -35563,7 +35822,22 @@
     },
     {
       "source": "community/InferMatrixLab/InferRSI/InferRSI",
+      "target": "community/Ascend/MindIE-Motor/MindIE-Motor",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/InferMatrixLab/InferRSI/InferRSI",
+      "target": "community/Ascend/msmodeling/msModeling",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/InferMatrixLab/InferRSI/InferRSI",
       "target": "community/OpenRSI-Foundation/RSI-Harness/RSI-Harness",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/InferMatrixLab/InferRSI/InferRSI",
+      "target": "community/cxs0507/AscendRoad/AscendRoad",
       "kind": "wikilink"
     },
     {
@@ -39434,6 +39708,31 @@
     {
       "source": "community/cordiverse/Cordis/Cordis",
       "target": "community/deepseek-ai/DeepSeek-Harness/DeepSeek-Harness",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/cxs0507/AscendRoad/AscendRoad",
+      "target": "community/Ascend/MindIE-Motor/MindIE-Motor",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/cxs0507/AscendRoad/AscendRoad",
+      "target": "community/Ascend/msmodeling/msModeling",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/cxs0507/AscendRoad/AscendRoad",
+      "target": "community/Ascend/msserviceprofiler/msServiceProfiler",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/cxs0507/AscendRoad/AscendRoad",
+      "target": "concept/inference/agent/Agent Skill",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/cxs0507/AscendRoad/AscendRoad",
+      "target": "concept/inference/optimization/Agentic Inference Optimization",
       "kind": "wikilink"
     },
     {
@@ -44934,6 +45233,36 @@
     {
       "source": "community/meta-pytorch/KernelAgent/KernelAgent",
       "target": "concept/kernel/optimization/Agentic Kernel Optimization",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/mindie-agent/awesome-mindie-skills/awesome-mindie-skills",
+      "target": "community/Ascend/MindIE-Motor/MindIE-Motor",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/mindie-agent/awesome-mindie-skills/awesome-mindie-skills",
+      "target": "community/cxs0507/AscendRoad/AscendRoad",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/mindie-agent/awesome-mindie-skills/awesome-mindie-skills",
+      "target": "community/mindie-agent/mindie-agent/MindIE Agent",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/mindie-agent/awesome-mindie-skills/awesome-mindie-skills",
+      "target": "concept/inference/agent/Agent Skill",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/mindie-agent/mindie-agent/MindIE Agent",
+      "target": "community/Ascend/msagent/msAgent",
+      "kind": "wikilink"
+    },
+    {
+      "source": "community/mindie-agent/mindie-agent/MindIE Agent",
+      "target": "community/mindie-agent/awesome-mindie-skills/awesome-mindie-skills",
       "kind": "wikilink"
     },
     {
@@ -57663,7 +57992,17 @@
     },
     {
       "source": "concept/inference/agent/Agent Skill",
+      "target": "community/Ascend/MindIE-SD/MindIE-SD",
+      "kind": "wikilink"
+    },
+    {
+      "source": "concept/inference/agent/Agent Skill",
       "target": "community/Ascend/agent-skills/Ascend Agent Skills",
+      "kind": "wikilink"
+    },
+    {
+      "source": "concept/inference/agent/Agent Skill",
+      "target": "community/Ascend/msagent/msAgent",
       "kind": "wikilink"
     },
     {
@@ -57674,6 +58013,16 @@
     {
       "source": "concept/inference/agent/Agent Skill",
       "target": "community/InferMatrixLab/InferRSI/InferRSI",
+      "kind": "wikilink"
+    },
+    {
+      "source": "concept/inference/agent/Agent Skill",
+      "target": "community/cxs0507/AscendRoad/AscendRoad",
+      "kind": "wikilink"
+    },
+    {
+      "source": "concept/inference/agent/Agent Skill",
+      "target": "community/mindie-agent/awesome-mindie-skills/awesome-mindie-skills",
       "kind": "wikilink"
     },
     {
@@ -58323,7 +58672,27 @@
     },
     {
       "source": "concept/inference/optimization/Agentic Inference Optimization",
+      "target": "community/Ascend/MindIE-Motor/MindIE-Motor",
+      "kind": "wikilink"
+    },
+    {
+      "source": "concept/inference/optimization/Agentic Inference Optimization",
+      "target": "community/Ascend/MindIE-SD/MindIE-SD",
+      "kind": "wikilink"
+    },
+    {
+      "source": "concept/inference/optimization/Agentic Inference Optimization",
+      "target": "community/Ascend/msagent/msAgent",
+      "kind": "wikilink"
+    },
+    {
+      "source": "concept/inference/optimization/Agentic Inference Optimization",
       "target": "community/Ascend/msmodeling/msModeling",
+      "kind": "wikilink"
+    },
+    {
+      "source": "concept/inference/optimization/Agentic Inference Optimization",
+      "target": "community/Ascend/msserviceprofiler/msServiceProfiler",
       "kind": "wikilink"
     },
     {
@@ -58349,6 +58718,11 @@
     {
       "source": "concept/inference/optimization/Agentic Inference Optimization",
       "target": "community/UC Berkeley/EAT/EAT",
+      "kind": "wikilink"
+    },
+    {
+      "source": "concept/inference/optimization/Agentic Inference Optimization",
+      "target": "community/cxs0507/AscendRoad/AscendRoad",
       "kind": "wikilink"
     },
     {
@@ -66226,14 +66600,14 @@
       "bridge_score": 6.809
     },
     "community/Ascend/CANNBot/CANNBot": {
-      "degree": 5,
+      "degree": 8,
       "cross_category_degree": 3,
       "neighbor_categories": [
         "community",
         "company",
         "concept"
       ],
-      "bridge_score": 8.135
+      "bridge_score": 8.72
     },
     "community/Ascend/CANNBot-DSL/CANNBot-DSL": {
       "degree": 6,
@@ -66396,25 +66770,26 @@
       "bridge_score": 2.5
     },
     "community/Ascend/MindIE-Motor/MindIE-Motor": {
-      "degree": 21,
-      "cross_category_degree": 8,
+      "degree": 29,
+      "cross_category_degree": 9,
       "neighbor_categories": [
         "community",
         "company",
         "concept",
         "root"
       ],
-      "bridge_score": 13.259
+      "bridge_score": 14.057
     },
     "community/Ascend/MindIE-SD/MindIE-SD": {
-      "degree": 9,
-      "cross_category_degree": 2,
+      "degree": 11,
+      "cross_category_degree": 4,
       "neighbor_categories": [
         "community",
         "company",
+        "concept",
         "root"
       ],
-      "bridge_score": 8.522
+      "bridge_score": 10.985
     },
     "community/Ascend/MindIE-SD/betta18": {
       "degree": 1,
@@ -66461,14 +66836,32 @@
       ],
       "bridge_score": 11.685
     },
-    "community/Ascend/msmodeling/msModeling": {
-      "degree": 4,
+    "community/Ascend/msagent/msAgent": {
+      "degree": 6,
       "cross_category_degree": 2,
       "neighbor_categories": [
         "community",
         "concept"
       ],
-      "bridge_score": 6.022
+      "bridge_score": 6.507
+    },
+    "community/Ascend/msmodeling/msModeling": {
+      "degree": 8,
+      "cross_category_degree": 2,
+      "neighbor_categories": [
+        "community",
+        "concept"
+      ],
+      "bridge_score": 6.87
+    },
+    "community/Ascend/msserviceprofiler/msServiceProfiler": {
+      "degree": 5,
+      "cross_category_degree": 1,
+      "neighbor_categories": [
+        "community",
+        "concept"
+      ],
+      "bridge_score": 5.935
     },
     "community/Ascend/ops-transformer/Konstantin Berestizshevsky": {
       "degree": 4,
@@ -66677,13 +67070,13 @@
       "bridge_score": 4.5
     },
     "community/InferMatrixLab/InferRSI/InferRSI": {
-      "degree": 6,
+      "degree": 9,
       "cross_category_degree": 3,
       "neighbor_categories": [
         "community",
         "concept"
       ],
-      "bridge_score": 6.857
+      "bridge_score": 7.372
     },
     "community/InfiniTensor/GordonYang1": {
       "degree": 4,
@@ -68122,6 +68515,15 @@
         "community"
       ],
       "bridge_score": 3.085
+    },
+    "community/cxs0507/AscendRoad/AscendRoad": {
+      "degree": 8,
+      "cross_category_degree": 2,
+      "neighbor_categories": [
+        "community",
+        "concept"
+      ],
+      "bridge_score": 6.87
     },
     "community/deepseek-ai/DeepInfer/DeepInfer": {
       "degree": 18,
@@ -69772,14 +70174,23 @@
       ],
       "bridge_score": 5.285
     },
-    "community/mindie-agent/mindie-agent/MindIE Agent": {
+    "community/mindie-agent/awesome-mindie-skills/awesome-mindie-skills": {
       "degree": 4,
+      "cross_category_degree": 1,
+      "neighbor_categories": [
+        "community",
+        "concept"
+      ],
+      "bridge_score": 5.672
+    },
+    "community/mindie-agent/mindie-agent/MindIE Agent": {
+      "degree": 6,
       "cross_category_degree": 2,
       "neighbor_categories": [
         "community",
         "concept"
       ],
-      "bridge_score": 6.022
+      "bridge_score": 6.507
     },
     "community/mindie-agent/mindie-bench/mindie-bench": {
       "degree": 2,
@@ -72830,13 +73241,13 @@
       "bridge_score": 9.259
     },
     "concept/inference/agent/Agent Skill": {
-      "degree": 9,
-      "cross_category_degree": 6,
+      "degree": 13,
+      "cross_category_degree": 10,
       "neighbor_categories": [
         "community",
         "concept"
       ],
-      "bridge_score": 8.422
+      "bridge_score": 10.307
     },
     "concept/inference/decoding/Multi-token Prediction": {
       "degree": 3,
@@ -72950,13 +73361,13 @@
       "bridge_score": 11.522
     },
     "concept/inference/optimization/Agentic Inference Optimization": {
-      "degree": 25,
-      "cross_category_degree": 20,
+      "degree": 30,
+      "cross_category_degree": 25,
       "neighbor_categories": [
         "community",
         "concept"
       ],
-      "bridge_score": 14.7
+      "bridge_score": 16.704
     },
     "concept/inference/optimization/Model-Specialized Inference Engine": {
       "degree": 9,

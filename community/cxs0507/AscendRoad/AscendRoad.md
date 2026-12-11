@@ -1,6 +1,10 @@
 ---
 type: project
 name: "AscendRoad"
+linked_people: []
+linked_concepts:
+  - "concept/inference/agent/Agent Skill"
+  - "concept/inference/optimization/Agentic Inference Optimization"
 layer: optimization
 status: active
 maturity: unknown
@@ -17,6 +21,7 @@ areas:
 hardware:
   - ascend
 last_verified: "2026-12"
+linked_companies: []
 ---
 
 # AscendRoad
@@ -39,3 +44,13 @@ README 级证据；尚未逐文件核实 `competition` / `vllm_cluster` 插件�
 - https://gitcode.com/cxs0507/AscendRoad
 
 上游仓库命名空间为 `cxs0507`，README 提及 Ascend-SACT；不据此推断个人雇佣或公司治理。
+
+<!-- BEGIN AUTO PROJECT CONCEPTS -->
+## 关联概念（自动汇总）
+
+以下概念由 canonical Concept 节点的 `projects:` 反向汇总。它表示该 Concept 页面已有直接公开证据将本项目列为实现/支持者；本区块是派生视图，不应手工维护，也不会从 `areas` 或关键词自动推断。
+
+- [[concept/inference/agent/Agent Skill|Agent Skill]]
+- [[concept/inference/optimization/Agentic Inference Optimization|Agentic Inference Optimization]]
+
+<!-- END AUTO PROJECT CONCEPTS -->

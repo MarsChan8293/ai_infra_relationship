@@ -7271,7 +7271,7 @@
       "companies": [
         "华为"
       ],
-      "last_verified": "2026-10",
+      "last_verified": "2026-12",
       "linked_companies": [
         "company/华为/华为"
       ],
@@ -8000,7 +8000,7 @@
       "linked_people": [
         "community/Ascend/MemCache/吕有辉"
       ],
-      "last_verified": "2026-09",
+      "last_verified": "2026-12",
       "companies": [
         "华为"
       ],
@@ -8030,9 +8030,13 @@
     "frontmatter": {
       "type": "project",
       "name": "MindIE-SD",
+      "linked_concepts": [
+        "concept/inference/agent/Agent Skill",
+        "concept/inference/optimization/Agentic Inference Optimization"
+      ],
       "status": "active",
       "linked_people": [],
-      "last_verified": "2026-09",
+      "last_verified": "2026-12",
       "companies": [
         "华为"
       ],
@@ -8212,6 +8216,40 @@
     }
   },
   {
+    "id": "community/Ascend/msagent/msAgent",
+    "path": "community/Ascend/msagent/msAgent.md",
+    "name": "msAgent",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "msAgent",
+      "linked_people": [],
+      "linked_concepts": [
+        "concept/inference/agent/Agent Skill"
+      ],
+      "layer": "optimization",
+      "status": "active",
+      "maturity": "unknown",
+      "code_availability": "public",
+      "repository": "https://github.com/Ascend/msagent",
+      "docs": "https://github.com/Ascend/msagent/blob/master/skills/README.md",
+      "areas": [
+        "agent-skill",
+        "cluster-profiling",
+        "slow-rank-detection",
+        "communication-diagnostics",
+        "computation-diagnostics",
+        "ascend-performance-analysis"
+      ],
+      "hardware": [
+        "ascend"
+      ],
+      "last_verified": "2026-12",
+      "linked_companies": []
+    }
+  },
+  {
     "id": "community/Ascend/msmodeling/msModeling",
     "path": "community/Ascend/msmodeling/msModeling.md",
     "name": "msModeling",
@@ -8241,7 +8279,38 @@
       "hardware": [
         "ascend"
       ],
-      "last_verified": "2026-11",
+      "last_verified": "2026-12",
+      "linked_companies": []
+    }
+  },
+  {
+    "id": "community/Ascend/msserviceprofiler/msServiceProfiler",
+    "path": "community/Ascend/msserviceprofiler/msServiceProfiler.md",
+    "name": "msServiceProfiler",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "msServiceProfiler",
+      "linked_people": [],
+      "layer": "optimization",
+      "status": "active",
+      "maturity": "unknown",
+      "code_availability": "public",
+      "repository": "https://github.com/Ascend/msserviceprofiler",
+      "docs": "https://github.com/Ascend/msserviceprofiler/blob/master/docs/zh/user_guide/serviceparam_optimizer_instruct.md",
+      "areas": [
+        "serving-profiling",
+        "serving-autotuning",
+        "pso-search",
+        "distributed-deployment",
+        "benchmark",
+        "performance-diagnostics"
+      ],
+      "hardware": [
+        "ascend"
+      ],
+      "last_verified": "2026-12",
       "linked_companies": []
     }
   },
@@ -8985,7 +9054,7 @@
         "optimization-campaign",
         "skill-library"
       ],
-      "last_verified": "2026-11",
+      "last_verified": "2026-12",
       "linked_companies": []
     }
   },
@@ -14012,6 +14081,41 @@
       "integrations": [],
       "linked_companies": [],
       "code_availability": "public"
+    }
+  },
+  {
+    "id": "community/cxs0507/AscendRoad/AscendRoad",
+    "path": "community/cxs0507/AscendRoad/AscendRoad.md",
+    "name": "AscendRoad",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "AscendRoad",
+      "linked_people": [],
+      "linked_concepts": [
+        "concept/inference/agent/Agent Skill",
+        "concept/inference/optimization/Agentic Inference Optimization"
+      ],
+      "layer": "optimization",
+      "status": "active",
+      "maturity": "unknown",
+      "code_availability": "public",
+      "repository": "https://gitcode.com/cxs0507/AscendRoad",
+      "docs": "https://gitcode.com/cxs0507/AscendRoad",
+      "areas": [
+        "serving-autotuning",
+        "pd-disaggregation",
+        "distributed-deployment",
+        "serving-simulation",
+        "agent-skill",
+        "ascend-inference"
+      ],
+      "hardware": [
+        "ascend"
+      ],
+      "last_verified": "2026-12",
+      "linked_companies": []
     }
   },
   {
@@ -20534,6 +20638,40 @@
     }
   },
   {
+    "id": "community/mindie-agent/awesome-mindie-skills/awesome-mindie-skills",
+    "path": "community/mindie-agent/awesome-mindie-skills/awesome-mindie-skills.md",
+    "name": "awesome-mindie-skills",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "awesome-mindie-skills",
+      "linked_people": [],
+      "linked_concepts": [
+        "concept/inference/agent/Agent Skill"
+      ],
+      "layer": "optimization",
+      "status": "active",
+      "maturity": "unknown",
+      "code_availability": "public",
+      "repository": "https://github.com/mindie-agent/awesome-mindie-skills",
+      "docs": "https://github.com/mindie-agent/awesome-mindie-skills",
+      "areas": [
+        "agent-skill",
+        "inference-engineering",
+        "pd-disaggregation",
+        "benchmark",
+        "kv-cache-pooling",
+        "skill-catalog"
+      ],
+      "hardware": [
+        "ascend"
+      ],
+      "last_verified": "2026-12",
+      "linked_companies": []
+    }
+  },
+  {
     "id": "community/mindie-agent/mindie-agent/MindIE Agent",
     "path": "community/mindie-agent/mindie-agent/MindIE Agent.md",
     "name": "MindIE Agent",
@@ -20563,7 +20701,7 @@
       "hardware": [
         "ascend"
       ],
-      "last_verified": "2026-11",
+      "last_verified": "2026-12",
       "linked_companies": []
     }
   },
@@ -32020,9 +32158,13 @@
         "Ascend Agent Skills",
         "InferRSI",
         "MindIE Agent",
-        "xLLM Workflow"
+        "xLLM Workflow",
+        "AscendRoad",
+        "msAgent",
+        "awesome-mindie-skills",
+        "MindIE-SD"
       ],
-      "last_verified": "2026-11"
+      "last_verified": "2026-12"
     }
   },
   {
@@ -32495,7 +32637,9 @@
         "SEIS",
         "msModeling",
         "xLLM Workflow",
-        "EngineTailor"
+        "EngineTailor",
+        "AscendRoad",
+        "MindIE-SD"
       ],
       "last_verified": "2026-12"
     }

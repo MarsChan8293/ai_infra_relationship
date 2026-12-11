@@ -1,6 +1,9 @@
 ---
 type: project
 name: "msAgent"
+linked_people: []
+linked_concepts:
+  - "concept/inference/agent/Agent Skill"
 layer: optimization
 status: active
 maturity: unknown
@@ -17,6 +20,7 @@ areas:
 hardware:
   - ascend
 last_verified: "2026-12"
+linked_companies: []
 ---
 
 # msAgent
@@ -38,3 +42,12 @@ MindStudio-Agent 是昇腾开发、调试、调优 Agent 工作台。集群级�
 - https://github.com/Ascend/msagent/blob/master/skills/README.md
 - https://gitcode.com/Ascend/msagent/tree/master/skills/profiler
 - https://github.com/mindie-agent/mindie-agent/blob/main/docs/knowledge-system.en.md
+
+<!-- BEGIN AUTO PROJECT CONCEPTS -->
+## 关联概念（自动汇总）
+
+以下概念由 canonical Concept 节点的 `projects:` 反向汇总。它表示该 Concept 页面已有直接公开证据将本项目列为实现/支持者；本区块是派生视图，不应手工维护，也不会从 `areas` 或关键词自动推断。
+
+- [[concept/inference/agent/Agent Skill|Agent Skill]]
+
+<!-- END AUTO PROJECT CONCEPTS -->
