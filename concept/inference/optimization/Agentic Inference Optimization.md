@@ -34,6 +34,7 @@ projects:
   - "EngineTailor"
   - "AscendRoad"
   - "MindIE-SD"
+  - "RedRSI-Serve"
 last_verified: "2026-12"
 ---
 
@@ -155,3 +156,9 @@ Agentic Inference Optimization 的搜索空间可以覆盖多个层级：
 - https://github.com/Ascend/MindIE-SD/blob/dev/.agents/README.md
 - https://github.com/Ascend/msmodeling/blob/master/docs/zh/user_guide/msmodeling_throughput_optimizer_user_guide.md
 - https://github.com/Ascend/msserviceprofiler/blob/master/docs/zh/user_guide/serviceparam_optimizer_instruct.md
+
+
+## RedRSI-Serve（2026-12）
+[[community/redai-studio/RedRSI-Serve/RedRSI-Serve|RedRSI-Serve]] 提供双层多 Agent 自进化、引擎热更新及独立正确性/性能门禁，公开 SGLang、vLLM、vLLM-Ascend 三类适配补丁。官方 README 报告 16×950DT 四节点 12P:4D 多模态推理从 0.50 到 9.60 QPS（未独立复测）；不能据此推定通用生产集群自治或已集成 MindIE-Motor。
+
+- https://github.com/redai-studio/RedRSI-Serve/blob/main/README.md
