@@ -19,7 +19,7 @@ areas:
   - agent-plugin
 hardware:
   - ascend
-last_verified: "2026-11"
+last_verified: "2026-12"
 linked_companies: []
 ---
 
@@ -48,6 +48,12 @@ linked_companies: []
 - https://github.com/mindie-agent/mindie-agent
 - https://github.com/mindie-agent/mindie-agent/blob/main/docs/architecture.md
 - https://github.com/mindie-agent/remote-dev
+
+## 集群工程知识（2026-12）
+`knowledge-infer-distributed` 涵盖 HCCL 多机通信、DP/TP/EP/PP 等并行策略、PD/EPD 分离传输、Mooncake、YuanRong；`knowledge-infer-observability` 提供性能诊断知识。[[community/mindie-agent/awesome-mindie-skills/awesome-mindie-skills|awesome-mindie-skills]] 是同组织公开 Skill 精选目录，[[community/Ascend/msagent/msAgent|msAgent]] 的部分知识被官方知识系统文档引用。远程执行与知识覆盖不是原生跨节点资源租约或在线集群自优化。
+
+- https://github.com/mindie-agent/mindie-agent/blob/main/docs/knowledge-system.en.md
+- https://github.com/mindie-agent/awesome-mindie-skills
 
 <!-- BEGIN AUTO PROJECT CONCEPTS -->
 ## 关联概念（自动汇总）

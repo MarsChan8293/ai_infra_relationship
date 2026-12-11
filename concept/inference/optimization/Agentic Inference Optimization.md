@@ -32,6 +32,8 @@ projects:
   - "msModeling"
   - "xLLM Workflow"
   - "EngineTailor"
+  - "AscendRoad"
+  - "MindIE-SD"
 last_verified: "2026-12"
 ---
 
@@ -146,3 +148,10 @@ Agentic Inference Optimization 的搜索空间可以覆盖多个层级：
 - [[community/OpenRSI-Foundation/RSI-Harness/RSI-Harness|RSI-Harness]]、[[community/mindie-agent/mindie-agent/MindIE Agent|MindIE Agent]]、[[community/mindie-agent/mindie-bench/mindie-bench|mindie-bench]] 分别提供长周期隔离实验、NPU Agent 工具/知识、独立 Judge；单独存在不等于已完成全栈自动优化。
 - [[community/SakanaAI/ShinkaEvolve/ShinkaEvolve|ShinkaEvolve]] 提供可迁移的程序种群进化算法，但原生 Ascend 推理适配尚未确认。
 
+## 集群级推理自优化（2026-12）
+集群层优化以固定资源和业务负载下的 SLO goodput 为目标，联合选择 P/D 配比、并行度、批处理、缓存和放置策略。需区分仿真、真机搜索、诊断、资源执行、实验验收与生产发布。[[community/cxs0507/AscendRoad/AscendRoad|AscendRoad]] 的 README 声明 PD 分离与集群加速寻优流程；[[community/Ascend/MindIE-SD/MindIE-SD|MindIE-SD]] 的公开 Agent 工作流是多模态领域的优化实现。[[community/Ascend/msmodeling/msModeling|msModeling]] 负责 SLO 仿真与 OptiX 实测寻优；[[community/Ascend/msserviceprofiler/msServiceProfiler|msServiceProfiler]] 是确定性参数搜索/采集组件（不是独立 Agent）；[[community/Ascend/msagent/msAgent|msAgent]] 是诊断工具；[[community/Ascend/MindIE-Motor/MindIE-Motor|MindIE-Motor]] 是候选集群执行底座；[[community/InferMatrixLab/InferRSI/InferRSI|InferRSI]] 提供本地多卡及可扩展实验验收。该组合是架构参考，不是已集成的产品或已实测的生产自治闭环。
+
+- https://gitcode.com/cxs0507/AscendRoad
+- https://github.com/Ascend/MindIE-SD/blob/dev/.agents/README.md
+- https://github.com/Ascend/msmodeling/blob/master/docs/zh/user_guide/msmodeling_throughput_optimizer_user_guide.md
+- https://github.com/Ascend/msserviceprofiler/blob/master/docs/zh/user_guide/serviceparam_optimizer_instruct.md

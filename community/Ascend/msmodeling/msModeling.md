@@ -19,7 +19,7 @@ areas:
   - pso-search
 hardware:
   - ascend
-last_verified: "2026-11"
+last_verified: "2026-12"
 linked_companies: []
 ---
 
@@ -48,6 +48,13 @@ Serving 模拟在延迟/SLO 约束下搜索 PP、PD 及 Batch/并行策略；Opt
 - https://github.com/Ascend/msmodeling
 - https://github.com/Ascend/msmodeling/blob/main/docs/en/user_guide/msmodeling_optix_user_guide.md
 - https://github.com/Ascend/msmodeling/blob/main/README_EN.md
+
+## 集群配置寻优（2026-12）
+Throughput Optimizer 在给定设备数量、输入输出长度和 TTFT/TPOT SLO 下搜索 TP/EP/PP、P/D 配比等候选。OptiX 是实测参数寻优，官方指南另提供 Docker + SSH 的 custom_vllm 示例；应区分仿真筛选与真机评测，不能将模型预测当作实测。Agent 指南提供 throughput-optimizer-executor。与 [[community/Ascend/msserviceprofiler/msServiceProfiler|msServiceProfiler]] 的实测寻优能力有重叠，[[community/cxs0507/AscendRoad/AscendRoad|AscendRoad]] 提供互补工作流，[[community/Ascend/MindIE-Motor/MindIE-Motor|MindIE-Motor]] 是候选部署执行层；尚未验证三者直接联动或在线回滚。
+
+- https://github.com/Ascend/msmodeling/blob/master/docs/zh/user_guide/msmodeling_throughput_optimizer_user_guide.md
+- https://github.com/Ascend/msmodeling/blob/master/docs/zh/user_guide/msmodeling_optix_user_guide.md
+- https://github.com/Ascend/msmodeling/blob/master/AGENTS.md
 
 <!-- BEGIN AUTO PROJECT CONCEPTS -->
 ## 关联概念（自动汇总）

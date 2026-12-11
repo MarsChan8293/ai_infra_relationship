@@ -18,7 +18,11 @@ projects:
   - "InferRSI"
   - "MindIE Agent"
   - "xLLM Workflow"
-last_verified: "2026-11"
+  - "AscendRoad"
+  - "msAgent"
+  - "awesome-mindie-skills"
+  - "MindIE-SD"
+last_verified: "2026-12"
 ---
 
 # Agent Skill
@@ -78,3 +82,10 @@ Agent Skill 可以为 [[concept/inference/optimization/Agentic Inference Optimiz
 
 [[community/InferMatrixLab/InferRSI/InferRSI|InferRSI]] 收录昇腾 Profiling、优化案例、引擎运行时和搜索方法；[[community/mindie-agent/mindie-agent/MindIE Agent|MindIE Agent]] 提供远程 NPU 工具与领域知识；[[community/xLLM-AI/xllm-workflow/xLLM Workflow|xLLM Workflow]] 把 NPU Serving 优化固定为 Skill、脚本和证据协议。Skill 层有价值，但不能单独证明形成自动优化闭环。
 
+## 昇腾集群工程技能（2026-12）
+[[community/cxs0507/AscendRoad/AscendRoad|AscendRoad]] 封装部署和寻优流程；[[community/Ascend/msagent/msAgent|msAgent]] 提供快慢 Rank 等集群诊断技能；[[community/mindie-agent/awesome-mindie-skills/awesome-mindie-skills|awesome-mindie-skills]] 是社区精选目录；[[community/Ascend/MindIE-SD/MindIE-SD|MindIE-SD]] 的 dev 分支提供模型自动优化及多 Agent 协作技能。目录、诊断和流程支持不自动证明集群自治控制面。
+
+- https://gitcode.com/cxs0507/AscendRoad
+- https://github.com/Ascend/msagent/blob/master/skills/README.md
+- https://github.com/mindie-agent/awesome-mindie-skills
+- https://github.com/Ascend/MindIE-SD/blob/dev/.agents/README.md

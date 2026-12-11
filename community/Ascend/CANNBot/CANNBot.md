@@ -13,7 +13,7 @@ areas: ["agentic-inference-optimization", "agentic-kernel-optimization", "ascend
 hardware: ["ascend"]
 integrations: ["CANNBot-DSL"]
 companies: ["华为"]
-last_verified: "2026-10"
+last_verified: "2026-12"
 linked_companies:
   - "company/华为/华为"
 code_availability: public
@@ -44,6 +44,9 @@ CANNBot 是 CANN 社区面向 Ascend 的 Infra 智能体层，覆盖算子开发
 - https://gitcode.com/cann/cannbot-skills
 - https://gitcode.com/cann/cannbot-dsl
 - https://gitcode.com/cann/cannbot-skills/blob/master/plugins-official/model-infer-optimize/quickstart.md
+
+## 集群能力边界（2026-12）
+并行策略、KV、通算融合及端到端模型推理优化是模型/引擎级能力；未核实独立多机租约、PD 配比持续优化、生产发布回滚闭环。与 [[community/cxs0507/AscendRoad/AscendRoad|AscendRoad]]（服务配置）、[[community/Ascend/msagent/msAgent|msAgent]]（集群诊断）、[[community/Ascend/MindIE-Motor/MindIE-Motor|MindIE-Motor]]（执行）互补，不声明已集成。
 
 <!-- BEGIN AUTO PROJECT CONCEPTS -->
 ## 关联概念（自动汇总）

@@ -3,7 +3,7 @@ type: project
 name: MindIE-SD
 status: active
 linked_people: []
-last_verified: "2026-09"
+last_verified: "2026-12"
 companies: ["华为"]
 company_relation: company-led
 layer: inference-engine
@@ -40,6 +40,12 @@ https://gitcode.com/Ascend/MindIE-SD
 
 ## Sources
 - https://gitcode.com/Ascend/MindIE-SD/tree/master/tests/layers
+
+## Agent 自动优化（2026-12）
+公开 dev 分支 `.agents/README.md` 包含 `model-auto-optimization`、`dev-workflow` 入口，及主控/代码开发/结果分析/部署与资源分配四角色协作契约、资源租约和并发上限；`performance-optimization` 将 DiT 多卡并行与通算重叠路由至专门技能。面向扩散/多模态模型的自动优化流程，不等于通用 LLM 生产集群自治。
+
+- https://github.com/Ascend/MindIE-SD/blob/dev/.agents/README.md
+- https://github.com/Ascend/MindIE-SD/blob/dev/.agents/skills/performance-optimization/SKILL.md
 
 <!-- BEGIN AUTO COMMUNITY COMPANY LINKS -->
 ## 关联公司（自动汇总）

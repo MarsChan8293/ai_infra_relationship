@@ -11,7 +11,7 @@ linked_concepts:
 status: active
 linked_people:
   - "community/Ascend/MemCache/吕有辉"
-last_verified: "2026-09"
+last_verified: "2026-12"
 companies: ["华为"]
 company_relation: company-led
 layer: runtime
@@ -45,6 +45,9 @@ https://gitcode.com/Ascend/MindIE-Motor
 
 ## 生态关系
 [[vLLM-Ascend]] · [[MindIE-LLM]] · [[Mooncake]]
+
+## 集群自优化生态（2026-12）
+Motor 提供多机 PD 实例部署、Coordinator 调度、观测与弹性执行；不能将 PD 配比计算或扩缩容执行直接等同于跨模型、硬件、引擎的持续自治优化。拟议分层：[[community/Ascend/msmodeling/msModeling|msModeling]] 仿真/实测配置搜索、[[community/Ascend/msserviceprofiler/msServiceProfiler|msServiceProfiler]] 真机调参与采集、[[community/cxs0507/AscendRoad/AscendRoad|AscendRoad]] 寻优流程、[[community/Ascend/msagent/msAgent|msAgent]] 集群归因、[[community/InferMatrixLab/InferRSI/InferRSI|InferRSI]] 独立实验门禁、[[community/Ascend/CANNBot/CANNBot|CANNBot]] 算子与引擎优化。除官方 profiling 文档覆盖外，不声明上述系统已完成直接集成。生产级资源隔离、候选晋级与回滚需验证或补充。
 
 <!-- BEGIN AUTO COMMUNITY COMPANY LINKS -->
 ## 关联公司（自动汇总）

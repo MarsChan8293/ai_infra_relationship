@@ -19,7 +19,7 @@ areas:
   - performance-evidence
   - optimization-campaign
   - skill-library
-last_verified: "2026-11"
+last_verified: "2026-12"
 linked_companies: []
 ---
 
@@ -64,6 +64,13 @@ openJiuwen 的 `agent-infer` 项目在仓库根目录以外的 **`inferrsi/` 子
 - https://github.com/openJiuwen-ai/agent-infer/blob/main/docs/zh/reference/inferrsi.md
 - https://github.com/InferMatrixLab/InferRSI/blob/main/docs/quickstart.md
 - https://github.com/InferMatrixLab/InferRSI/blob/main/src/inferrsi/knowledge/data/skill_library/README.md
+
+## 集群优化边界（2026-12）
+`harness/manager/_parallel_round.py` 的 device_groups、设备租约及进程管理以本地主机为范围；Ascend topology 分组可以支持单机多卡并行实验。`service_reuse` 协议允许项目适配受控外部服务，但文档明确远程资源所有权需要项目 Adapter，裸 endpoint 不足以通过所有权检查。分布式并行与 PD 的知识不代表多机执行经过验证。结合 [[community/Ascend/MindIE-Motor/MindIE-Motor|MindIE-Motor]]、[[community/Ascend/msmodeling/msModeling|msModeling]]、[[community/cxs0507/AscendRoad/AscendRoad|AscendRoad]] 可设计集群实验编排，需另行实现租约、部署、指标、清理和发布。未核实直接集成。
+
+- https://github.com/InferMatrixLab/InferRSI/blob/main/docs/architecture.md
+- https://github.com/InferMatrixLab/InferRSI/blob/main/docs/guides/service-reuse-campaigns.md
+- https://github.com/InferMatrixLab/InferRSI/blob/main/src/inferrsi/harness/manager/_parallel_round.py
 
 <!-- BEGIN AUTO PROJECT CONCEPTS -->
 ## 关联概念（自动汇总）
