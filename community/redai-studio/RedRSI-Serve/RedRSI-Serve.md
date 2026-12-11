@@ -1,6 +1,7 @@
 ---
 type: project
 name: RedRSI-Serve
+linked_people: []
 layer: optimization
 status: active
 maturity: research-prototype
@@ -20,6 +21,7 @@ areas:
   - collective-communication
   - workflow-evolution
 last_verified: "2026-12"
+linked_companies: []
 ---
 
 # RedRSI-Serve

@@ -2,8 +2,8 @@
 
 Automatically generated from every canonical Markdown node with `type: project` under `company/`, `community/`, and `university/`.
 
-- Projects: 281
-- Source roots: community 253 · company 14 · university 14
+- Projects: 282
+- Source roots: community 254 · company 14 · university 14
 - Fine-grained `layer` metadata is preserved in the table; portal sections fold those layers into a stable navigation taxonomy.
 - Concepts are not included; they remain in `ai_infra_docs/software/concepts`.
 
@@ -25,7 +25,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | [Device / Resource](#device-resource) | 6 |
 | [Benchmark / Profiling](#benchmark) | 8 |
 | [Ecosystem](#ecosystem) | 2 |
-| [Inference Optimization](#optimization) | 50 |
+| [Inference Optimization](#optimization) | 51 |
 | [Other](#other) | 8 |
 
 ## inference-engine
@@ -351,7 +351,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 
 ## optimization
 
-**Inference Optimization** · 50 projects
+**Inference Optimization** · 51 projects
 
 | Project | Exact layer | Status | Areas | Upstream / source | Integrations | People | Companies | Graph |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- |
@@ -396,6 +396,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | [[community/Ascend/msModelSlim/msModelSlim]] | optimization | active | model-compression, quantization | `Ascend` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=msModelSlim) |
 | [[community/Ascend/msserviceprofiler/msServiceProfiler]] | optimization | active | serving-profiling, serving-autotuning, pso-search, distributed-deployment, benchmark | `Ascend` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=msServiceProfiler) |
 | [[community/kaistmm/OmniKVQuant/OmniKVQuant]] | optimization | active | kv-cache-quantization, omni-llm, 2bit-kv-cache, training-free, triton-kernel | `kaistmm` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=OmniKVQuant) |
+| [[community/redai-studio/RedRSI-Serve/RedRSI-Serve]] | optimization | active | agentic-inference-optimization, multi-agent, correctness-gate, controlled-benchmark, kernel-optimization | `redai-studio` | 3 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=RedRSI-Serve) |
 | [[community/yzygitzh/RoofLang/RoofLang]] | optimization | active | inference-optimization, system-architecture-search, graph-ir, roofline-modeling, discrete-event-simulation | `yzygitzh` | 0 | 4 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=RoofLang) |
 | [[community/OpenRSI-Foundation/RSI-Harness/RSI-Harness]] | optimization | active | recursive-self-improvement, agent-experiment-harness, isolated-judge, long-horizon-optimization, distributed-experiment | `OpenRSI-Foundation` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=RSI-Harness) |
 | [[community/smth-fun/SEIS/SEIS]] | optimization | active | self-evolving-inference-system, agentic-code-evolution, kernel-runtime-cooptimization, frozen-benchmark, experiment-memory | `smth-fun` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=SEIS) |
