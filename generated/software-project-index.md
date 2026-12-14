@@ -2,8 +2,8 @@
 
 Automatically generated from every canonical Markdown node with `type: project` under `company/`, `community/`, and `university/`.
 
-- Projects: 282
-- Source roots: community 254 · company 14 · university 14
+- Projects: 283
+- Source roots: community 255 · company 14 · university 14
 - Fine-grained `layer` metadata is preserved in the table; portal sections fold those layers into a stable navigation taxonomy.
 - Concepts are not included; they remain in `ai_infra_docs/software/concepts`.
 
@@ -25,7 +25,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | [Device / Resource](#device-resource) | 6 |
 | [Benchmark / Profiling](#benchmark) | 8 |
 | [Ecosystem](#ecosystem) | 2 |
-| [Inference Optimization](#optimization) | 51 |
+| [Inference Optimization](#optimization) | 52 |
 | [Other](#other) | 8 |
 
 ## inference-engine
@@ -351,7 +351,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 
 ## optimization
 
-**Inference Optimization** · 51 projects
+**Inference Optimization** · 52 projects
 
 | Project | Exact layer | Status | Areas | Upstream / source | Integrations | People | Companies | Graph |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- |
@@ -369,6 +369,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | [[community/mindie-agent/awesome-mindie-skills/awesome-mindie-skills]] | optimization | active | agent-skill, inference-engineering, pd-disaggregation, benchmark, kv-cache-pooling | `mindie-agent` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=awesome-mindie-skills) |
 | [[community/Ascend/CANNBot/CANNBot]] | optimization | active | agentic-inference-optimization, agentic-kernel-optimization, ascendc, triton-ascend, pytorch-npu | `Ascend` | 1 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=CANNBot) |
 | [[community/华为/Compiler-Grounded Hierarchical Diagnosis/Compiler-Grounded Hierarchical Diagnosis]] | optimization | unknown | agentic-kernel-optimization, triton-ascend, compiler-feedback, ir-diagnosis, profiling | `华为` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Compiler-Grounded%20Hierarchical%20Diagnosis) |
+| [[community/crit-labs/Crit/Crit]] | optimization | active | inference-framework-generation, agentic-inference-optimization, model-specialized-inference-engine, agent-harness, kernel-optimization | `crit-labs` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Crit) |
 | [[community/BytedTsinghua-SIA/CUDA-Agent/CUDA-Agent]] | optimization | active | agentic-kernel-optimization, agentic-rl, cuda, kernel-generation, correctness-verification | `BytedTsinghua-SIA` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=CUDA-Agent) |
 | [[community/清华大学/CUDAMaster/CUDAMaster]] | optimization | unknown | agentic-kernel-optimization, multi-agent, cuda, hardware-aware, profiling | `清华大学` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=CUDAMaster) |
 | [[community/deepseek-ai/DeepSpec/DeepSpec]] | optimization |  | llm-inference, speculative-decoding, draft-model, inference-acceleration | `deepseek-ai` | 0 | 4 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=DeepSpec) |

@@ -2,16 +2,16 @@
 
 由 `scripts/audit-typed-relations.py` 自动生成。`typed_person_link_coverage` 只表示人物页中已解析的人物 wikilink 有多少被结构化关系覆盖，不代表事实完整度。
 
-- Typed relation edges: 1142
+- Typed relation edges: 1145
 - Person nodes with typed relations: 161 / 449
 - Hard errors: 0
 - Warnings: 35
-- Concept → Project assertions read from Markdown: 463
-- Derived Project → Concept support edges: 463
+- Concept → Project assertions read from Markdown: 466
+- Derived Project → Concept support edges: 466
 
 ## Relation types
 
-- `project-concept-support`: 463
+- `project-concept-support`: 466
 - `paper-coauthor`: 237
 - `research-collaboration`: 174
 - `coworker`: 168

@@ -14084,6 +14084,44 @@
     }
   },
   {
+    "id": "community/crit-labs/Crit/Crit",
+    "path": "community/crit-labs/Crit/Crit.md",
+    "name": "Crit",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "Crit",
+      "linked_people": [],
+      "linked_concepts": [
+        "concept/inference/optimization/Agentic Inference Optimization",
+        "concept/inference/optimization/Model-Specialized Inference Engine"
+      ],
+      "layer": "optimization",
+      "status": "active",
+      "maturity": "research-prototype",
+      "repository": "https://github.com/crit-labs/crit",
+      "docs": "https://github.com/crit-labs/crit/blob/main/docs/CHARTER.md",
+      "areas": [
+        "inference-framework-generation",
+        "agentic-inference-optimization",
+        "model-specialized-inference-engine",
+        "agent-harness",
+        "kernel-optimization",
+        "performance-evaluation",
+        "plugin-architecture"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [],
+      "companies": [],
+      "code_availability": "public",
+      "last_verified": "2026-12",
+      "linked_companies": []
+    }
+  },
+  {
     "id": "community/cxs0507/AscendRoad/AscendRoad",
     "path": "community/cxs0507/AscendRoad/AscendRoad.md",
     "name": "AscendRoad",
@@ -21992,6 +22030,9 @@
       "type": "project",
       "name": "RedRSI-Serve",
       "linked_people": [],
+      "linked_concepts": [
+        "concept/inference/optimization/Agentic Inference Optimization"
+      ],
       "layer": "optimization",
       "status": "active",
       "maturity": "research-prototype",
@@ -32663,6 +32704,7 @@
         "Autotuning"
       ],
       "projects": [
+        "Crit",
         "kern-rsi-demo",
         "MetaInfer",
         "Kern",
@@ -32679,7 +32721,8 @@
         "xLLM Workflow",
         "EngineTailor",
         "AscendRoad",
-        "MindIE-SD"
+        "MindIE-SD",
+        "RedRSI-Serve"
       ],
       "last_verified": "2026-12"
     }
@@ -32709,6 +32752,7 @@
         "KV Cache Management"
       ],
       "projects": [
+        "Crit",
         "Flare",
         "Kern",
         "MetaInfer",

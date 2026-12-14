@@ -49,8 +49,8 @@ Stable portal: [[concept]] · Implementation view: [[community/Software|Software
 
 | Concept | Aliases | Parent | Related | Projects | Graph |
 | --- | --- | --- | ---: | ---: | --- |
-| [[concept/inference/optimization/Agentic Inference Optimization|Agentic Inference Optimization]] | AI Infra Optimization Agent, Autonomous Inference Optimization, Agentic AI Infra Optimization, 智能体推理优化 |  | 7 | 17 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Agentic%20Inference%20Optimization) |
-| [[concept/inference/optimization/Model-Specialized Inference Engine|Model-Specialized Inference Engine]] | Inference Engine Specialization, Bespoke Inference Serving, Purpose-Built Inference Engine, 专用推理引擎生成 |  | 5 | 5 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Model-Specialized%20Inference%20Engine) |
+| [[concept/inference/optimization/Agentic Inference Optimization|Agentic Inference Optimization]] | AI Infra Optimization Agent, Autonomous Inference Optimization, Agentic AI Infra Optimization, 智能体推理优化 |  | 7 | 19 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Agentic%20Inference%20Optimization) |
+| [[concept/inference/optimization/Model-Specialized Inference Engine|Model-Specialized Inference Engine]] | Inference Engine Specialization, Bespoke Inference Serving, Purpose-Built Inference Engine, 专用推理引擎生成 |  | 5 | 6 | [focus](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Model-Specialized%20Inference%20Engine) |
 
 ### Parallelism
 

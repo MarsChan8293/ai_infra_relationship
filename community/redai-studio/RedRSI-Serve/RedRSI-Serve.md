@@ -2,6 +2,8 @@
 type: project
 name: RedRSI-Serve
 linked_people: []
+linked_concepts:
+  - "concept/inference/optimization/Agentic Inference Optimization"
 layer: optimization
 status: active
 maturity: research-prototype
@@ -70,3 +72,12 @@ GitHub 上游命名空间 redai-studio；官方 README 技术报告署名包含 
 - https://github.com/redai-studio/RedRSI-Serve/blob/main/docs/ARCHITECTURE.md
 - https://github.com/redai-studio/RedRSI-Serve/tree/main/engines
 - https://github.com/redai-studio/RedRSI-Serve/tree/main/engines/releases/vllm-ascend-16xAscend950DT-Qwen-VL
+
+<!-- BEGIN AUTO PROJECT CONCEPTS -->
+## 关联概念（自动汇总）
+
+以下概念由 canonical Concept 节点的 `projects:` 反向汇总。它表示该 Concept 页面已有直接公开证据将本项目列为实现/支持者；本区块是派生视图，不应手工维护，也不会从 `areas` 或关键词自动推断。
+
+- [[concept/inference/optimization/Agentic Inference Optimization|Agentic Inference Optimization]]
+
+<!-- END AUTO PROJECT CONCEPTS -->
