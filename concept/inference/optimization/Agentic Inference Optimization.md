@@ -17,6 +17,7 @@ related_concepts:
   - KV Cache Management
   - Autotuning
 projects:
+  - "Crit"
   - "kern-rsi-demo"
   - "MetaInfer"
   - "Kern"
@@ -110,6 +111,8 @@ Agentic Inference Optimization 的搜索空间可以覆盖多个层级：
 
 [[community/flashinfer-ai/FlashInfer-Bench/FlashInfer-Bench|FlashInfer-Bench]] 连接 AI-generated kernel 与真实 serving engine：先用 FlashInfer Trace 和 benchmark harness 做 correctness / performance evaluation，再通过 `apply()` 把最佳实现动态替换进 SGLang / vLLM。它因此是 kernel-level agent optimization 向 production inference validation 过渡的关键桥梁。
 
+[[community/crit-labs/Crit/Crit|Crit]] 将 Core、可组合 Plugin、模型模板、Kernel 模板和独立 crit-eval 组织为 Coding Agent 的引擎开发 SDK；候选固定源码与评测记录，支持插件级 reference test、消融及物理性能上限分析。当前公开定位为单模型单机；不能据此推定 Ascend 或分布式集群自优化。
+
 ## 设计原则
 
 - **Measurement is ground truth**：性能晋级由 Harness 决定。
@@ -124,6 +127,10 @@ Agentic Inference Optimization 的搜索空间可以覆盖多个层级：
 [[community/pegainfer-project/kern-rsi-demo/kern-rsi-demo|kern-rsi-demo]] 以 Kern Manifest 上真实 workload 加权 GPU seconds 为优化目标，通过 Coordinator、隔离 Worker、单 GPU lease、ABBA 与独立门禁控制晋级；是可运行的单 GPU 研究示例，不代表分布式生产优化。
 
 ## Sources
+
+- https://github.com/crit-labs/crit/blob/main/docs/CHARTER.md
+- https://github.com/crit-labs/crit/blob/main/docs/PLUGINS.md
+- https://github.com/crit-labs/crit-eval
 
 - https://github.com/pegainfer-project/kern-rsi-demo/blob/main/loop/README.md
 
