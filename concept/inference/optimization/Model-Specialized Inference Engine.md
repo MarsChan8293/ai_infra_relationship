@@ -15,6 +15,7 @@ related_concepts:
   - Parallelism
   - KV Cache Management
 projects:
+  - "RSInfer"
   - "Crit"
   - "Flare"
   - "Kern"
@@ -39,6 +40,7 @@ last_verified: "2026-12"
 | Agent inference-framework generation | [[community/MetaInfer/MetaInfer|MetaInfer]] | 根据约束生成专用 Framework / Server 代码 | 是，含 agent 任务和评估 |
 | Target-scoped governed engine evolution | [[community/qhy991/EngineTailor/EngineTailor|EngineTailor]] | 最小完整目标引擎、受保护验收与可复用 recipes | 是，依赖先验正确 baseline/gate |
 | Agent-driven composable engine SDK | [[community/crit-labs/Crit/Crit|Crit]] | Core + 按 slot 组装和生成的模型/硬件专用 Plugin package | 提供候选构建、独立 Eval 与消融工具，Coding Agent 负责代码 |
+| Runtime-composable RSI-native engine | [[community/open-agent-infra/RSInfer/RSInfer|RSInfer]] | 通用微内核 + 可安装的 model / kernel / state / policy Unit 组件包 | 支持事务式在线变更及独立验收，外层优化 Agent 可分离 |
 | Agent bespoke system synthesis | [[community/uw-syfi/vibesys/VibeSys|VibeSys / VibeServe]] | 从既有代码或从零构建完整 Serving Stack | 是，含跨轮优化与独立 Judge |
 
 ## 共同的工程边界
@@ -56,6 +58,9 @@ last_verified: "2026-12"
 [[community/pegainfer-project/infront/infront|infront]] 为专用引擎提供可复用 Serving frontend 与 Scheduler contract；它不是专用模型执行引擎生成器。[[community/pegainfer-project/kern-rsi-demo/kern-rsi-demo|kern-rsi-demo]] 则演示 Kern 模型包的真实 workload 加权 Agent 优化闭环，属于 Kern 的直接下游示例。
 
 ## Sources
+
+- https://github.com/open-agent-infra/RSInfer
+- https://github.com/open-agent-infra/rsinfer-packages
 
 - https://github.com/crit-labs/crit
 - https://github.com/crit-labs/crit/blob/main/docs/BUILDING_ENGINES.md
