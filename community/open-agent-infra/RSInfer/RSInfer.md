@@ -1,6 +1,10 @@
 ---
 type: project
 name: RSInfer
+linked_people: []
+linked_concepts:
+  - "concept/inference/optimization/Agentic Inference Optimization"
+  - "concept/inference/optimization/Model-Specialized Inference Engine"
 layer: inference-engine
 status: active
 maturity: research-prototype
@@ -12,6 +16,7 @@ integrations: [Mooncake]
 companies: []
 code_availability: public
 last_verified: "2026-12"
+linked_companies: []
 ---
 # RSInfer
 
@@ -71,3 +76,13 @@ RSI-native LLM serving engine：将推理引擎设计为可组合、可审计、
 - https://github.com/open-agent-infra/RSInfer/commit/0643d65a39dc89478ac17f50224a77c5070d8b01
 - https://github.com/open-agent-infra/RSInfer/blob/master/LICENSE
 - https://github.com/open-agent-infra/rsinfer-packages
+
+<!-- BEGIN AUTO PROJECT CONCEPTS -->
+## 关联概念（自动汇总）
+
+以下概念由 canonical Concept 节点的 `projects:` 反向汇总。它表示该 Concept 页面已有直接公开证据将本项目列为实现/支持者；本区块是派生视图，不应手工维护，也不会从 `areas` 或关键词自动推断。
+
+- [[concept/inference/optimization/Agentic Inference Optimization|Agentic Inference Optimization]]
+- [[concept/inference/optimization/Model-Specialized Inference Engine|Model-Specialized Inference Engine]]
+
+<!-- END AUTO PROJECT CONCEPTS -->

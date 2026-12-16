@@ -4,7 +4,7 @@
 
 - Company nodes: 58
 - Companies with ≥1 linked project/community: 46
-- Project/community nodes: 294
+- Project/community nodes: 295
 - Project/community nodes with ≥1 linked company: 134
 - Bidirectional association pairs: 153
 - Explicitly asserted on both sides: 153

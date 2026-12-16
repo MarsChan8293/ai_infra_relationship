@@ -2,8 +2,8 @@
 
 Automatically generated from every canonical Markdown node with `type: project` under `company/`, `community/`, and `university/`.
 
-- Projects: 283
-- Source roots: community 255 · company 14 · university 14
+- Projects: 284
+- Source roots: community 256 · company 14 · university 14
 - Fine-grained `layer` metadata is preserved in the table; portal sections fold those layers into a stable navigation taxonomy.
 - Concepts are not included; they remain in `ai_infra_docs/software/concepts`.
 
@@ -11,7 +11,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 
 | Layer | Projects |
 | --- | ---: |
-| [Inference Engine](#inference-engine) | 47 |
+| [Inference Engine](#inference-engine) | 48 |
 | [Distributed Serving](#distributed-serving) | 31 |
 | [Gateway / Routing](#gateway) | 4 |
 | [KV Cache](#kv-cache) | 12 |
@@ -30,7 +30,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 
 ## inference-engine
 
-**Inference Engine** · 47 projects
+**Inference Engine** · 48 projects
 
 | Project | Exact layer | Status | Areas | Upstream / source | Integrations | People | Companies | Graph |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- |
@@ -67,6 +67,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | [[university/UC Berkeley/MoE-Lightning]] | inference-engine |  | moe-inference, heterogeneous-inference, cpu-gpu-offloading, memory-optimization | `university:UC Berkeley` | 0 | 3 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=MoE-Lightning) |
 | [[community/ollama/Ollama/Ollama]] | inference-engine |  | local-inference, hybrid-inference, model-serving, model-management, gguf | `ollama` | 0 | 2 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Ollama) |
 | [[company/Intel/OpenVINO GenAI]] | inference-engine |  | llm-inference, genai, continuous-batching, kv-cache, speculative-decoding | `company:Intel` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=OpenVINO%20GenAI) |
+| [[community/open-agent-infra/RSInfer/RSInfer]] | inference-engine | active | llm-inference, agentic-inference-optimization, model-specialized-inference-engine, transactional-hot-reload, modular-runtime | `open-agent-infra` | 1 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=RSInfer) |
 | [[community/sgl-project/SGLang/SGLang]] | inference-engine | active | continuous-batching, radix-attention, prefix-caching, tensor-parallel, expert-parallel | `sgl-project` | 5 | 31 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=SGLang) |
 | [[community/siliconflow/SiliconLLM/SiliconLLM]] | inference-engine |  |  | `siliconflow` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=SiliconLLM) |
 | [[community/gittensor-ai-lab/SparkInfer/SparkInfer]] | inference-engine | active | rtx-pro-6000, blackwell-sm120, native-cuda, moe-inference, automated-optimization | `gittensor-ai-lab` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=SparkInfer) |

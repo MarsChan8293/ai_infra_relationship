@@ -4,7 +4,7 @@
 
 - Operators: DISCOVER, VERIFY
 - Seed: none (global mode)
-- Candidate actions: 2361
+- Candidate actions: 2363
 - Selected actions: 10
 - History records: 728
 
