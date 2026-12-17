@@ -16,6 +16,7 @@ related_concepts:
   - Kernel Compiler Pipeline
   - Backend Code Generation
 projects:
+  - "EvoKernel"
   - "kern-rsi-demo"
   - "KDA"
   - "ForgeKernel"
@@ -133,6 +134,8 @@ CUTLASS、FlashInfer、DeepGEMM 等主要提供高性能实现；Agentic Kernel 
 
 ## 项目实现
 
+[[community/infinigence/EvoKernel/EvoKernel|EvoKernel]] 通过 hiker Flow SDK、GPU lease、独立 Submission Broker、异步 snapshot 评测与 Gate 管理多 Agent 算子优化；默认公开环境为 NVIDIA GPU，国产芯片适配代码尚待核实。
+
 [[community/UC Berkeley/EAT/EAT|EAT（Evolving Agent Teams）]] 以 Supervisor 复盘真实评测结果并演化多 Agent 团队的角色、prompt 和工作流，Harness 负责运行团队、记录轨迹和客观评测；已公开 GPU kernel 优化任务与产物。它的特色是**让优化团队本身随性能平台期调整**，与单一 agent 的候选搜索互补。
 
 [[community/OpenBMB/ForgeKernel/ForgeKernel|ForgeKernel]] 使用 architecture-first milestones、teacher/student Agent、GPU correctness/performance gate 和硬件探针验证的跨算子知识库形成 self-evolving kernel 闭环；当前开源 Harness 面向 NVIDIA SM90/SM100，Ascend 榜单成绩不代表其 NPU 后端已开源。
@@ -161,6 +164,8 @@ CUTLASS、FlashInfer、DeepGEMM 等主要提供高性能实现；Agentic Kernel 
 [[community/pegainfer-project/kern-rsi-demo/kern-rsi-demo|kern-rsi-demo]] 将算子优化候选按模型流量 Shape 加权成本评估，同时检查 guard Shape 性能及端到端 logits 数值，避免只优化单一 microbenchmark。
 
 ## Sources
+
+- https://github.com/infinigence/EvoInf-EvoKernel
 
 - https://github.com/pegainfer-project/kern-rsi-demo/blob/main/loop/README.md
 
