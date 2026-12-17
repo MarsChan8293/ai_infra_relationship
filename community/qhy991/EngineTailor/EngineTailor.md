@@ -1,6 +1,7 @@
 ---
 type: project
-name: EngineTailor
+name: EvoEngine
+aliases: [EngineTailor, EvoInf-EvoEngine]
 linked_people:
   - "community/qhy991/EngineTailor/Haiyan Qin"
   - "community/qhy991/EngineTailor/Jinchen Han"
@@ -15,16 +16,21 @@ linked_concepts:
 layer: optimization
 status: active
 maturity: research-prototype
-repository: https://github.com/qhy991/EngineTailor
-docs: https://github.com/qhy991/EngineTailor/blob/main/docs/README.md
+repository: https://github.com/infinigence/EvoInf-EvoEngine
+docs: https://github.com/infinigence/EvoInf-EvoEngine/blob/main/docs/README.md
 areas: [agentic-inference-optimization, model-specialized-inference-engine, kernel-optimization, agent-harness, correctness-gate, performance-optimization, recipe-reuse, edge-inference]
 hardware: [nvidia, apple-silicon]
 integrations: [Humanize, CUTLASS]
 code_availability: public
 last_verified: "2026-12"
-linked_companies: []
+license: Apache-2.0
+companies: ["无问芯穹"]
+linked_companies:
+  - "company/无问芯穹/无问芯穹"
 ---
-# EngineTailor
+# EvoEngine（原 EngineTailor）
+
+2026-12-17：EvoInf 社区发布后，上游 canonical project name 为 EvoEngine，官方仓库迁至 infinigence/EvoInf-EvoEngine（官方 docs/NAMING.md 明确为同一论文项目的更名）。Python package、CLI、运行时目录与 artifact contracts 仍为 enginetailor；原论文引用仍使用 EngineTailor。为保留已有图谱路径、人物和概念反链，本节点暂不迁移文件路径，不新建第二个项目实体。
 
 面向单一 Model × Device × Workload × Precision target 的 minimal but complete inference engine 与 Agent 优化闭环。DAI 2026 论文 arXiv:2611.37129 v1 于 2026-11-27 提交。
 
@@ -42,6 +48,9 @@ linked_companies: []
 
 ## 技术关系
 
+- [[community/infinigence/EvoKernel/EvoKernel|EvoKernel]]、[[community/infinigence/EvoInfer/EvoInfer|EvoInfer]]：同属 EvoInf 社区，分别承担算子和端到端推理优化；EvoEngine 是独立的模型专用引擎路线，尚未确认直接运行时集成。
+- [[company/无问芯穹/无问芯穹|无问芯穹]]：新上游官方 namespace 与社区发布关系；不推断每位历史作者的雇佣关系。
+
 - [[community/humanfia/humanize/Humanize|Humanize]]：原生可选 executor，文档固定 humanfia/humanize revision e70fdb1242ffc4ed6bf049644456e5b6712287c9；多角色 flow 不拥有最终 gate/promotion。
 - SGLang、DeepGEMM：NOTICE 明确部分 kernel 源码派生；CUTLASS/CuTe 是直接 header dependency。LeRobot/openpi、h3.c、oMLX 也有明确代码来源。代码派生不等于集成完整 upstream runtime。
 - [[community/infinigence/ApxInf/ApxInf|ApxInf]]：README 记录优化机制移植到 qhy991/apxinf-metal 的 standalone Metal runtime，并以 apxinf-mario-demo 展示；不能据此断言所有机制已进入 infinigence/ApxInf 主仓。
@@ -50,13 +59,17 @@ linked_companies: []
 
 ## 作者与研究网络
 
-论文 v1 署名：[[community/qhy991/EngineTailor/Haiyan Qin|Haiyan Qin]]（北航）、[[community/qhy991/EngineTailor/Rui Wan|Rui Wan]]（复旦）、[[community/qhy991/EngineTailor/Jinchen Han|Jinchen Han]]、[[community/qhy991/EngineTailor/Shulin Zeng|Shulin Zeng]]（均无问芯穹）、[[company/无问芯穹/戴国浩 Guohao Dai|Guohao Dai]]（论文署名上海交大）、[[company/无问芯穹/汪玉 Yu Wang|Yu Wang]]（清华）、[[community/qhy991/EngineTailor/Wang Kang|Wang Kang]]（北航）。Haiyan Qin 个人主页与 GitHub 核实 qhy991 身份及 ApxInf core developer。署名 affiliation 不是当前雇佣证明；不将无问芯穹、学校或其他作者标为 EngineTailor owner/maintainer。
+论文 v1 署名：[[community/qhy991/EngineTailor/Haiyan Qin|Haiyan Qin]]（北航）、[[community/qhy991/EngineTailor/Rui Wan|Rui Wan]]（复旦）、[[community/qhy991/EngineTailor/Jinchen Han|Jinchen Han]]、[[community/qhy991/EngineTailor/Shulin Zeng|Shulin Zeng]]（均无问芯穹）、[[company/无问芯穹/戴国浩 Guohao Dai|Guohao Dai]]（论文署名上海交大）、[[company/无问芯穹/汪玉 Yu Wang|Yu Wang]]（清华）、[[community/qhy991/EngineTailor/Wang Kang|Wang Kang]]（北航）。Haiyan Qin 个人主页与 GitHub 核实 qhy991 身份及 ApxInf core developer。署名 affiliation 不是当前雇佣证明；历史仓库治理不因论文署名推断；新上游由 infinigence namespace 发布，个人维护职责仍待核实。
 
 ## License
 
-PolyForm Noncommercial 1.0.0；公开源码不等于 OSI 开源或商用许可，商用需作者另行书面许可。派生第三方文件保留原许可证（NOTICE）。
+新上游 infinigence/EvoInf-EvoEngine 的 LICENSE 已核实为 Apache-2.0。旧 qhy991/EngineTailor 版本曾使用 PolyForm Noncommercial 1.0.0；历史版本及第三方派生代码仍按其适用许可证和 NOTICE 单独核验，不推定所有历史提交均已重新授权。
 
 ## Sources
+
+- https://github.com/infinigence/EvoInf-EvoEngine
+- https://github.com/infinigence/EvoInf-EvoEngine/blob/main/docs/NAMING.md
+- https://github.com/infinigence/EvoInf-EvoEngine/blob/main/LICENSE
 
 - https://github.com/qhy991/EngineTailor
 - https://github.com/qhy991/EngineTailor/blob/main/NOTICE
@@ -92,3 +105,5 @@ PolyForm Noncommercial 1.0.0；公开源码不等于 OSI 开源或商用许可�
 - [[concept/inference/optimization/Model-Specialized Inference Engine|Model-Specialized Inference Engine]]
 
 <!-- END AUTO PROJECT CONCEPTS -->
+
+审核：2026-12-17 用户决定更新 EngineTailor 既有节点，不重复收录 EvoEngine。
