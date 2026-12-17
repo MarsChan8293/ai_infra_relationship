@@ -17,6 +17,7 @@ related_concepts:
   - KV Cache Management
   - Autotuning
 projects:
+  - "EvoInfer"
   - "RSInfer"
   - "Crit"
   - "kern-rsi-demo"
@@ -33,7 +34,7 @@ projects:
   - "SEIS"
   - "msModeling"
   - "xLLM Workflow"
-  - "EngineTailor"
+  - "community/qhy991/EngineTailor/EngineTailor"
   - "AscendRoad"
   - "MindIE-SD"
   - "RedRSI-Serve"
@@ -100,6 +101,8 @@ Agentic Inference Optimization 的搜索空间可以覆盖多个层级：
 
 ## 项目实现
 
+[[community/infinigence/EvoInfer/EvoInfer|EvoInfer]] 以 workload capture、block/layer 优化、插件集成和独立 E2E 验收组织闭环，默认调用 [[community/infinigence/EvoKernel/EvoKernel|EvoKernel]]；公开 Achievement 面向 NVIDIA SM103/SGLang，不等同于国产芯片完整开源或生产集群自治。
+
 [[community/UC Berkeley/EAT/EAT|EAT（Evolving Agent Teams）]] 通过 Supervisor 反思评测与迭代记录，自主修改优化任务的 agent 团队配置；除了 kernel 任务，官方公开了 Apple M4 Pro 上 Qwen3.8-Flash-Next 本地推理引擎的优化实验。它提供了面向 inference code 的 agent-team 自演化控制层参考，但不等于直接兼容现有 vLLM 或 Ascend 后端。
 
 [[community/MetaInfer/MetaInfer|MetaInfer]] 直接把 LLM 用于 inference framework generation、model porting 与 kernel optimize → benchmark 循环，是当前仓库中最直接的 AI-for-AI-Infra 实现之一。
@@ -125,11 +128,14 @@ Agentic Inference Optimization 的搜索空间可以覆盖多个层级：
 - **Hierarchical optimization**：先定位 framework / communication / scheduler / kernel 哪一层是瓶颈，再进入对应 optimizer。
 - **Hardware-aware but interface-stable**：上层保留统一 TaskSpec / Evaluator，底层由 NVIDIA / Ascend adapter 提供 profiler、compiler 与 benchmark 能力。
 
-[[community/qhy991/EngineTailor/EngineTailor|EngineTailor]] 以 target-scoped minimal complete engine 为优化对象，隔离 Agent 提案与受保护的独立验收，跨 target 复用条件化 recipes，重新 qualification；直接支持 Humanize flow。
+[[community/qhy991/EngineTailor/EngineTailor|EvoEngine（原 EngineTailor）]] 以 target-scoped minimal complete engine 为优化对象，隔离 Agent 提案与受保护的独立验收，跨 target 复用条件化 recipes，重新 qualification；直接支持 Humanize flow。
 
 [[community/pegainfer-project/kern-rsi-demo/kern-rsi-demo|kern-rsi-demo]] 以 Kern Manifest 上真实 workload 加权 GPU seconds 为优化目标，通过 Coordinator、隔离 Worker、单 GPU lease、ABBA 与独立门禁控制晋级；是可运行的单 GPU 研究示例，不代表分布式生产优化。
 
 ## Sources
+
+- https://github.com/infinigence/EvoInf-EvoInfer
+- https://github.com/infinigence/EvoInf-EvoEngine
 
 - https://github.com/open-agent-infra/RSInfer
 - https://arxiv.org/abs/2612.05815v3
