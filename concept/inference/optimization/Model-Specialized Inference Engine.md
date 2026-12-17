@@ -21,7 +21,7 @@ projects:
   - "Kern"
   - "MetaInfer"
   - "VibeSys"
-  - "EngineTailor"
+  - "community/qhy991/EngineTailor/EngineTailor"
 last_verified: "2026-12"
 ---
 
@@ -38,7 +38,7 @@ last_verified: "2026-12"
 | Build-time model preparation | [[community/NVIDIA/Flare/Flare|Flare / Hyperflare]] | Ignition 准备的模型专用 Core，由通用 Helios 服务 | 否 |
 | Declarative execution package | [[community/pegainfer-project/kern/kern|Kern]] | Manifest + 设备 Kernel + 权重，Runtime 按声明执行 | 提供 Agent 友好的验证/优化工具 |
 | Agent inference-framework generation | [[community/MetaInfer/MetaInfer|MetaInfer]] | 根据约束生成专用 Framework / Server 代码 | 是，含 agent 任务和评估 |
-| Target-scoped governed engine evolution | [[community/qhy991/EngineTailor/EngineTailor|EngineTailor]] | 最小完整目标引擎、受保护验收与可复用 recipes | 是，依赖先验正确 baseline/gate |
+| Target-scoped governed engine evolution | [[community/qhy991/EngineTailor/EngineTailor|EvoEngine（原 EngineTailor）]] | 最小完整目标引擎、受保护验收与可复用 recipes | 是，依赖先验正确 baseline/gate |
 | Agent-driven composable engine SDK | [[community/crit-labs/Crit/Crit|Crit]] | Core + 按 slot 组装和生成的模型/硬件专用 Plugin package | 提供候选构建、独立 Eval 与消融工具，Coding Agent 负责代码 |
 | Runtime-composable RSI-native engine | [[community/open-agent-infra/RSInfer/RSInfer|RSInfer]] | 通用微内核 + 可安装的 model / kernel / state / policy Unit 组件包 | 支持事务式在线变更及独立验收，外层优化 Agent 可分离 |
 | Agent bespoke system synthesis | [[community/uw-syfi/vibesys/VibeSys|VibeSys / VibeServe]] | 从既有代码或从零构建完整 Serving Stack | 是，含跨轮优化与独立 Judge |
@@ -58,6 +58,8 @@ last_verified: "2026-12"
 [[community/pegainfer-project/infront/infront|infront]] 为专用引擎提供可复用 Serving frontend 与 Scheduler contract；它不是专用模型执行引擎生成器。[[community/pegainfer-project/kern-rsi-demo/kern-rsi-demo|kern-rsi-demo]] 则演示 Kern 模型包的真实 workload 加权 Agent 优化闭环，属于 Kern 的直接下游示例。
 
 ## Sources
+
+- https://github.com/infinigence/EvoInf-EvoEngine/blob/main/docs/NAMING.md
 
 - https://github.com/open-agent-infra/RSInfer
 - https://github.com/open-agent-infra/rsinfer-packages
