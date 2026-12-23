@@ -30,7 +30,7 @@ vLLM-metax 是 vLLM 面向沐曦 GPU / MXMACA 软件栈的硬件 backend / plugi
 
 以下人物由其 `projects:` / `communities:`（含兼容旧字段）反向汇总，只表示公开可核验的项目或社区参与，不自动推断雇佣、同事或治理关系。
 
-- [[company/沐曦/Xin Li|Xin Li]]：vLLM-metax 的 BF16 indexer cache、top-k、自定义算子与 DeepSeek / FusedMoE 路径。
+- [[company/沐曦/Xin Li|Xin Li (vLLM-metax)（Xin Li）]]：vLLM-metax 的 BF16 indexer cache、top-k、自定义算子与 DeepSeek / FusedMoE 路径。
 
 <!-- END AUTO PROJECT PEOPLE -->
 

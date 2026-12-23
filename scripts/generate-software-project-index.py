@@ -175,13 +175,32 @@ def discover_projects(root):
             )
     return projects
 
+def check_index(root, text):
+    import re
+    from graph_common import read_frontmatter
+    expected = Counter(
+        p.relative_to(root).as_posix()[:-3]
+        for folder in ("company", "community", "university")
+        for p in (root / folder).rglob("*.md")
+        if read_frontmatter(p.read_text(encoding="utf-8")).get("type") == "project"
+    )
+    actual = Counter(re.findall(r"^\| \[\[(.*?)\]\] \|", text, re.M))
+    if actual != expected or f"- Projects: {len(expected)}" not in text.splitlines():
+        raise SystemExit(f"Project index mismatch: expected {len(expected)}, got {sum(actual.values())}, "
+                         f"missing={expected-actual}, extra={actual-expected}")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--root", default=".")
     parser.add_argument("--output", default="generated/software-project-index.md")
+    parser.add_argument("--check", action="store_true", help="Check existing index without writing")
     args = parser.parse_args()
     root = pathlib.Path(args.root).resolve()
 
+    if args.check:
+        check_index(root, (root / args.output).read_text(encoding="utf-8"))
+        return 0
     projects = discover_projects(root)
     groups = defaultdict(list)
     for project in projects:
@@ -244,6 +263,8 @@ def main():
             lines.append(f"- `{layer}`: {count}")
         lines.append("")
 
+    # Check identities too: a duplicate row can hide a missing project.
+    check_index(root, "\n".join(lines))
     out = root / args.output
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text("\n".join(lines) + "\n", encoding="utf-8")

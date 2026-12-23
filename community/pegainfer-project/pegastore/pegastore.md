@@ -1,13 +1,13 @@
 ---
 type: project
 name: pegastore
+linked_people: []
 layer: storage
 status: active
 maturity: research-prototype
 repository: https://github.com/pegainfer-project/pegastore
 areas: [topology-aware-storage, numa, gpu-memory, rdma, kv-cache, weight-distribution]
 hardware: [nvidia]
-linked_people: []
 linked_companies: []
 code_availability: public
 license: Apache-2.0

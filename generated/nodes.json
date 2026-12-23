@@ -3544,10 +3544,16 @@
         "company/无问芯穹/汪玉 Yu Wang"
       ],
       "linked_projects": [
-        "community/infinigence/ApxInf/ApxInf"
+        "community/infinigence/ApxInf/ApxInf",
+        "community/qhy991/EngineTailor/EngineTailor",
+        "community/infinigence/EvoInfer/EvoInfer",
+        "community/infinigence/EvoKernel/EvoKernel"
       ],
       "projects": [
-        "ApxInf"
+        "ApxInf",
+        "EvoKernel",
+        "EvoInfer",
+        "EvoEngine"
       ]
     }
   },
@@ -4486,12 +4492,13 @@
   {
     "id": "company/沐曦/Xin Li",
     "path": "company/沐曦/Xin Li.md",
-    "name": "Xin Li",
+    "name": "Xin Li (vLLM-metax)",
     "type": "person",
     "category": "company",
     "frontmatter": {
       "type": "person",
-      "name": "Xin Li",
+      "name": "Xin Li (vLLM-metax)",
+      "english_name": "Xin Li",
       "aliases": [
         "Xin Li",
         "leex404"
@@ -18176,6 +18183,38 @@
     }
   },
   {
+    "id": "community/hyukudan/TensorMeld/TensorMeld",
+    "path": "community/hyukudan/TensorMeld/TensorMeld.md",
+    "name": "TensorMeld",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "TensorMeld",
+      "linked_people": [],
+      "layer": "distributed-serving",
+      "status": "active",
+      "maturity": "research-prototype",
+      "repository": "https://github.com/hyukudan/tensormeld",
+      "areas": [
+        "heterogeneous-inference",
+        "pd-disaggregation",
+        "placement-planning",
+        "kv-transfer",
+        "topology-aware-scheduling"
+      ],
+      "hardware": [
+        "nvidia",
+        "amd"
+      ],
+      "companies": [],
+      "integrations": [],
+      "code_availability": "public",
+      "last_verified": "2026-12",
+      "linked_companies": []
+    }
+  },
+  {
     "id": "community/inclusionAI/humming/humming",
     "path": "community/inclusionAI/humming/humming.md",
     "name": "Humming",
@@ -18296,6 +18335,95 @@
       "linked_companies": [
         "company/无问芯穹/无问芯穹"
       ]
+    }
+  },
+  {
+    "id": "community/infinigence/EvoInfer/EvoInfer",
+    "path": "community/infinigence/EvoInfer/EvoInfer.md",
+    "name": "EvoInfer",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "EvoInfer",
+      "aliases": [
+        "EvoInf-EvoInfer"
+      ],
+      "linked_people": [],
+      "linked_concepts": [
+        "concept/inference/optimization/Agentic Inference Optimization"
+      ],
+      "layer": "optimization",
+      "status": "active",
+      "maturity": "research-prototype",
+      "repository": "https://github.com/infinigence/EvoInf-EvoInfer",
+      "areas": [
+        "agentic-inference-optimization",
+        "workload-capture",
+        "kernel-fusion",
+        "layer-optimization",
+        "serving-plugin",
+        "correctness-gate",
+        "performance-evidence"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "integrations": [
+        "EvoKernel",
+        "SGLang"
+      ],
+      "companies": [
+        "无问芯穹"
+      ],
+      "linked_companies": [
+        "company/无问芯穹/无问芯穹"
+      ],
+      "code_availability": "public",
+      "license": "Apache-2.0",
+      "last_verified": "2026-12"
+    }
+  },
+  {
+    "id": "community/infinigence/EvoKernel/EvoKernel",
+    "path": "community/infinigence/EvoKernel/EvoKernel.md",
+    "name": "EvoKernel",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "EvoKernel",
+      "aliases": [
+        "EvoInf-EvoKernel"
+      ],
+      "linked_people": [],
+      "linked_concepts": [
+        "concept/kernel/optimization/Agentic Kernel Optimization"
+      ],
+      "layer": "optimization",
+      "status": "active",
+      "maturity": "research-prototype",
+      "repository": "https://github.com/infinigence/EvoInf-EvoKernel",
+      "areas": [
+        "agentic-kernel-optimization",
+        "multi-agent",
+        "gpu-resource-pooling",
+        "correctness-gate",
+        "asynchronous-evaluation",
+        "recipe-reuse"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "companies": [
+        "无问芯穹"
+      ],
+      "linked_companies": [
+        "company/无问芯穹/无问芯穹"
+      ],
+      "code_availability": "public",
+      "license": "Apache-2.0",
+      "last_verified": "2026-12"
     }
   },
   {
@@ -21687,6 +21815,37 @@
     }
   },
   {
+    "id": "community/pegainfer-project/pegastore/pegastore",
+    "path": "community/pegainfer-project/pegastore/pegastore.md",
+    "name": "pegastore",
+    "type": "project",
+    "category": "community",
+    "frontmatter": {
+      "type": "project",
+      "name": "pegastore",
+      "linked_people": [],
+      "layer": "storage",
+      "status": "active",
+      "maturity": "research-prototype",
+      "repository": "https://github.com/pegainfer-project/pegastore",
+      "areas": [
+        "topology-aware-storage",
+        "numa",
+        "gpu-memory",
+        "rdma",
+        "kv-cache",
+        "weight-distribution"
+      ],
+      "hardware": [
+        "nvidia"
+      ],
+      "linked_companies": [],
+      "code_availability": "public",
+      "license": "Apache-2.0",
+      "last_verified": "2026-12"
+    }
+  },
+  {
     "id": "community/pytorch/Torch-TensorRT/Torch-TensorRT",
     "path": "community/pytorch/Torch-TensorRT/Torch-TensorRT.md",
     "name": "Torch-TensorRT",
@@ -21726,12 +21885,16 @@
   {
     "id": "community/qhy991/EngineTailor/EngineTailor",
     "path": "community/qhy991/EngineTailor/EngineTailor.md",
-    "name": "EngineTailor",
+    "name": "EvoEngine",
     "type": "project",
     "category": "community",
     "frontmatter": {
       "type": "project",
-      "name": "EngineTailor",
+      "name": "EvoEngine",
+      "aliases": [
+        "EngineTailor",
+        "EvoInf-EvoEngine"
+      ],
       "linked_people": [
         "community/qhy991/EngineTailor/Haiyan Qin",
         "community/qhy991/EngineTailor/Jinchen Han",
@@ -21748,8 +21911,8 @@
       "layer": "optimization",
       "status": "active",
       "maturity": "research-prototype",
-      "repository": "https://github.com/qhy991/EngineTailor",
-      "docs": "https://github.com/qhy991/EngineTailor/blob/main/docs/README.md",
+      "repository": "https://github.com/infinigence/EvoInf-EvoEngine",
+      "docs": "https://github.com/infinigence/EvoInf-EvoEngine/blob/main/docs/README.md",
       "areas": [
         "agentic-inference-optimization",
         "model-specialized-inference-engine",
@@ -21770,7 +21933,13 @@
       ],
       "code_availability": "public",
       "last_verified": "2026-12",
-      "linked_companies": []
+      "license": "Apache-2.0",
+      "companies": [
+        "无问芯穹"
+      ],
+      "linked_companies": [
+        "company/无问芯穹/无问芯穹"
+      ]
     }
   },
   {
@@ -23851,12 +24020,16 @@
   {
     "id": "community/vllm-project/AIBrix/Xin Li",
     "path": "community/vllm-project/AIBrix/Xin Li.md",
-    "name": "Xin Li",
+    "name": "Xin Li (AIBrix)",
     "type": "person",
     "category": "community",
     "frontmatter": {
       "type": "person",
-      "name": "Xin Li",
+      "name": "Xin Li (AIBrix)",
+      "english_name": "Xin Li",
+      "aliases": [
+        "Xin Li"
+      ],
       "current_affiliations": [
         "道客"
       ],
@@ -32745,6 +32918,7 @@
         "Autotuning"
       ],
       "projects": [
+        "EvoInfer",
         "RSInfer",
         "Crit",
         "kern-rsi-demo",
@@ -32761,7 +32935,7 @@
         "SEIS",
         "msModeling",
         "xLLM Workflow",
-        "EngineTailor",
+        "community/qhy991/EngineTailor/EngineTailor",
         "AscendRoad",
         "MindIE-SD",
         "RedRSI-Serve"
@@ -32800,7 +32974,7 @@
         "Kern",
         "MetaInfer",
         "VibeSys",
-        "EngineTailor"
+        "community/qhy991/EngineTailor/EngineTailor"
       ],
       "last_verified": "2026-12"
     }
@@ -33582,6 +33756,7 @@
         "Backend Code Generation"
       ],
       "projects": [
+        "EvoKernel",
         "kern-rsi-demo",
         "KDA",
         "ForgeKernel",

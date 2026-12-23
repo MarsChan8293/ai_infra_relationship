@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+git diff --cached --quiet -- 'AI Infra Relationship.md' company community university concept schema scripts generated/software-project-index.md && exit 0
+snapshot=$(mktemp -d)
+trap 'rm -rf "$snapshot"' EXIT
+git checkout-index --all --prefix="$snapshot/"
+cd "$snapshot"
+export PYTHONDONTWRITEBYTECODE=1
+python3 scripts/audit-graph.py --root . --output generated
+python3 scripts/audit-node-schema.py --root . --generated generated
+python3 scripts/generate-software-project-index.py --root .

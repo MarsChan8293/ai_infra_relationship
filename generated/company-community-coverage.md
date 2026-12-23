@@ -4,10 +4,10 @@
 
 - Company nodes: 58
 - Companies with ≥1 linked project/community: 46
-- Project/community nodes: 295
-- Project/community nodes with ≥1 linked company: 134
-- Bidirectional association pairs: 153
-- Explicitly asserted on both sides: 153
+- Project/community nodes: 299
+- Project/community nodes with ≥1 linked company: 137
+- Bidirectional association pairs: 156
+- Explicitly asserted on both sides: 156
 - Company-side only explicit assertions: 0
 - Entity-side only explicit assertions: 0
 - Recognized non-community project targets: 4
@@ -118,6 +118,9 @@
 | [[company/摩尔线程/摩尔线程\|摩尔线程]] | [[community/MooreThreads/torch_musa/torch_musa\|torch_musa]] | project | company-led | both |
 | [[company/摩尔线程/摩尔线程\|摩尔线程]] | [[community/MooreThreads/vllm-musa/vllm-musa\|vllm-musa]] | project | company-led | both |
 | [[company/无问芯穹/无问芯穹\|无问芯穹]] | [[community/infinigence/ApxInf/ApxInf\|ApxInf]] | project |  | both |
+| [[company/无问芯穹/无问芯穹\|无问芯穹]] | [[community/qhy991/EngineTailor/EngineTailor\|EvoEngine]] | project |  | both |
+| [[company/无问芯穹/无问芯穹\|无问芯穹]] | [[community/infinigence/EvoInfer/EvoInfer\|EvoInfer]] | project |  | both |
+| [[company/无问芯穹/无问芯穹\|无问芯穹]] | [[community/infinigence/EvoKernel/EvoKernel\|EvoKernel]] | project |  | both |
 | [[company/月之暗面/月之暗面\|月之暗面]] | [[company/月之暗面/checkpoint-engine\|Checkpoint Engine]] | project |  | both |
 | [[company/月之暗面/月之暗面\|月之暗面]] | [[community/kvcache-ai/KVCache.AI/KVCache.AI\|KVCache.AI]] | community | industry-academia-co-development | both |
 | [[company/月之暗面/月之暗面\|月之暗面]] | [[community/kvcache-ai/Mooncake/Mooncake\|Mooncake]] | project | industry-academia-co-development | both |

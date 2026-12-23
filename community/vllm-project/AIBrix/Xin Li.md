@@ -1,13 +1,17 @@
 ---
 type: person
-name: Xin Li
+name: Xin Li (AIBrix)
+english_name: Xin Li
+aliases: [Xin Li]
 current_affiliations: ["道客"]
 communities: [AIBrix]
 roles: [Contributor]
 linked_companies:
   - "company/道客/道客"
 ---
-# Xin Li
+# Xin Li (AIBrix)
+
+以贡献项目区分同名记录。现有资料不足以确认两条记录是否属于同一人。
 
 ## 当前关系
 - [[道客]]

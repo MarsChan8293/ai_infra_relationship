@@ -44,6 +44,10 @@ V0.1 暂不把所有 Job framework 适配都写入 `integrations`。
 - AI 调度器：KAI-Scheduler。
 - Batch scheduler：Volcano。
 
+## 技术关系
+
+[[Kubernetes-DRA]] 描述设备资源申请和分配，Kueue 处理工作负载准入。获得队列配额不保证设备分配成功。
+
 ## 版本快照
 
 本页不绑定单一 release；能力判断以 2026-09-15 前官方文档为快照。

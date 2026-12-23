@@ -66,7 +66,7 @@ https://github.com/vllm-project/aibrix
 - [[community/vllm-project/AIBrix/Jiang Xiaobin|Jiang Xiaobin]]：Project source / contributor context: https://github.com/vllm-project/aibrix
 - [[community/vllm-project/AIBrix/Jianliang Qi|Jianliang Qi]]：Project source / contributor context: https://github.com/vllm-project/aibrix
 - [[community/vllm-project/AIBrix/Jingyuan Zhang|Jingyuan Zhang]]：[[AIBrix]]：Batch runtime 方向活跃贡献者
-- [[community/vllm-project/AIBrix/Xin Li|Xin Li]]：[[AIBrix]]：GPU optimizer / Kubernetes deployment 贡献者
+- [[community/vllm-project/AIBrix/Xin Li|Xin Li (AIBrix)（Xin Li）]]：[[AIBrix]]：GPU optimizer / Kubernetes deployment 贡献者
 
 <!-- END AUTO PROJECT PEOPLE -->
 

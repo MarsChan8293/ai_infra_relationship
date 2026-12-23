@@ -1,6 +1,7 @@
 ---
 type: person
-name: Xin Li
+name: Xin Li (vLLM-metax)
+english_name: Xin Li
 aliases: [Xin Li, leex404]
 current_affiliations: []
 public_email: xin.li@metax-tech.com
@@ -12,7 +13,9 @@ areas: [llm-serving, deepseek, fused-moe, inference-kernels, metax]
 confidence: high
 last_verified: "2026-09"
 ---
-# Xin Li
+# Xin Li (vLLM-metax)
+
+以贡献项目区分同名记录。现有资料不足以确认两条记录是否属于同一人。
 
 [[vLLM-metax]] 推理 kernel / DeepSeek 适配贡献者。公开提交记录使用 `xin.li@metax-tech.com`，因此可核验提交上下文中与 [[company/沐曦/沐曦|沐曦]] 的组织关联。该证据来自历史提交，不单独证明截至 2026-10 的当前任职。
 

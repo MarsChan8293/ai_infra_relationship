@@ -48,6 +48,10 @@ DRA 是 Kubernetes 资源 API 与分配框架，不执行 GPU kernel、设备虚
 
 - 传统 Device Plugin 路线：NVIDIA k8s-device-plugin。
 
+## 技术关系
+
+[[HAMi]] 关注加速器共享与隔离，DRA 通过资源声明表达设备需求。评估共享方案时需分别验证驱动分配能力和隔离效果。
+
 ## 版本快照
 
 本页不绑定单一 Kubernetes release；能力判断以 2026-09-15 前官方文档为快照。

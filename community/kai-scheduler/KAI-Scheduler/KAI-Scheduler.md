@@ -48,6 +48,10 @@ KAI-Scheduler 负责 Pod/Job placement，不做 LLM request routing，也不执�
 - Batch 调度：Volcano。
 - Job admission：Kueue。
 
+## 技术关系
+
+[[Kueue]] 关注工作负载排队与准入，KAI-Scheduler 关注 Pod 的调度与放置。两者可按准入和放置两个阶段比较。
+
 ## 版本快照
 
 本页不绑定单一 release；能力判断以 2026-09-15 前官方仓库为快照。

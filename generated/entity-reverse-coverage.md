@@ -7,7 +7,7 @@
 - Company-person associations: 238
 - Email-domain-supported associations: 37
 - People with generated linked_companies: 235
-- Project/community nodes: 295
+- Project/community nodes: 299
 - Project/community nodes with ≥1 linked person: 127
 - Project/community-person associations: 614
 - Non-company affiliations recognized and routed elsewhere: 110
@@ -96,7 +96,7 @@
 | [[community/volcano-sh/Volcano/Volcano\|Volcano]] | 8 |
 | [[community/vllm-project/AIBrix/AIBrix\|AIBrix]] | 7 |
 | [[community/NVIDIA/CUTLASS/CUTLASS\|CUTLASS]] | 7 |
-| [[community/qhy991/EngineTailor/EngineTailor\|EngineTailor]] | 7 |
+| [[community/qhy991/EngineTailor/EngineTailor\|EvoEngine]] | 7 |
 | [[community/flagos-ai/FlagGems/FlagGems\|FlagGems]] | 7 |
 | [[community/InfiniTensor/InfiniLM\|InfiniLM]] | 7 |
 | [[community/InfiniTensor/InfiniTensor\|InfiniTensor]] | 7 |

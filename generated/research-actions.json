@@ -3,7 +3,7 @@
   "ranking_unit": "research-action",
   "seed": null,
   "budget": 10,
-  "candidate_count": 2363,
+  "candidate_count": 2367,
   "selected_count": 10,
   "selected_family_counts": {
     "community": 1,
@@ -37,7 +37,7 @@
       ],
       "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
       "bucket": "bridge",
-      "priority": 9.788,
+      "priority": 9.778,
       "cost": 0.9,
       "coverage": {
         "existing": 0,
@@ -48,11 +48,11 @@
         "infra_relevance": 4.0,
         "evidence_quality": 1.3,
         "url_count": 3,
-        "bridge_score": 13.648,
+        "bridge_score": 13.722,
         "novelty": 1.0,
-        "frontier_potential": 0.264,
+        "frontier_potential": 0.257,
         "uncertainty": 0.55,
-        "redundancy_penalty": 0.236,
+        "redundancy_penalty": 0.24,
         "distance": null,
         "distance_penalty": 0.0,
         "history_yield_adjustment": 0.103,
@@ -64,9 +64,9 @@
         "source type Project",
         "infra: serving/inference, kv-cache, scheduler",
         "opens underrepresented target types",
-        "bridge 13.6"
+        "bridge 13.7"
       ],
-      "base_priority": 9.685,
+      "base_priority": 9.675,
       "eligible": true,
       "history": {
         "exact_attempts": 0,
@@ -89,7 +89,7 @@
       "operator": "discover",
       "trigger": {
         "kind": "bridge",
-        "detail": "bridge_score=13.648"
+        "detail": "bridge_score=13.722"
       }
     },
     {
@@ -891,7 +891,7 @@
       ],
       "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
       "bucket": "bridge",
-      "priority": 9.788,
+      "priority": 9.778,
       "cost": 0.9,
       "coverage": {
         "existing": 0,
@@ -902,11 +902,11 @@
         "infra_relevance": 4.0,
         "evidence_quality": 1.3,
         "url_count": 3,
-        "bridge_score": 13.648,
+        "bridge_score": 13.722,
         "novelty": 1.0,
-        "frontier_potential": 0.264,
+        "frontier_potential": 0.257,
         "uncertainty": 0.55,
-        "redundancy_penalty": 0.236,
+        "redundancy_penalty": 0.24,
         "distance": null,
         "distance_penalty": 0.0,
         "history_yield_adjustment": 0.103,
@@ -918,9 +918,9 @@
         "source type Project",
         "infra: serving/inference, kv-cache, scheduler",
         "opens underrepresented target types",
-        "bridge 13.6"
+        "bridge 13.7"
       ],
-      "base_priority": 9.685,
+      "base_priority": 9.675,
       "eligible": true,
       "history": {
         "exact_attempts": 0,
@@ -943,7 +943,7 @@
       "operator": "discover",
       "trigger": {
         "kind": "bridge",
-        "detail": "bridge_score=13.648"
+        "detail": "bridge_score=13.722"
       }
     },
     {
@@ -1925,6 +1925,80 @@
       }
     },
     {
+      "action_id": "community/infinigence/EvoInfer/EvoInfer::maintainers",
+      "action_key": "project:maintainers:person",
+      "source": {
+        "id": "community/infinigence/EvoInfer/EvoInfer",
+        "name": "EvoInfer",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "maintainers",
+      "target_families": [
+        "person"
+      ],
+      "strategies": [
+        "governance_maintainers_codeowners",
+        "github_or_gitcode_contributors"
+      ],
+      "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
+      "bucket": "bridge",
+      "priority": 9.488,
+      "cost": 0.9,
+      "coverage": {
+        "existing": 0,
+        "desired": 4,
+        "gap": 1.0
+      },
+      "signals": {
+        "infra_relevance": 4.0,
+        "evidence_quality": 1.3,
+        "url_count": 4,
+        "bridge_score": 8.659,
+        "novelty": 1.0,
+        "frontier_potential": 0.347,
+        "uncertainty": 0.55,
+        "redundancy_penalty": 0.192,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "history_yield_adjustment": 0.103,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "coverage 0/4",
+        "source type Project",
+        "infra: serving/inference, scheduler, kernel",
+        "opens underrepresented target types",
+        "bridge 8.7"
+      ],
+      "base_priority": 9.385,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 68,
+          "statuses": {
+            "partial": 47,
+            "success": 5,
+            "unresolved": 16
+          },
+          "mean_status_value": 0.198,
+          "mean_reward": 2.665,
+          "reward_signal": 0.583,
+          "yield_adjustment": 0.103
+        },
+        "key_yield_adjustment": 0.103,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "discover",
+      "trigger": {
+        "kind": "bridge",
+        "detail": "bridge_score=8.659"
+      }
+    },
+    {
       "action_id": "community/ThinkFlowLab/vllm-rlt/vllm-rlt::maintainers",
       "action_key": "project:maintainers:person",
       "source": {
@@ -2788,7 +2862,7 @@
       ],
       "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
       "bucket": "bridge",
-      "priority": 9.413,
+      "priority": 9.409,
       "cost": 0.9,
       "coverage": {
         "existing": 0,
@@ -2799,11 +2873,11 @@
         "infra_relevance": 2.9,
         "evidence_quality": 1.3,
         "url_count": 6,
-        "bridge_score": 8.659,
+        "bridge_score": 8.785,
         "novelty": 1.0,
-        "frontier_potential": 0.347,
+        "frontier_potential": 0.332,
         "uncertainty": 0.55,
-        "redundancy_penalty": 0.192,
+        "redundancy_penalty": 0.199,
         "distance": null,
         "distance_penalty": 0.0,
         "history_yield_adjustment": 0.103,
@@ -2815,9 +2889,9 @@
         "source type Project",
         "infra: serving/inference, kernel, ascend",
         "opens underrepresented target types",
-        "bridge 8.7"
+        "bridge 8.8"
       ],
-      "base_priority": 9.31,
+      "base_priority": 9.306,
       "eligible": true,
       "history": {
         "exact_attempts": 0,
@@ -2840,7 +2914,7 @@
       "operator": "discover",
       "trigger": {
         "kind": "bridge",
-        "detail": "bridge_score=8.659"
+        "detail": "bridge_score=8.785"
       }
     },
     {
@@ -3621,7 +3695,7 @@
       ],
       "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
       "bucket": "bridge",
-      "priority": 9.34,
+      "priority": 9.336,
       "cost": 0.9,
       "coverage": {
         "existing": 0,
@@ -3632,11 +3706,11 @@
         "infra_relevance": 3.6,
         "evidence_quality": 1.3,
         "url_count": 9,
-        "bridge_score": 7.635,
+        "bridge_score": 7.75,
         "novelty": 1.0,
-        "frontier_potential": 0.332,
+        "frontier_potential": 0.319,
         "uncertainty": 0.55,
-        "redundancy_penalty": 0.199,
+        "redundancy_penalty": 0.205,
         "distance": null,
         "distance_penalty": 0.0,
         "history_yield_adjustment": 0.103,
@@ -3648,9 +3722,9 @@
         "source type Project",
         "infra: serving/inference, scheduler, distributed",
         "opens underrepresented target types",
-        "bridge 7.6"
+        "bridge 7.8"
       ],
-      "base_priority": 9.237,
+      "base_priority": 9.233,
       "eligible": true,
       "history": {
         "exact_attempts": 0,
@@ -3673,7 +3747,7 @@
       "operator": "discover",
       "trigger": {
         "kind": "bridge",
-        "detail": "bridge_score=7.635"
+        "detail": "bridge_score=7.750"
       }
     },
     {
@@ -3899,80 +3973,6 @@
       }
     },
     {
-      "action_id": "community/open-agent-infra/RSInfer/RSInfer::maintainers",
-      "action_key": "project:maintainers:person",
-      "source": {
-        "id": "community/open-agent-infra/RSInfer/RSInfer",
-        "name": "RSInfer",
-        "type": "project",
-        "family": "project"
-      },
-      "relation": "maintainers",
-      "target_families": [
-        "person"
-      ],
-      "strategies": [
-        "governance_maintainers_codeowners",
-        "github_or_gitcode_contributors"
-      ],
-      "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
-      "bucket": "bridge",
-      "priority": 9.313,
-      "cost": 0.9,
-      "coverage": {
-        "existing": 0,
-        "desired": 4,
-        "gap": 1.0
-      },
-      "signals": {
-        "infra_relevance": 4.0,
-        "evidence_quality": 1.3,
-        "url_count": 10,
-        "bridge_score": 6.87,
-        "novelty": 1.0,
-        "frontier_potential": 0.383,
-        "uncertainty": 0.55,
-        "redundancy_penalty": 0.176,
-        "distance": null,
-        "distance_penalty": 0.0,
-        "history_yield_adjustment": 0.103,
-        "history_status_adjustment": 0.0,
-        "history_eligible": true
-      },
-      "reasons": [
-        "coverage 0/4",
-        "source type Project",
-        "infra: serving/inference, kv-cache, scheduler",
-        "opens underrepresented target types",
-        "bridge 6.9"
-      ],
-      "base_priority": 9.21,
-      "eligible": true,
-      "history": {
-        "exact_attempts": 0,
-        "latest": null,
-        "action_key_stats": {
-          "attempts": 68,
-          "statuses": {
-            "partial": 47,
-            "success": 5,
-            "unresolved": 16
-          },
-          "mean_status_value": 0.198,
-          "mean_reward": 2.665,
-          "reward_signal": 0.583,
-          "yield_adjustment": 0.103
-        },
-        "key_yield_adjustment": 0.103,
-        "exact_status_adjustment": 0.0
-      },
-      "operator": "discover",
-      "trigger": {
-        "kind": "bridge",
-        "detail": "bridge_score=6.870"
-      }
-    },
-    {
       "action_id": "community/Ascend/msmodeling/msModeling::maintainers",
       "action_key": "project:maintainers:person",
       "source": {
@@ -4044,6 +4044,80 @@
       "trigger": {
         "kind": "bridge",
         "detail": "bridge_score=6.870"
+      }
+    },
+    {
+      "action_id": "community/open-agent-infra/RSInfer/RSInfer::maintainers",
+      "action_key": "project:maintainers:person",
+      "source": {
+        "id": "community/open-agent-infra/RSInfer/RSInfer",
+        "name": "RSInfer",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "maintainers",
+      "target_families": [
+        "person"
+      ],
+      "strategies": [
+        "governance_maintainers_codeowners",
+        "github_or_gitcode_contributors"
+      ],
+      "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
+      "bucket": "bridge",
+      "priority": 9.306,
+      "cost": 0.9,
+      "coverage": {
+        "existing": 0,
+        "desired": 4,
+        "gap": 1.0
+      },
+      "signals": {
+        "infra_relevance": 4.0,
+        "evidence_quality": 1.3,
+        "url_count": 10,
+        "bridge_score": 7.022,
+        "novelty": 1.0,
+        "frontier_potential": 0.364,
+        "uncertainty": 0.55,
+        "redundancy_penalty": 0.184,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "history_yield_adjustment": 0.103,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "coverage 0/4",
+        "source type Project",
+        "infra: serving/inference, kv-cache, scheduler",
+        "opens underrepresented target types",
+        "bridge 7.0"
+      ],
+      "base_priority": 9.203,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 68,
+          "statuses": {
+            "partial": 47,
+            "success": 5,
+            "unresolved": 16
+          },
+          "mean_status_value": 0.198,
+          "mean_reward": 2.665,
+          "reward_signal": 0.583,
+          "yield_adjustment": 0.103
+        },
+        "key_yield_adjustment": 0.103,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "discover",
+      "trigger": {
+        "kind": "bridge",
+        "detail": "bridge_score=7.022"
       }
     },
     {
@@ -4209,6 +4283,80 @@
       }
     },
     {
+      "action_id": "community/infinigence/EvoKernel/EvoKernel::maintainers",
+      "action_key": "project:maintainers:person",
+      "source": {
+        "id": "community/infinigence/EvoKernel/EvoKernel",
+        "name": "EvoKernel",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "maintainers",
+      "target_families": [
+        "person"
+      ],
+      "strategies": [
+        "governance_maintainers_codeowners",
+        "github_or_gitcode_contributors"
+      ],
+      "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
+      "bucket": "bridge",
+      "priority": 9.302,
+      "cost": 0.9,
+      "coverage": {
+        "existing": 0,
+        "desired": 4,
+        "gap": 1.0
+      },
+      "signals": {
+        "infra_relevance": 2.65,
+        "evidence_quality": 1.3,
+        "url_count": 4,
+        "bridge_score": 8.357,
+        "novelty": 1.0,
+        "frontier_potential": 0.435,
+        "uncertainty": 0.55,
+        "redundancy_penalty": 0.156,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "history_yield_adjustment": 0.103,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "coverage 0/4",
+        "source type Project",
+        "infra: kernel, distributed, ascend",
+        "opens underrepresented target types",
+        "bridge 8.4"
+      ],
+      "base_priority": 9.199,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 68,
+          "statuses": {
+            "partial": 47,
+            "success": 5,
+            "unresolved": 16
+          },
+          "mean_status_value": 0.198,
+          "mean_reward": 2.665,
+          "reward_signal": 0.583,
+          "yield_adjustment": 0.103
+        },
+        "key_yield_adjustment": 0.103,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "discover",
+      "trigger": {
+        "kind": "bridge",
+        "detail": "bridge_score=8.357"
+      }
+    },
+    {
       "action_id": "community/mlc-ai/TIRx-Kernels/TIRx-Kernels::maintainers",
       "action_key": "project:maintainers:person",
       "source": {
@@ -4283,80 +4431,6 @@
       }
     },
     {
-      "action_id": "community/pegainfer-project/kern/kern::maintainers",
-      "action_key": "project:maintainers:person",
-      "source": {
-        "id": "community/pegainfer-project/kern/kern",
-        "name": "Kern",
-        "type": "project",
-        "family": "project"
-      },
-      "relation": "maintainers",
-      "target_families": [
-        "person"
-      ],
-      "strategies": [
-        "governance_maintainers_codeowners",
-        "github_or_gitcode_contributors"
-      ],
-      "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
-      "bucket": "bridge",
-      "priority": 9.3,
-      "cost": 0.9,
-      "coverage": {
-        "existing": 0,
-        "desired": 4,
-        "gap": 1.0
-      },
-      "signals": {
-        "infra_relevance": 4.0,
-        "evidence_quality": 1.3,
-        "url_count": 8,
-        "bridge_score": 7.159,
-        "novelty": 1.0,
-        "frontier_potential": 0.347,
-        "uncertainty": 0.55,
-        "redundancy_penalty": 0.192,
-        "distance": null,
-        "distance_penalty": 0.0,
-        "history_yield_adjustment": 0.103,
-        "history_status_adjustment": 0.0,
-        "history_eligible": true
-      },
-      "reasons": [
-        "coverage 0/4",
-        "source type Project",
-        "infra: serving/inference, kv-cache, kernel",
-        "opens underrepresented target types",
-        "bridge 7.2"
-      ],
-      "base_priority": 9.197,
-      "eligible": true,
-      "history": {
-        "exact_attempts": 0,
-        "latest": null,
-        "action_key_stats": {
-          "attempts": 68,
-          "statuses": {
-            "partial": 47,
-            "success": 5,
-            "unresolved": 16
-          },
-          "mean_status_value": 0.198,
-          "mean_reward": 2.665,
-          "reward_signal": 0.583,
-          "yield_adjustment": 0.103
-        },
-        "key_yield_adjustment": 0.103,
-        "exact_status_adjustment": 0.0
-      },
-      "operator": "discover",
-      "trigger": {
-        "kind": "bridge",
-        "detail": "bridge_score=7.159"
-      }
-    },
-    {
       "action_id": "community/mindie-agent/awesome-mindie-skills/awesome-mindie-skills::maintainers",
       "action_key": "project:maintainers:person",
       "source": {
@@ -4427,6 +4501,80 @@
       "trigger": {
         "kind": "coverage_gap",
         "detail": "coverage_gap=1.000"
+      }
+    },
+    {
+      "action_id": "community/pegainfer-project/kern/kern::maintainers",
+      "action_key": "project:maintainers:person",
+      "source": {
+        "id": "community/pegainfer-project/kern/kern",
+        "name": "Kern",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "maintainers",
+      "target_families": [
+        "person"
+      ],
+      "strategies": [
+        "governance_maintainers_codeowners",
+        "github_or_gitcode_contributors"
+      ],
+      "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
+      "bucket": "bridge",
+      "priority": 9.296,
+      "cost": 0.9,
+      "coverage": {
+        "existing": 0,
+        "desired": 4,
+        "gap": 1.0
+      },
+      "signals": {
+        "infra_relevance": 4.0,
+        "evidence_quality": 1.3,
+        "url_count": 8,
+        "bridge_score": 7.285,
+        "novelty": 1.0,
+        "frontier_potential": 0.332,
+        "uncertainty": 0.55,
+        "redundancy_penalty": 0.199,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "history_yield_adjustment": 0.103,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "coverage 0/4",
+        "source type Project",
+        "infra: serving/inference, kv-cache, kernel",
+        "opens underrepresented target types",
+        "bridge 7.3"
+      ],
+      "base_priority": 9.193,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 68,
+          "statuses": {
+            "partial": 47,
+            "success": 5,
+            "unresolved": 16
+          },
+          "mean_status_value": 0.198,
+          "mean_reward": 2.665,
+          "reward_signal": 0.583,
+          "yield_adjustment": 0.103
+        },
+        "key_yield_adjustment": 0.103,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "discover",
+      "trigger": {
+        "kind": "bridge",
+        "detail": "bridge_score=7.285"
       }
     },
     {
@@ -5059,7 +5207,7 @@
       ],
       "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
       "bucket": "bridge",
-      "priority": 9.257,
+      "priority": 9.252,
       "cost": 0.9,
       "coverage": {
         "existing": 0,
@@ -5070,11 +5218,11 @@
         "infra_relevance": 4.0,
         "evidence_quality": 1.3,
         "url_count": 5,
-        "bridge_score": 6.809,
+        "bridge_score": 6.935,
         "novelty": 1.0,
-        "frontier_potential": 0.347,
+        "frontier_potential": 0.332,
         "uncertainty": 0.55,
-        "redundancy_penalty": 0.192,
+        "redundancy_penalty": 0.199,
         "distance": null,
         "distance_penalty": 0.0,
         "history_yield_adjustment": 0.103,
@@ -5086,9 +5234,9 @@
         "source type Project",
         "infra: serving/inference, scheduler, kernel",
         "opens underrepresented target types",
-        "bridge 6.8"
+        "bridge 6.9"
       ],
-      "base_priority": 9.154,
+      "base_priority": 9.149,
       "eligible": true,
       "history": {
         "exact_attempts": 0,
@@ -5111,7 +5259,7 @@
       "operator": "discover",
       "trigger": {
         "kind": "bridge",
-        "detail": "bridge_score=6.809"
+        "detail": "bridge_score=6.935"
       }
     },
     {
@@ -5942,11 +6090,11 @@
       }
     },
     {
-      "action_id": "community/cloud-native/Kubernetes-DRA/Kubernetes-DRA::maintainers",
+      "action_id": "community/hyukudan/TensorMeld/TensorMeld::maintainers",
       "action_key": "project:maintainers:person",
       "source": {
-        "id": "community/cloud-native/Kubernetes-DRA/Kubernetes-DRA",
-        "name": "Kubernetes DRA",
+        "id": "community/hyukudan/TensorMeld/TensorMeld",
+        "name": "TensorMeld",
         "type": "project",
         "family": "project"
       },
@@ -5959,8 +6107,8 @@
         "github_or_gitcode_contributors"
       ],
       "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
-      "bucket": "exploration",
-      "priority": 9.096,
+      "bucket": "exploitation",
+      "priority": 9.095,
       "cost": 0.9,
       "coverage": {
         "existing": 0,
@@ -5968,14 +6116,14 @@
         "gap": 1.0
       },
       "signals": {
-        "infra_relevance": 2.75,
-        "evidence_quality": 1.1,
-        "url_count": 2,
-        "bridge_score": 0.0,
+        "infra_relevance": 4.0,
+        "evidence_quality": 1.3,
+        "url_count": 4,
+        "bridge_score": 3.822,
         "novelty": 1.0,
-        "frontier_potential": 1.15,
-        "uncertainty": 0.619,
-        "redundancy_penalty": 0.0,
+        "frontier_potential": 0.514,
+        "uncertainty": 0.55,
+        "redundancy_penalty": 0.129,
         "distance": null,
         "distance_penalty": 0.0,
         "history_yield_adjustment": 0.103,
@@ -5985,10 +6133,10 @@
       "reasons": [
         "coverage 0/4",
         "source type Project",
-        "infra: serving/inference, scheduler, kernel",
+        "infra: serving/inference, kv-cache, scheduler",
         "opens underrepresented target types"
       ],
-      "base_priority": 8.993,
+      "base_priority": 8.992,
       "eligible": true,
       "history": {
         "exact_attempts": 0,
@@ -7144,6 +7292,79 @@
       }
     },
     {
+      "action_id": "community/pegainfer-project/pegastore/pegastore::maintainers",
+      "action_key": "project:maintainers:person",
+      "source": {
+        "id": "community/pegainfer-project/pegastore/pegastore",
+        "name": "pegastore",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "maintainers",
+      "target_families": [
+        "person"
+      ],
+      "strategies": [
+        "governance_maintainers_codeowners",
+        "github_or_gitcode_contributors"
+      ],
+      "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
+      "bucket": "exploitation",
+      "priority": 8.983,
+      "cost": 0.9,
+      "coverage": {
+        "existing": 0,
+        "desired": 4,
+        "gap": 1.0
+      },
+      "signals": {
+        "infra_relevance": 2.85,
+        "evidence_quality": 1.3,
+        "url_count": 3,
+        "bridge_score": 3.822,
+        "novelty": 1.0,
+        "frontier_potential": 0.514,
+        "uncertainty": 0.55,
+        "redundancy_penalty": 0.129,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "history_yield_adjustment": 0.103,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "coverage 0/4",
+        "source type Project",
+        "infra: kv-cache, kernel, ascend",
+        "opens underrepresented target types"
+      ],
+      "base_priority": 8.88,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 68,
+          "statuses": {
+            "partial": 47,
+            "success": 5,
+            "unresolved": 16
+          },
+          "mean_status_value": 0.198,
+          "mean_reward": 2.665,
+          "reward_signal": 0.583,
+          "yield_adjustment": 0.103
+        },
+        "key_yield_adjustment": 0.103,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "discover",
+      "trigger": {
+        "kind": "coverage_gap",
+        "detail": "coverage_gap=1.000"
+      }
+    },
+    {
       "action_id": "community/NVIDIA/Model-Optimizer/Model-Optimizer::maintainers",
       "action_key": "project:maintainers:person",
       "source": {
@@ -7215,6 +7436,79 @@
       "trigger": {
         "kind": "bridge",
         "detail": "bridge_score=6.350"
+      }
+    },
+    {
+      "action_id": "community/cloud-native/Kubernetes-DRA/Kubernetes-DRA::maintainers",
+      "action_key": "project:maintainers:person",
+      "source": {
+        "id": "community/cloud-native/Kubernetes-DRA/Kubernetes-DRA",
+        "name": "Kubernetes DRA",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "maintainers",
+      "target_families": [
+        "person"
+      ],
+      "strategies": [
+        "governance_maintainers_codeowners",
+        "github_or_gitcode_contributors"
+      ],
+      "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
+      "bucket": "exploration",
+      "priority": 8.962,
+      "cost": 0.9,
+      "coverage": {
+        "existing": 0,
+        "desired": 4,
+        "gap": 1.0
+      },
+      "signals": {
+        "infra_relevance": 2.75,
+        "evidence_quality": 1.1,
+        "url_count": 2,
+        "bridge_score": 3.085,
+        "novelty": 1.0,
+        "frontier_potential": 0.664,
+        "uncertainty": 0.619,
+        "redundancy_penalty": 0.088,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "history_yield_adjustment": 0.103,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "coverage 0/4",
+        "source type Project",
+        "infra: serving/inference, scheduler, kernel",
+        "opens underrepresented target types"
+      ],
+      "base_priority": 8.859,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 68,
+          "statuses": {
+            "partial": 47,
+            "success": 5,
+            "unresolved": 16
+          },
+          "mean_status_value": 0.198,
+          "mean_reward": 2.665,
+          "reward_signal": 0.583,
+          "yield_adjustment": 0.103
+        },
+        "key_yield_adjustment": 0.103,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "discover",
+      "trigger": {
+        "kind": "coverage_gap",
+        "detail": "coverage_gap=1.000"
       }
     },
     {
@@ -9722,83 +10016,6 @@
       }
     },
     {
-      "action_id": "community/qhy991/EngineTailor/EngineTailor::originating_org",
-      "action_key": "project:originating_org:company+school+research+community+team",
-      "source": {
-        "id": "community/qhy991/EngineTailor/EngineTailor",
-        "name": "EngineTailor",
-        "type": "project",
-        "family": "project"
-      },
-      "relation": "originating_org",
-      "target_families": [
-        "company",
-        "school",
-        "research",
-        "community",
-        "team"
-      ],
-      "strategies": [
-        "official_repository_org",
-        "project_docs_or_announcement"
-      ],
-      "write_hint": "Distinguish origin/core governance from downstream usage, integration, or sponsorship.",
-      "bucket": "bridge",
-      "priority": 8.473,
-      "cost": 1.0,
-      "coverage": {
-        "existing": 0,
-        "desired": 1,
-        "gap": 1.0
-      },
-      "signals": {
-        "infra_relevance": 4.0,
-        "evidence_quality": 1.3,
-        "url_count": 10,
-        "bridge_score": 10.424,
-        "novelty": 1.0,
-        "frontier_potential": 0.24,
-        "uncertainty": 0.55,
-        "redundancy_penalty": 0.251,
-        "distance": null,
-        "distance_penalty": 0.0,
-        "history_yield_adjustment": 0.192,
-        "history_status_adjustment": 0.0,
-        "history_eligible": true
-      },
-      "reasons": [
-        "coverage 0/1",
-        "source type Project",
-        "infra: serving/inference, kernel, distributed",
-        "opens underrepresented target types",
-        "bridge 10.4"
-      ],
-      "base_priority": 8.281,
-      "eligible": true,
-      "history": {
-        "exact_attempts": 0,
-        "latest": null,
-        "action_key_stats": {
-          "attempts": 10,
-          "statuses": {
-            "partial": 8,
-            "success": 2
-          },
-          "mean_status_value": 0.48,
-          "mean_reward": 3.9,
-          "reward_signal": 0.751,
-          "yield_adjustment": 0.192
-        },
-        "key_yield_adjustment": 0.192,
-        "exact_status_adjustment": 0.0
-      },
-      "operator": "discover",
-      "trigger": {
-        "kind": "bridge",
-        "detail": "bridge_score=10.424"
-      }
-    },
-    {
       "action_id": "community/OpenBMB/ForgeKernel/ForgeKernel::originating_org",
       "action_key": "project:originating_org:company+school+research+community+team",
       "source": {
@@ -12001,83 +12218,6 @@
       }
     },
     {
-      "action_id": "community/InferMatrixLab/InferRSI/InferRSI::originating_org",
-      "action_key": "project:originating_org:company+school+research+community+team",
-      "source": {
-        "id": "community/InferMatrixLab/InferRSI/InferRSI",
-        "name": "InferRSI",
-        "type": "project",
-        "family": "project"
-      },
-      "relation": "originating_org",
-      "target_families": [
-        "company",
-        "school",
-        "research",
-        "community",
-        "team"
-      ],
-      "strategies": [
-        "official_repository_org",
-        "project_docs_or_announcement"
-      ],
-      "write_hint": "Distinguish origin/core governance from downstream usage, integration, or sponsorship.",
-      "bucket": "bridge",
-      "priority": 8.285,
-      "cost": 1.0,
-      "coverage": {
-        "existing": 0,
-        "desired": 1,
-        "gap": 1.0
-      },
-      "signals": {
-        "infra_relevance": 3.6,
-        "evidence_quality": 1.3,
-        "url_count": 9,
-        "bridge_score": 7.635,
-        "novelty": 1.0,
-        "frontier_potential": 0.332,
-        "uncertainty": 0.55,
-        "redundancy_penalty": 0.199,
-        "distance": null,
-        "distance_penalty": 0.0,
-        "history_yield_adjustment": 0.192,
-        "history_status_adjustment": 0.0,
-        "history_eligible": true
-      },
-      "reasons": [
-        "coverage 0/1",
-        "source type Project",
-        "infra: serving/inference, scheduler, distributed",
-        "opens underrepresented target types",
-        "bridge 7.6"
-      ],
-      "base_priority": 8.093,
-      "eligible": true,
-      "history": {
-        "exact_attempts": 0,
-        "latest": null,
-        "action_key_stats": {
-          "attempts": 10,
-          "statuses": {
-            "partial": 8,
-            "success": 2
-          },
-          "mean_status_value": 0.48,
-          "mean_reward": 3.9,
-          "reward_signal": 0.751,
-          "yield_adjustment": 0.192
-        },
-        "key_yield_adjustment": 0.192,
-        "exact_status_adjustment": 0.0
-      },
-      "operator": "discover",
-      "trigger": {
-        "kind": "bridge",
-        "detail": "bridge_score=7.635"
-      }
-    },
-    {
       "action_id": "community/Ascend/msagent/msAgent::originating_org",
       "action_key": "project:originating_org:company+school+research+community+team",
       "source": {
@@ -12241,6 +12381,83 @@
         "unresolved_dimensions": [
           "maintainer_governance"
         ]
+      }
+    },
+    {
+      "action_id": "community/InferMatrixLab/InferRSI/InferRSI::originating_org",
+      "action_key": "project:originating_org:company+school+research+community+team",
+      "source": {
+        "id": "community/InferMatrixLab/InferRSI/InferRSI",
+        "name": "InferRSI",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "originating_org",
+      "target_families": [
+        "company",
+        "school",
+        "research",
+        "community",
+        "team"
+      ],
+      "strategies": [
+        "official_repository_org",
+        "project_docs_or_announcement"
+      ],
+      "write_hint": "Distinguish origin/core governance from downstream usage, integration, or sponsorship.",
+      "bucket": "bridge",
+      "priority": 8.281,
+      "cost": 1.0,
+      "coverage": {
+        "existing": 0,
+        "desired": 1,
+        "gap": 1.0
+      },
+      "signals": {
+        "infra_relevance": 3.6,
+        "evidence_quality": 1.3,
+        "url_count": 9,
+        "bridge_score": 7.75,
+        "novelty": 1.0,
+        "frontier_potential": 0.319,
+        "uncertainty": 0.55,
+        "redundancy_penalty": 0.205,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "history_yield_adjustment": 0.192,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "coverage 0/1",
+        "source type Project",
+        "infra: serving/inference, scheduler, distributed",
+        "opens underrepresented target types",
+        "bridge 7.8"
+      ],
+      "base_priority": 8.089,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 10,
+          "statuses": {
+            "partial": 8,
+            "success": 2
+          },
+          "mean_status_value": 0.48,
+          "mean_reward": 3.9,
+          "reward_signal": 0.751,
+          "yield_adjustment": 0.192
+        },
+        "key_yield_adjustment": 0.192,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "discover",
+      "trigger": {
+        "kind": "bridge",
+        "detail": "bridge_score=7.750"
       }
     },
     {
@@ -12577,83 +12794,6 @@
       }
     },
     {
-      "action_id": "community/open-agent-infra/RSInfer/RSInfer::originating_org",
-      "action_key": "project:originating_org:company+school+research+community+team",
-      "source": {
-        "id": "community/open-agent-infra/RSInfer/RSInfer",
-        "name": "RSInfer",
-        "type": "project",
-        "family": "project"
-      },
-      "relation": "originating_org",
-      "target_families": [
-        "company",
-        "school",
-        "research",
-        "community",
-        "team"
-      ],
-      "strategies": [
-        "official_repository_org",
-        "project_docs_or_announcement"
-      ],
-      "write_hint": "Distinguish origin/core governance from downstream usage, integration, or sponsorship.",
-      "bucket": "bridge",
-      "priority": 8.263,
-      "cost": 1.0,
-      "coverage": {
-        "existing": 0,
-        "desired": 1,
-        "gap": 1.0
-      },
-      "signals": {
-        "infra_relevance": 4.0,
-        "evidence_quality": 1.3,
-        "url_count": 10,
-        "bridge_score": 6.87,
-        "novelty": 1.0,
-        "frontier_potential": 0.383,
-        "uncertainty": 0.55,
-        "redundancy_penalty": 0.176,
-        "distance": null,
-        "distance_penalty": 0.0,
-        "history_yield_adjustment": 0.192,
-        "history_status_adjustment": 0.0,
-        "history_eligible": true
-      },
-      "reasons": [
-        "coverage 0/1",
-        "source type Project",
-        "infra: serving/inference, kv-cache, scheduler",
-        "opens underrepresented target types",
-        "bridge 6.9"
-      ],
-      "base_priority": 8.071,
-      "eligible": true,
-      "history": {
-        "exact_attempts": 0,
-        "latest": null,
-        "action_key_stats": {
-          "attempts": 10,
-          "statuses": {
-            "partial": 8,
-            "success": 2
-          },
-          "mean_status_value": 0.48,
-          "mean_reward": 3.9,
-          "reward_signal": 0.751,
-          "yield_adjustment": 0.192
-        },
-        "key_yield_adjustment": 0.192,
-        "exact_status_adjustment": 0.0
-      },
-      "operator": "discover",
-      "trigger": {
-        "kind": "bridge",
-        "detail": "bridge_score=6.870"
-      }
-    },
-    {
       "action_id": "community/Ascend/msmodeling/msModeling::originating_org",
       "action_key": "project:originating_org:company+school+research+community+team",
       "source": {
@@ -12884,6 +13024,83 @@
       }
     },
     {
+      "action_id": "community/open-agent-infra/RSInfer/RSInfer::originating_org",
+      "action_key": "project:originating_org:company+school+research+community+team",
+      "source": {
+        "id": "community/open-agent-infra/RSInfer/RSInfer",
+        "name": "RSInfer",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "originating_org",
+      "target_families": [
+        "company",
+        "school",
+        "research",
+        "community",
+        "team"
+      ],
+      "strategies": [
+        "official_repository_org",
+        "project_docs_or_announcement"
+      ],
+      "write_hint": "Distinguish origin/core governance from downstream usage, integration, or sponsorship.",
+      "bucket": "bridge",
+      "priority": 8.256,
+      "cost": 1.0,
+      "coverage": {
+        "existing": 0,
+        "desired": 1,
+        "gap": 1.0
+      },
+      "signals": {
+        "infra_relevance": 4.0,
+        "evidence_quality": 1.3,
+        "url_count": 10,
+        "bridge_score": 7.022,
+        "novelty": 1.0,
+        "frontier_potential": 0.364,
+        "uncertainty": 0.55,
+        "redundancy_penalty": 0.184,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "history_yield_adjustment": 0.192,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "coverage 0/1",
+        "source type Project",
+        "infra: serving/inference, kv-cache, scheduler",
+        "opens underrepresented target types",
+        "bridge 7.0"
+      ],
+      "base_priority": 8.064,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 10,
+          "statuses": {
+            "partial": 8,
+            "success": 2
+          },
+          "mean_status_value": 0.48,
+          "mean_reward": 3.9,
+          "reward_signal": 0.751,
+          "yield_adjustment": 0.192
+        },
+        "key_yield_adjustment": 0.192,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "discover",
+      "trigger": {
+        "kind": "bridge",
+        "detail": "bridge_score=7.022"
+      }
+    },
+    {
       "action_id": "community/mindie-agent/awesome-mindie-skills/awesome-mindie-skills::originating_org",
       "action_key": "project:originating_org:company+school+research+community+team",
       "source": {
@@ -12960,83 +13177,6 @@
       }
     },
     {
-      "action_id": "community/pegainfer-project/kern/kern::originating_org",
-      "action_key": "project:originating_org:company+school+research+community+team",
-      "source": {
-        "id": "community/pegainfer-project/kern/kern",
-        "name": "Kern",
-        "type": "project",
-        "family": "project"
-      },
-      "relation": "originating_org",
-      "target_families": [
-        "company",
-        "school",
-        "research",
-        "community",
-        "team"
-      ],
-      "strategies": [
-        "official_repository_org",
-        "project_docs_or_announcement"
-      ],
-      "write_hint": "Distinguish origin/core governance from downstream usage, integration, or sponsorship.",
-      "bucket": "bridge",
-      "priority": 8.25,
-      "cost": 1.0,
-      "coverage": {
-        "existing": 0,
-        "desired": 1,
-        "gap": 1.0
-      },
-      "signals": {
-        "infra_relevance": 4.0,
-        "evidence_quality": 1.3,
-        "url_count": 8,
-        "bridge_score": 7.159,
-        "novelty": 1.0,
-        "frontier_potential": 0.347,
-        "uncertainty": 0.55,
-        "redundancy_penalty": 0.192,
-        "distance": null,
-        "distance_penalty": 0.0,
-        "history_yield_adjustment": 0.192,
-        "history_status_adjustment": 0.0,
-        "history_eligible": true
-      },
-      "reasons": [
-        "coverage 0/1",
-        "source type Project",
-        "infra: serving/inference, kv-cache, kernel",
-        "opens underrepresented target types",
-        "bridge 7.2"
-      ],
-      "base_priority": 8.058,
-      "eligible": true,
-      "history": {
-        "exact_attempts": 0,
-        "latest": null,
-        "action_key_stats": {
-          "attempts": 10,
-          "statuses": {
-            "partial": 8,
-            "success": 2
-          },
-          "mean_status_value": 0.48,
-          "mean_reward": 3.9,
-          "reward_signal": 0.751,
-          "yield_adjustment": 0.192
-        },
-        "key_yield_adjustment": 0.192,
-        "exact_status_adjustment": 0.0
-      },
-      "operator": "discover",
-      "trigger": {
-        "kind": "bridge",
-        "detail": "bridge_score=7.159"
-      }
-    },
-    {
       "action_id": "community/kaistmm/OmniKVQuant/OmniKVQuant::originating_org",
       "action_key": "project:originating_org:company+school+research+community+team",
       "source": {
@@ -13110,6 +13250,83 @@
       "trigger": {
         "kind": "coverage_gap",
         "detail": "coverage_gap=1.000"
+      }
+    },
+    {
+      "action_id": "community/pegainfer-project/kern/kern::originating_org",
+      "action_key": "project:originating_org:company+school+research+community+team",
+      "source": {
+        "id": "community/pegainfer-project/kern/kern",
+        "name": "Kern",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "originating_org",
+      "target_families": [
+        "company",
+        "school",
+        "research",
+        "community",
+        "team"
+      ],
+      "strategies": [
+        "official_repository_org",
+        "project_docs_or_announcement"
+      ],
+      "write_hint": "Distinguish origin/core governance from downstream usage, integration, or sponsorship.",
+      "bucket": "bridge",
+      "priority": 8.246,
+      "cost": 1.0,
+      "coverage": {
+        "existing": 0,
+        "desired": 1,
+        "gap": 1.0
+      },
+      "signals": {
+        "infra_relevance": 4.0,
+        "evidence_quality": 1.3,
+        "url_count": 8,
+        "bridge_score": 7.285,
+        "novelty": 1.0,
+        "frontier_potential": 0.332,
+        "uncertainty": 0.55,
+        "redundancy_penalty": 0.199,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "history_yield_adjustment": 0.192,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "coverage 0/1",
+        "source type Project",
+        "infra: serving/inference, kv-cache, kernel",
+        "opens underrepresented target types",
+        "bridge 7.3"
+      ],
+      "base_priority": 8.054,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 10,
+          "statuses": {
+            "partial": 8,
+            "success": 2
+          },
+          "mean_status_value": 0.48,
+          "mean_reward": 3.9,
+          "reward_signal": 0.751,
+          "yield_adjustment": 0.192
+        },
+        "key_yield_adjustment": 0.192,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "discover",
+      "trigger": {
+        "kind": "bridge",
+        "detail": "bridge_score=7.285"
       }
     },
     {
@@ -13664,83 +13881,6 @@
       }
     },
     {
-      "action_id": "community/redai-studio/RedRSI-Serve/RedRSI-Serve::originating_org",
-      "action_key": "project:originating_org:company+school+research+community+team",
-      "source": {
-        "id": "community/redai-studio/RedRSI-Serve/RedRSI-Serve",
-        "name": "RedRSI-Serve",
-        "type": "project",
-        "family": "project"
-      },
-      "relation": "originating_org",
-      "target_families": [
-        "company",
-        "school",
-        "research",
-        "community",
-        "team"
-      ],
-      "strategies": [
-        "official_repository_org",
-        "project_docs_or_announcement"
-      ],
-      "write_hint": "Distinguish origin/core governance from downstream usage, integration, or sponsorship.",
-      "bucket": "bridge",
-      "priority": 8.211,
-      "cost": 1.0,
-      "coverage": {
-        "existing": 0,
-        "desired": 1,
-        "gap": 1.0
-      },
-      "signals": {
-        "infra_relevance": 4.0,
-        "evidence_quality": 1.3,
-        "url_count": 5,
-        "bridge_score": 6.809,
-        "novelty": 1.0,
-        "frontier_potential": 0.347,
-        "uncertainty": 0.55,
-        "redundancy_penalty": 0.192,
-        "distance": null,
-        "distance_penalty": 0.0,
-        "history_yield_adjustment": 0.192,
-        "history_status_adjustment": 0.0,
-        "history_eligible": true
-      },
-      "reasons": [
-        "coverage 0/1",
-        "source type Project",
-        "infra: serving/inference, scheduler, kernel",
-        "opens underrepresented target types",
-        "bridge 6.8"
-      ],
-      "base_priority": 8.019,
-      "eligible": true,
-      "history": {
-        "exact_attempts": 0,
-        "latest": null,
-        "action_key_stats": {
-          "attempts": 10,
-          "statuses": {
-            "partial": 8,
-            "success": 2
-          },
-          "mean_status_value": 0.48,
-          "mean_reward": 3.9,
-          "reward_signal": 0.751,
-          "yield_adjustment": 0.192
-        },
-        "key_yield_adjustment": 0.192,
-        "exact_status_adjustment": 0.0
-      },
-      "operator": "discover",
-      "trigger": {
-        "kind": "bridge",
-        "detail": "bridge_score=6.809"
-      }
-    },
-    {
       "action_id": "community/Gxj230958/TritonAscendBench/TritonAscendBench::originating_org",
       "action_key": "project:originating_org:company+school+research+community+team",
       "source": {
@@ -13814,6 +13954,83 @@
       "trigger": {
         "kind": "coverage_gap",
         "detail": "coverage_gap=1.000"
+      }
+    },
+    {
+      "action_id": "community/redai-studio/RedRSI-Serve/RedRSI-Serve::originating_org",
+      "action_key": "project:originating_org:company+school+research+community+team",
+      "source": {
+        "id": "community/redai-studio/RedRSI-Serve/RedRSI-Serve",
+        "name": "RedRSI-Serve",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "originating_org",
+      "target_families": [
+        "company",
+        "school",
+        "research",
+        "community",
+        "team"
+      ],
+      "strategies": [
+        "official_repository_org",
+        "project_docs_or_announcement"
+      ],
+      "write_hint": "Distinguish origin/core governance from downstream usage, integration, or sponsorship.",
+      "bucket": "bridge",
+      "priority": 8.206,
+      "cost": 1.0,
+      "coverage": {
+        "existing": 0,
+        "desired": 1,
+        "gap": 1.0
+      },
+      "signals": {
+        "infra_relevance": 4.0,
+        "evidence_quality": 1.3,
+        "url_count": 5,
+        "bridge_score": 6.935,
+        "novelty": 1.0,
+        "frontier_potential": 0.332,
+        "uncertainty": 0.55,
+        "redundancy_penalty": 0.199,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "history_yield_adjustment": 0.192,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "coverage 0/1",
+        "source type Project",
+        "infra: serving/inference, scheduler, kernel",
+        "opens underrepresented target types",
+        "bridge 6.9"
+      ],
+      "base_priority": 8.014,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 10,
+          "statuses": {
+            "partial": 8,
+            "success": 2
+          },
+          "mean_status_value": 0.48,
+          "mean_reward": 3.9,
+          "reward_signal": 0.751,
+          "yield_adjustment": 0.192
+        },
+        "key_yield_adjustment": 0.192,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "discover",
+      "trigger": {
+        "kind": "bridge",
+        "detail": "bridge_score=6.935"
       }
     },
     {
@@ -14044,79 +14261,6 @@
       "trigger": {
         "kind": "bridge",
         "detail": "bridge_score=6.520"
-      }
-    },
-    {
-      "action_id": "community/kai-scheduler/KAI-Scheduler/KAI-Scheduler::maintainers",
-      "action_key": "project:maintainers:person",
-      "source": {
-        "id": "community/kai-scheduler/KAI-Scheduler/KAI-Scheduler",
-        "name": "KAI-Scheduler",
-        "type": "project",
-        "family": "project"
-      },
-      "relation": "maintainers",
-      "target_families": [
-        "person"
-      ],
-      "strategies": [
-        "governance_maintainers_codeowners",
-        "github_or_gitcode_contributors"
-      ],
-      "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
-      "bucket": "exploration",
-      "priority": 8.192,
-      "cost": 0.9,
-      "coverage": {
-        "existing": 0,
-        "desired": 4,
-        "gap": 1.0
-      },
-      "signals": {
-        "infra_relevance": 1.6,
-        "evidence_quality": 0.8,
-        "url_count": 1,
-        "bridge_score": 0.0,
-        "novelty": 1.0,
-        "frontier_potential": 1.15,
-        "uncertainty": 0.723,
-        "redundancy_penalty": 0.0,
-        "distance": null,
-        "distance_penalty": 0.0,
-        "history_yield_adjustment": 0.103,
-        "history_status_adjustment": 0.0,
-        "history_eligible": true
-      },
-      "reasons": [
-        "coverage 0/4",
-        "source type Project",
-        "infra: scheduler, distributed",
-        "opens underrepresented target types"
-      ],
-      "base_priority": 8.089,
-      "eligible": true,
-      "history": {
-        "exact_attempts": 0,
-        "latest": null,
-        "action_key_stats": {
-          "attempts": 68,
-          "statuses": {
-            "partial": 47,
-            "success": 5,
-            "unresolved": 16
-          },
-          "mean_status_value": 0.198,
-          "mean_reward": 2.665,
-          "reward_signal": 0.583,
-          "yield_adjustment": 0.103
-        },
-        "key_yield_adjustment": 0.103,
-        "exact_status_adjustment": 0.0
-      },
-      "operator": "discover",
-      "trigger": {
-        "kind": "coverage_gap",
-        "detail": "coverage_gap=1.000"
       }
     },
     {
@@ -14547,6 +14691,79 @@
       "trigger": {
         "kind": "bridge",
         "detail": "bridge_score=8.422"
+      }
+    },
+    {
+      "action_id": "community/kai-scheduler/KAI-Scheduler/KAI-Scheduler::maintainers",
+      "action_key": "project:maintainers:person",
+      "source": {
+        "id": "community/kai-scheduler/KAI-Scheduler/KAI-Scheduler",
+        "name": "KAI-Scheduler",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "maintainers",
+      "target_families": [
+        "person"
+      ],
+      "strategies": [
+        "governance_maintainers_codeowners",
+        "github_or_gitcode_contributors"
+      ],
+      "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
+      "bucket": "exploration",
+      "priority": 8.15,
+      "cost": 0.9,
+      "coverage": {
+        "existing": 0,
+        "desired": 4,
+        "gap": 1.0
+      },
+      "signals": {
+        "infra_relevance": 1.6,
+        "evidence_quality": 0.8,
+        "url_count": 1,
+        "bridge_score": 2.5,
+        "novelty": 1.0,
+        "frontier_potential": 0.813,
+        "uncertainty": 0.723,
+        "redundancy_penalty": 0.055,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "history_yield_adjustment": 0.103,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "coverage 0/4",
+        "source type Project",
+        "infra: scheduler, distributed",
+        "opens underrepresented target types"
+      ],
+      "base_priority": 8.047,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 68,
+          "statuses": {
+            "partial": 47,
+            "success": 5,
+            "unresolved": 16
+          },
+          "mean_status_value": 0.198,
+          "mean_reward": 2.665,
+          "reward_signal": 0.583,
+          "yield_adjustment": 0.103
+        },
+        "key_yield_adjustment": 0.103,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "discover",
+      "trigger": {
+        "kind": "coverage_gap",
+        "detail": "coverage_gap=1.000"
       }
     },
     {
@@ -15214,82 +15431,6 @@
       }
     },
     {
-      "action_id": "community/cloud-native/Kubernetes-DRA/Kubernetes-DRA::originating_org",
-      "action_key": "project:originating_org:company+school+research+community+team",
-      "source": {
-        "id": "community/cloud-native/Kubernetes-DRA/Kubernetes-DRA",
-        "name": "Kubernetes DRA",
-        "type": "project",
-        "family": "project"
-      },
-      "relation": "originating_org",
-      "target_families": [
-        "company",
-        "school",
-        "research",
-        "community",
-        "team"
-      ],
-      "strategies": [
-        "official_repository_org",
-        "project_docs_or_announcement"
-      ],
-      "write_hint": "Distinguish origin/core governance from downstream usage, integration, or sponsorship.",
-      "bucket": "exploration",
-      "priority": 8.086,
-      "cost": 1.0,
-      "coverage": {
-        "existing": 0,
-        "desired": 1,
-        "gap": 1.0
-      },
-      "signals": {
-        "infra_relevance": 2.75,
-        "evidence_quality": 1.1,
-        "url_count": 2,
-        "bridge_score": 0.0,
-        "novelty": 1.0,
-        "frontier_potential": 1.15,
-        "uncertainty": 0.619,
-        "redundancy_penalty": 0.0,
-        "distance": null,
-        "distance_penalty": 0.0,
-        "history_yield_adjustment": 0.192,
-        "history_status_adjustment": 0.0,
-        "history_eligible": true
-      },
-      "reasons": [
-        "coverage 0/1",
-        "source type Project",
-        "infra: serving/inference, scheduler, kernel",
-        "opens underrepresented target types"
-      ],
-      "base_priority": 7.894,
-      "eligible": true,
-      "history": {
-        "exact_attempts": 0,
-        "latest": null,
-        "action_key_stats": {
-          "attempts": 10,
-          "statuses": {
-            "partial": 8,
-            "success": 2
-          },
-          "mean_status_value": 0.48,
-          "mean_reward": 3.9,
-          "reward_signal": 0.751,
-          "yield_adjustment": 0.192
-        },
-        "key_yield_adjustment": 0.192,
-        "exact_status_adjustment": 0.0
-      },
-      "operator": "discover",
-      "trigger": {
-        "kind": "coverage_gap",
-        "detail": "coverage_gap=1.000"
-      }
-    },
-    {
       "action_id": "university/UC San Diego/Hao AI Lab::key_people",
       "action_key": "research:key_people:person",
       "source": {
@@ -15360,6 +15501,82 @@
       "trigger": {
         "kind": "bridge",
         "detail": "bridge_score=6.985"
+      }
+    },
+    {
+      "action_id": "community/hyukudan/TensorMeld/TensorMeld::originating_org",
+      "action_key": "project:originating_org:company+school+research+community+team",
+      "source": {
+        "id": "community/hyukudan/TensorMeld/TensorMeld",
+        "name": "TensorMeld",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "originating_org",
+      "target_families": [
+        "company",
+        "school",
+        "research",
+        "community",
+        "team"
+      ],
+      "strategies": [
+        "official_repository_org",
+        "project_docs_or_announcement"
+      ],
+      "write_hint": "Distinguish origin/core governance from downstream usage, integration, or sponsorship.",
+      "bucket": "exploitation",
+      "priority": 8.072,
+      "cost": 1.0,
+      "coverage": {
+        "existing": 0,
+        "desired": 1,
+        "gap": 1.0
+      },
+      "signals": {
+        "infra_relevance": 4.0,
+        "evidence_quality": 1.3,
+        "url_count": 4,
+        "bridge_score": 3.822,
+        "novelty": 1.0,
+        "frontier_potential": 0.514,
+        "uncertainty": 0.55,
+        "redundancy_penalty": 0.129,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "history_yield_adjustment": 0.192,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "coverage 0/1",
+        "source type Project",
+        "infra: serving/inference, kv-cache, scheduler",
+        "opens underrepresented target types"
+      ],
+      "base_priority": 7.88,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 10,
+          "statuses": {
+            "partial": 8,
+            "success": 2
+          },
+          "mean_status_value": 0.48,
+          "mean_reward": 3.9,
+          "reward_signal": 0.751,
+          "yield_adjustment": 0.192
+        },
+        "key_yield_adjustment": 0.192,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "discover",
+      "trigger": {
+        "kind": "coverage_gap",
+        "detail": "coverage_gap=1.000"
       }
     },
     {
@@ -16534,6 +16751,82 @@
       }
     },
     {
+      "action_id": "community/pegainfer-project/pegastore/pegastore::originating_org",
+      "action_key": "project:originating_org:company+school+research+community+team",
+      "source": {
+        "id": "community/pegainfer-project/pegastore/pegastore",
+        "name": "pegastore",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "originating_org",
+      "target_families": [
+        "company",
+        "school",
+        "research",
+        "community",
+        "team"
+      ],
+      "strategies": [
+        "official_repository_org",
+        "project_docs_or_announcement"
+      ],
+      "write_hint": "Distinguish origin/core governance from downstream usage, integration, or sponsorship.",
+      "bucket": "exploitation",
+      "priority": 7.971,
+      "cost": 1.0,
+      "coverage": {
+        "existing": 0,
+        "desired": 1,
+        "gap": 1.0
+      },
+      "signals": {
+        "infra_relevance": 2.85,
+        "evidence_quality": 1.3,
+        "url_count": 3,
+        "bridge_score": 3.822,
+        "novelty": 1.0,
+        "frontier_potential": 0.514,
+        "uncertainty": 0.55,
+        "redundancy_penalty": 0.129,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "history_yield_adjustment": 0.192,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "coverage 0/1",
+        "source type Project",
+        "infra: kv-cache, kernel, ascend",
+        "opens underrepresented target types"
+      ],
+      "base_priority": 7.779,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 10,
+          "statuses": {
+            "partial": 8,
+            "success": 2
+          },
+          "mean_status_value": 0.48,
+          "mean_reward": 3.9,
+          "reward_signal": 0.751,
+          "yield_adjustment": 0.192
+        },
+        "key_yield_adjustment": 0.192,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "discover",
+      "trigger": {
+        "kind": "coverage_gap",
+        "detail": "coverage_gap=1.000"
+      }
+    },
+    {
       "action_id": "community/kvcache-ai/Mooncake/Aionw::affiliation",
       "action_key": "person:affiliation:company+school+research+team",
       "source": {
@@ -16731,6 +17024,82 @@
         "unresolved_dimensions": [
           "current_affiliation"
         ]
+      }
+    },
+    {
+      "action_id": "community/cloud-native/Kubernetes-DRA/Kubernetes-DRA::originating_org",
+      "action_key": "project:originating_org:company+school+research+community+team",
+      "source": {
+        "id": "community/cloud-native/Kubernetes-DRA/Kubernetes-DRA",
+        "name": "Kubernetes DRA",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "originating_org",
+      "target_families": [
+        "company",
+        "school",
+        "research",
+        "community",
+        "team"
+      ],
+      "strategies": [
+        "official_repository_org",
+        "project_docs_or_announcement"
+      ],
+      "write_hint": "Distinguish origin/core governance from downstream usage, integration, or sponsorship.",
+      "bucket": "exploration",
+      "priority": 7.956,
+      "cost": 1.0,
+      "coverage": {
+        "existing": 0,
+        "desired": 1,
+        "gap": 1.0
+      },
+      "signals": {
+        "infra_relevance": 2.75,
+        "evidence_quality": 1.1,
+        "url_count": 2,
+        "bridge_score": 3.085,
+        "novelty": 1.0,
+        "frontier_potential": 0.664,
+        "uncertainty": 0.619,
+        "redundancy_penalty": 0.088,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "history_yield_adjustment": 0.192,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "coverage 0/1",
+        "source type Project",
+        "infra: serving/inference, scheduler, kernel",
+        "opens underrepresented target types"
+      ],
+      "base_priority": 7.764,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 10,
+          "statuses": {
+            "partial": 8,
+            "success": 2
+          },
+          "mean_status_value": 0.48,
+          "mean_reward": 3.9,
+          "reward_signal": 0.751,
+          "yield_adjustment": 0.192
+        },
+        "key_yield_adjustment": 0.192,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "discover",
+      "trigger": {
+        "kind": "coverage_gap",
+        "detail": "coverage_gap=1.000"
       }
     },
     {
@@ -19707,79 +20076,6 @@
       }
     },
     {
-      "action_id": "community/kubernetes-sigs/Kueue/Kueue::maintainers",
-      "action_key": "project:maintainers:person",
-      "source": {
-        "id": "community/kubernetes-sigs/Kueue/Kueue",
-        "name": "Kueue",
-        "type": "project",
-        "family": "project"
-      },
-      "relation": "maintainers",
-      "target_families": [
-        "person"
-      ],
-      "strategies": [
-        "governance_maintainers_codeowners",
-        "github_or_gitcode_contributors"
-      ],
-      "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
-      "bucket": "exploration",
-      "priority": 7.671,
-      "cost": 0.9,
-      "coverage": {
-        "existing": 0,
-        "desired": 4,
-        "gap": 1.0
-      },
-      "signals": {
-        "infra_relevance": 0.85,
-        "evidence_quality": 1.1,
-        "url_count": 2,
-        "bridge_score": 0.0,
-        "novelty": 1.0,
-        "frontier_potential": 1.15,
-        "uncertainty": 0.619,
-        "redundancy_penalty": 0.0,
-        "distance": null,
-        "distance_penalty": 0.0,
-        "history_yield_adjustment": 0.103,
-        "history_status_adjustment": 0.0,
-        "history_eligible": true
-      },
-      "reasons": [
-        "coverage 0/4",
-        "source type Project",
-        "infra: scheduler",
-        "opens underrepresented target types"
-      ],
-      "base_priority": 7.568,
-      "eligible": true,
-      "history": {
-        "exact_attempts": 0,
-        "latest": null,
-        "action_key_stats": {
-          "attempts": 68,
-          "statuses": {
-            "partial": 47,
-            "success": 5,
-            "unresolved": 16
-          },
-          "mean_status_value": 0.198,
-          "mean_reward": 2.665,
-          "reward_signal": 0.583,
-          "yield_adjustment": 0.103
-        },
-        "key_yield_adjustment": 0.103,
-        "exact_status_adjustment": 0.0
-      },
-      "operator": "discover",
-      "trigger": {
-        "kind": "coverage_gap",
-        "detail": "coverage_gap=1.000"
-      }
-    },
-    {
       "action_id": "community/flagos-ai/vllm-plugin-FL/vllm-plugin-FL::maintainers",
       "action_key": "project:maintainers:person",
       "source": {
@@ -21067,6 +21363,79 @@
         "unresolved_dimensions": [
           "project_relevance_and_direct_relation"
         ]
+      }
+    },
+    {
+      "action_id": "community/kubernetes-sigs/Kueue/Kueue::maintainers",
+      "action_key": "project:maintainers:person",
+      "source": {
+        "id": "community/kubernetes-sigs/Kueue/Kueue",
+        "name": "Kueue",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "maintainers",
+      "target_families": [
+        "person"
+      ],
+      "strategies": [
+        "governance_maintainers_codeowners",
+        "github_or_gitcode_contributors"
+      ],
+      "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
+      "bucket": "exploration",
+      "priority": 7.537,
+      "cost": 0.9,
+      "coverage": {
+        "existing": 0,
+        "desired": 4,
+        "gap": 1.0
+      },
+      "signals": {
+        "infra_relevance": 0.85,
+        "evidence_quality": 1.1,
+        "url_count": 2,
+        "bridge_score": 3.085,
+        "novelty": 1.0,
+        "frontier_potential": 0.664,
+        "uncertainty": 0.619,
+        "redundancy_penalty": 0.088,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "history_yield_adjustment": 0.103,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "coverage 0/4",
+        "source type Project",
+        "infra: scheduler",
+        "opens underrepresented target types"
+      ],
+      "base_priority": 7.434,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 68,
+          "statuses": {
+            "partial": 47,
+            "success": 5,
+            "unresolved": 16
+          },
+          "mean_status_value": 0.198,
+          "mean_reward": 2.665,
+          "reward_signal": 0.583,
+          "yield_adjustment": 0.103
+        },
+        "key_yield_adjustment": 0.103,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "discover",
+      "trigger": {
+        "kind": "coverage_gap",
+        "detail": "coverage_gap=1.000"
       }
     },
     {
@@ -24297,82 +24666,6 @@
       }
     },
     {
-      "action_id": "community/kai-scheduler/KAI-Scheduler/KAI-Scheduler::originating_org",
-      "action_key": "project:originating_org:company+school+research+community+team",
-      "source": {
-        "id": "community/kai-scheduler/KAI-Scheduler/KAI-Scheduler",
-        "name": "KAI-Scheduler",
-        "type": "project",
-        "family": "project"
-      },
-      "relation": "originating_org",
-      "target_families": [
-        "company",
-        "school",
-        "research",
-        "community",
-        "team"
-      ],
-      "strategies": [
-        "official_repository_org",
-        "project_docs_or_announcement"
-      ],
-      "write_hint": "Distinguish origin/core governance from downstream usage, integration, or sponsorship.",
-      "bucket": "exploration",
-      "priority": 7.272,
-      "cost": 1.0,
-      "coverage": {
-        "existing": 0,
-        "desired": 1,
-        "gap": 1.0
-      },
-      "signals": {
-        "infra_relevance": 1.6,
-        "evidence_quality": 0.8,
-        "url_count": 1,
-        "bridge_score": 0.0,
-        "novelty": 1.0,
-        "frontier_potential": 1.15,
-        "uncertainty": 0.723,
-        "redundancy_penalty": 0.0,
-        "distance": null,
-        "distance_penalty": 0.0,
-        "history_yield_adjustment": 0.192,
-        "history_status_adjustment": 0.0,
-        "history_eligible": true
-      },
-      "reasons": [
-        "coverage 0/1",
-        "source type Project",
-        "infra: scheduler, distributed",
-        "opens underrepresented target types"
-      ],
-      "base_priority": 7.08,
-      "eligible": true,
-      "history": {
-        "exact_attempts": 0,
-        "latest": null,
-        "action_key_stats": {
-          "attempts": 10,
-          "statuses": {
-            "partial": 8,
-            "success": 2
-          },
-          "mean_status_value": 0.48,
-          "mean_reward": 3.9,
-          "reward_signal": 0.751,
-          "yield_adjustment": 0.192
-        },
-        "key_yield_adjustment": 0.192,
-        "exact_status_adjustment": 0.0
-      },
-      "operator": "discover",
-      "trigger": {
-        "kind": "coverage_gap",
-        "detail": "coverage_gap=1.000"
-      }
-    },
-    {
       "action_id": "community/kvcache-ai/Mooncake/Weiran He::affiliation",
       "action_key": "person:affiliation:company+school+research+team",
       "source": {
@@ -25015,6 +25308,82 @@
       }
     },
     {
+      "action_id": "community/kai-scheduler/KAI-Scheduler/KAI-Scheduler::originating_org",
+      "action_key": "project:originating_org:company+school+research+community+team",
+      "source": {
+        "id": "community/kai-scheduler/KAI-Scheduler/KAI-Scheduler",
+        "name": "KAI-Scheduler",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "originating_org",
+      "target_families": [
+        "company",
+        "school",
+        "research",
+        "community",
+        "team"
+      ],
+      "strategies": [
+        "official_repository_org",
+        "project_docs_or_announcement"
+      ],
+      "write_hint": "Distinguish origin/core governance from downstream usage, integration, or sponsorship.",
+      "bucket": "exploration",
+      "priority": 7.228,
+      "cost": 1.0,
+      "coverage": {
+        "existing": 0,
+        "desired": 1,
+        "gap": 1.0
+      },
+      "signals": {
+        "infra_relevance": 1.6,
+        "evidence_quality": 0.8,
+        "url_count": 1,
+        "bridge_score": 2.5,
+        "novelty": 1.0,
+        "frontier_potential": 0.813,
+        "uncertainty": 0.723,
+        "redundancy_penalty": 0.055,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "history_yield_adjustment": 0.192,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "coverage 0/1",
+        "source type Project",
+        "infra: scheduler, distributed",
+        "opens underrepresented target types"
+      ],
+      "base_priority": 7.036,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 10,
+          "statuses": {
+            "partial": 8,
+            "success": 2
+          },
+          "mean_status_value": 0.48,
+          "mean_reward": 3.9,
+          "reward_signal": 0.751,
+          "yield_adjustment": 0.192
+        },
+        "key_yield_adjustment": 0.192,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "discover",
+      "trigger": {
+        "kind": "coverage_gap",
+        "detail": "coverage_gap=1.000"
+      }
+    },
+    {
       "action_id": "community/Ascend/MindIE-Motor/MindIE-Motor::maintainers",
       "action_key": "project:maintainers:person",
       "source": {
@@ -25033,7 +25402,7 @@
       ],
       "write_hint": "Prefer governance, CODEOWNERS, MAINTAINERS, release credits, or sustained contribution evidence.",
       "bucket": "exploitation",
-      "priority": 7.224,
+      "priority": 7.219,
       "cost": 0.9,
       "coverage": {
         "existing": 1,
@@ -25044,11 +25413,11 @@
         "infra_relevance": 4.0,
         "evidence_quality": 0.8,
         "url_count": 1,
-        "bridge_score": 14.104,
+        "bridge_score": 14.15,
         "novelty": 0.0,
-        "frontier_potential": 0.207,
+        "frontier_potential": 0.203,
         "uncertainty": 0.586,
-        "redundancy_penalty": 0.413,
+        "redundancy_penalty": 0.416,
         "distance": null,
         "distance_penalty": 0.0,
         "history_yield_adjustment": 0.103,
@@ -25060,10 +25429,10 @@
         "coverage 1/4",
         "source type Project",
         "infra: serving/inference, kv-cache, scheduler",
-        "bridge 14.1",
+        "bridge 14.2",
         "prior unresolved action"
       ],
-      "base_priority": 7.371,
+      "base_priority": 7.366,
       "eligible": true,
       "history": {
         "exact_attempts": 1,
@@ -32645,82 +33014,6 @@
       }
     },
     {
-      "action_id": "community/kubernetes-sigs/Kueue/Kueue::originating_org",
-      "action_key": "project:originating_org:company+school+research+community+team",
-      "source": {
-        "id": "community/kubernetes-sigs/Kueue/Kueue",
-        "name": "Kueue",
-        "type": "project",
-        "family": "project"
-      },
-      "relation": "originating_org",
-      "target_families": [
-        "company",
-        "school",
-        "research",
-        "community",
-        "team"
-      ],
-      "strategies": [
-        "official_repository_org",
-        "project_docs_or_announcement"
-      ],
-      "write_hint": "Distinguish origin/core governance from downstream usage, integration, or sponsorship.",
-      "bucket": "exploration",
-      "priority": 6.803,
-      "cost": 1.0,
-      "coverage": {
-        "existing": 0,
-        "desired": 1,
-        "gap": 1.0
-      },
-      "signals": {
-        "infra_relevance": 0.85,
-        "evidence_quality": 1.1,
-        "url_count": 2,
-        "bridge_score": 0.0,
-        "novelty": 1.0,
-        "frontier_potential": 1.15,
-        "uncertainty": 0.619,
-        "redundancy_penalty": 0.0,
-        "distance": null,
-        "distance_penalty": 0.0,
-        "history_yield_adjustment": 0.192,
-        "history_status_adjustment": 0.0,
-        "history_eligible": true
-      },
-      "reasons": [
-        "coverage 0/1",
-        "source type Project",
-        "infra: scheduler",
-        "opens underrepresented target types"
-      ],
-      "base_priority": 6.611,
-      "eligible": true,
-      "history": {
-        "exact_attempts": 0,
-        "latest": null,
-        "action_key_stats": {
-          "attempts": 10,
-          "statuses": {
-            "partial": 8,
-            "success": 2
-          },
-          "mean_status_value": 0.48,
-          "mean_reward": 3.9,
-          "reward_signal": 0.751,
-          "yield_adjustment": 0.192
-        },
-        "key_yield_adjustment": 0.192,
-        "exact_status_adjustment": 0.0
-      },
-      "operator": "discover",
-      "trigger": {
-        "kind": "coverage_gap",
-        "detail": "coverage_gap=1.000"
-      }
-    },
-    {
       "action_id": "community/kvcache-ai/KTransformers/Peilin Li::project_contribution",
       "action_key": "person:project_contribution:project+community",
       "source": {
@@ -37042,6 +37335,82 @@
         "unresolved_dimensions": [
           "contribution_role_strength"
         ]
+      }
+    },
+    {
+      "action_id": "community/kubernetes-sigs/Kueue/Kueue::originating_org",
+      "action_key": "project:originating_org:company+school+research+community+team",
+      "source": {
+        "id": "community/kubernetes-sigs/Kueue/Kueue",
+        "name": "Kueue",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "originating_org",
+      "target_families": [
+        "company",
+        "school",
+        "research",
+        "community",
+        "team"
+      ],
+      "strategies": [
+        "official_repository_org",
+        "project_docs_or_announcement"
+      ],
+      "write_hint": "Distinguish origin/core governance from downstream usage, integration, or sponsorship.",
+      "bucket": "exploration",
+      "priority": 6.674,
+      "cost": 1.0,
+      "coverage": {
+        "existing": 0,
+        "desired": 1,
+        "gap": 1.0
+      },
+      "signals": {
+        "infra_relevance": 0.85,
+        "evidence_quality": 1.1,
+        "url_count": 2,
+        "bridge_score": 3.085,
+        "novelty": 1.0,
+        "frontier_potential": 0.664,
+        "uncertainty": 0.619,
+        "redundancy_penalty": 0.088,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "history_yield_adjustment": 0.192,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "coverage 0/1",
+        "source type Project",
+        "infra: scheduler",
+        "opens underrepresented target types"
+      ],
+      "base_priority": 6.482,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 10,
+          "statuses": {
+            "partial": 8,
+            "success": 2
+          },
+          "mean_status_value": 0.48,
+          "mean_reward": 3.9,
+          "reward_signal": 0.751,
+          "yield_adjustment": 0.192
+        },
+        "key_yield_adjustment": 0.192,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "discover",
+      "trigger": {
+        "kind": "coverage_gap",
+        "detail": "coverage_gap=1.000"
       }
     },
     {
@@ -51765,7 +52134,7 @@
       "action_key": "person:affiliation:company+school+research+team",
       "source": {
         "id": "company/沐曦/Xin Li",
-        "name": "Xin Li",
+        "name": "Xin Li (vLLM-metax)",
         "type": "person",
         "family": "person"
       },
@@ -60780,7 +61149,7 @@
       "action_key": "person:technical_collaborator:person",
       "source": {
         "id": "company/沐曦/Xin Li",
-        "name": "Xin Li",
+        "name": "Xin Li (vLLM-metax)",
         "type": "person",
         "family": "person"
       },
@@ -75788,78 +76157,6 @@
       }
     },
     {
-      "action_id": "community/kubernetes-sigs/Kueue/Kueue::related_projects",
-      "action_key": "project:related_projects:project+community",
-      "source": {
-        "id": "community/kubernetes-sigs/Kueue/Kueue",
-        "name": "Kueue",
-        "type": "project",
-        "family": "project"
-      },
-      "relation": "related_projects",
-      "target_families": [
-        "project",
-        "community"
-      ],
-      "strategies": [
-        "official_docs_integrations",
-        "repository_dependencies_or_design_docs"
-      ],
-      "write_hint": "Record the concrete technical relationship; compatibility alone is not a people relation.",
-      "bucket": "exploration",
-      "priority": 5.579,
-      "cost": 1.2,
-      "coverage": {
-        "existing": 0,
-        "desired": 3,
-        "gap": 1.0
-      },
-      "signals": {
-        "infra_relevance": 0.85,
-        "evidence_quality": 1.1,
-        "url_count": 2,
-        "bridge_score": 0.0,
-        "novelty": 1.0,
-        "frontier_potential": 1.15,
-        "uncertainty": 0.619,
-        "redundancy_penalty": 0.0,
-        "distance": null,
-        "distance_penalty": 0.0,
-        "history_yield_adjustment": 0.17,
-        "history_status_adjustment": 0.0,
-        "history_eligible": true
-      },
-      "reasons": [
-        "coverage 0/3",
-        "source type Project",
-        "infra: scheduler",
-        "opens underrepresented target types"
-      ],
-      "base_priority": 5.409,
-      "eligible": true,
-      "history": {
-        "exact_attempts": 0,
-        "latest": null,
-        "action_key_stats": {
-          "attempts": 27,
-          "statuses": {
-            "partial": 27
-          },
-          "mean_status_value": 0.35,
-          "mean_reward": 5.685,
-          "reward_signal": 0.89,
-          "yield_adjustment": 0.17
-        },
-        "key_yield_adjustment": 0.17,
-        "exact_status_adjustment": 0.0
-      },
-      "operator": "discover",
-      "trigger": {
-        "kind": "coverage_gap",
-        "detail": "coverage_gap=1.000"
-      }
-    },
-    {
       "action_id": "community/ai-dynamo/Dynamo/Sungsoo Ha::project_contribution",
       "action_key": "person:project_contribution:project+community",
       "source": {
@@ -86271,7 +86568,7 @@
       "action_key": "person:project_contribution:project+community",
       "source": {
         "id": "community/vllm-project/AIBrix/Xin Li",
-        "name": "Xin Li",
+        "name": "Xin Li (AIBrix)",
         "type": "person",
         "family": "person"
       },
@@ -88377,101 +88674,6 @@
       }
     },
     {
-      "action_id": "company/无问芯穹/无问芯穹::projects",
-      "action_key": "company:projects:project+community+team",
-      "source": {
-        "id": "company/无问芯穹/无问芯穹",
-        "name": "无问芯穹",
-        "type": "company",
-        "family": "company"
-      },
-      "relation": "projects",
-      "target_families": [
-        "project",
-        "community",
-        "team"
-      ],
-      "strategies": [
-        "github_org_repositories",
-        "official_engineering_blog_or_docs"
-      ],
-      "write_hint": "Require origin, governance, or core-maintainer evidence; compatibility alone is insufficient.",
-      "bucket": "bridge",
-      "priority": 5.299,
-      "cost": 1.0,
-      "coverage": {
-        "existing": 2,
-        "desired": 3,
-        "gap": 0.333
-      },
-      "signals": {
-        "infra_relevance": 1.85,
-        "evidence_quality": 1.3,
-        "url_count": 4,
-        "bridge_score": 6.35,
-        "novelty": 0.667,
-        "frontier_potential": 0.354,
-        "uncertainty": 0.183,
-        "redundancy_penalty": 0.386,
-        "distance": null,
-        "distance_penalty": 0.0,
-        "history_yield_adjustment": 0.182,
-        "history_status_adjustment": 0.15,
-        "history_eligible": true,
-        "cooldown_until": "2026-09-20"
-      },
-      "reasons": [
-        "coverage 2/3",
-        "source type Company",
-        "infra: serving/inference, scheduler",
-        "opens underrepresented target types",
-        "bridge 6.3",
-        "partial follow-up: unresolved project_relevance_and_direct_relation"
-      ],
-      "base_priority": 4.967,
-      "eligible": true,
-      "history": {
-        "exact_attempts": 1,
-        "latest": {
-          "run_id": "2026-09-18-discover-full",
-          "attempted_at": "2026-09-18",
-          "status": "partial",
-          "note": "Full DISCOVER frontier probe completed; candidate context retained without promoting weak signals to a strong graph edge.",
-          "resolved_dimensions": [
-            "internal_graph_links:13",
-            "reachable_sources:2"
-          ],
-          "unresolved_dimensions": [
-            "project_relevance_and_direct_relation"
-          ],
-          "cooldown_days": 2,
-          "cooldown_until": "2026-09-20"
-        },
-        "action_key_stats": {
-          "attempts": 32,
-          "statuses": {
-            "partial": 24,
-            "success": 7,
-            "unresolved": 1
-          },
-          "mean_status_value": 0.466,
-          "mean_reward": 3.336,
-          "reward_signal": 0.683,
-          "yield_adjustment": 0.182
-        },
-        "key_yield_adjustment": 0.182,
-        "exact_status_adjustment": 0.15
-      },
-      "operator": "verify",
-      "trigger": {
-        "kind": "history_followup",
-        "detail": "prior partial action",
-        "unresolved_dimensions": [
-          "project_relevance_and_direct_relation"
-        ]
-      }
-    },
-    {
       "action_id": "community/LMCache/LMCache/Roy Huang::academic_lineage",
       "action_key": "person:academic_lineage:person+school+research",
       "source": {
@@ -88622,7 +88824,7 @@
       "action_key": "person:academic_lineage:person+school+research",
       "source": {
         "id": "company/沐曦/Xin Li",
-        "name": "Xin Li",
+        "name": "Xin Li (vLLM-metax)",
         "type": "person",
         "family": "person"
       },
@@ -94094,6 +94296,79 @@
       }
     },
     {
+      "action_id": "company/无问芯穹/无问芯穹::academic_links",
+      "action_key": "company:academic_links:school+research",
+      "source": {
+        "id": "company/无问芯穹/无问芯穹",
+        "name": "无问芯穹",
+        "type": "company",
+        "family": "company"
+      },
+      "relation": "academic_links",
+      "target_families": [
+        "school",
+        "research"
+      ],
+      "strategies": [
+        "official_research_partnership_page",
+        "paper_affiliation"
+      ],
+      "write_hint": "Create only direct research, spinout, or institutional collaboration links.",
+      "bucket": "bridge",
+      "priority": 5.127,
+      "cost": 1.5,
+      "coverage": {
+        "existing": 0,
+        "desired": 1,
+        "gap": 1.0
+      },
+      "signals": {
+        "infra_relevance": 2.75,
+        "evidence_quality": 1.3,
+        "url_count": 7,
+        "bridge_score": 7.859,
+        "novelty": 1.0,
+        "frontier_potential": 0.302,
+        "uncertainty": 0.55,
+        "redundancy_penalty": 0.192,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "history_yield_adjustment": 0.143,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "coverage 0/1",
+        "source type Company",
+        "infra: serving/inference, scheduler, kernel",
+        "opens underrepresented target types",
+        "bridge 7.9"
+      ],
+      "base_priority": 4.984,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 6,
+          "statuses": {
+            "partial": 6
+          },
+          "mean_status_value": 0.35,
+          "mean_reward": 2.667,
+          "reward_signal": 0.583,
+          "yield_adjustment": 0.143
+        },
+        "key_yield_adjustment": 0.143,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "discover",
+      "trigger": {
+        "kind": "bridge",
+        "detail": "bridge_score=7.859"
+      }
+    },
+    {
       "action_id": "community/deepseek-ai/DeepSeek-Infra/Weilin Zhao::project_contribution",
       "action_key": "person:project_contribution:project+community",
       "source": {
@@ -97383,7 +97658,7 @@
       "action_key": "person:technical_collaborator:person",
       "source": {
         "id": "community/vllm-project/AIBrix/Xin Li",
-        "name": "Xin Li",
+        "name": "Xin Li (AIBrix)",
         "type": "person",
         "family": "person"
       },
@@ -106023,7 +106298,7 @@
       "action_key": "person:affiliation:company+school+research+team",
       "source": {
         "id": "community/vllm-project/AIBrix/Xin Li",
-        "name": "Xin Li",
+        "name": "Xin Li (AIBrix)",
         "type": "person",
         "family": "person"
       },
@@ -109561,7 +109836,7 @@
       "action_key": "person:project_contribution:project+community",
       "source": {
         "id": "company/沐曦/Xin Li",
-        "name": "Xin Li",
+        "name": "Xin Li (vLLM-metax)",
         "type": "person",
         "family": "person"
       },
@@ -111550,88 +111825,6 @@
       }
     },
     {
-      "action_id": "community/Ascend/MindIE-Motor/MindIE-Motor::verify_evidence",
-      "action_key": "project:verify_evidence:none",
-      "source": {
-        "id": "community/Ascend/MindIE-Motor/MindIE-Motor",
-        "name": "MindIE-Motor",
-        "type": "project",
-        "family": "project"
-      },
-      "relation": "verify_evidence",
-      "target_families": [],
-      "strategies": [
-        "official_primary_sources",
-        "repository_or_paper_sources"
-      ],
-      "write_hint": "Strengthen or reject important claims; do not create a new relation without direct evidence.",
-      "bucket": "verification",
-      "priority": 4.779,
-      "cost": 0.8,
-      "coverage": {
-        "existing": 1,
-        "desired": 2,
-        "gap": 0.5
-      },
-      "signals": {
-        "infra_relevance": 4.0,
-        "evidence_quality": 0.8,
-        "url_count": 1,
-        "bridge_score": 14.104,
-        "novelty": 0.0,
-        "frontier_potential": 1.15,
-        "uncertainty": 0.5,
-        "redundancy_penalty": 0.172,
-        "distance": null,
-        "distance_penalty": 0.0,
-        "history_yield_adjustment": 0.113,
-        "history_status_adjustment": 0.15,
-        "history_eligible": true,
-        "cooldown_until": "2026-09-20"
-      },
-      "reasons": [
-        "source coverage 1/2",
-        "evidence quality below target",
-        "partial follow-up: unresolved semantic_claim_match"
-      ],
-      "base_priority": 4.516,
-      "eligible": true,
-      "history": {
-        "exact_attempts": 1,
-        "latest": {
-          "run_id": "verify-full-2026-09-18",
-          "attempted_at": "2026-09-18",
-          "status": "partial",
-          "note": "1/1 sampled source URLs were reachable or access-controlled. This resolves source availability only, not semantic claim fidelity.",
-          "resolved_dimensions": [
-            "source_liveness"
-          ],
-          "unresolved_dimensions": [
-            "semantic_claim_match"
-          ],
-          "cooldown_days": 2,
-          "cooldown_until": "2026-09-20"
-        },
-        "action_key_stats": {
-          "attempts": 31,
-          "statuses": {
-            "partial": 31
-          },
-          "mean_status_value": 0.35,
-          "mean_reward": 1.0,
-          "reward_signal": 0.245,
-          "yield_adjustment": 0.113
-        },
-        "key_yield_adjustment": 0.113,
-        "exact_status_adjustment": 0.15
-      },
-      "operator": "verify",
-      "trigger": {
-        "kind": "weak_evidence",
-        "detail": "evidence/freshness verification action"
-      }
-    },
-    {
       "action_id": "company/积算科技/积算科技::key_people",
       "action_key": "company:key_people:person",
       "source": {
@@ -111731,6 +111924,88 @@
         "evidence_quality": 0.8,
         "url_count": 1,
         "bridge_score": 12.3,
+        "novelty": 0.0,
+        "frontier_potential": 1.15,
+        "uncertainty": 0.5,
+        "redundancy_penalty": 0.173,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "history_yield_adjustment": 0.113,
+        "history_status_adjustment": 0.15,
+        "history_eligible": true,
+        "cooldown_until": "2026-09-20"
+      },
+      "reasons": [
+        "source coverage 1/2",
+        "evidence quality below target",
+        "partial follow-up: unresolved semantic_claim_match"
+      ],
+      "base_priority": 4.514,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 1,
+        "latest": {
+          "run_id": "verify-full-2026-09-18",
+          "attempted_at": "2026-09-18",
+          "status": "partial",
+          "note": "1/1 sampled source URLs were reachable or access-controlled. This resolves source availability only, not semantic claim fidelity.",
+          "resolved_dimensions": [
+            "source_liveness"
+          ],
+          "unresolved_dimensions": [
+            "semantic_claim_match"
+          ],
+          "cooldown_days": 2,
+          "cooldown_until": "2026-09-20"
+        },
+        "action_key_stats": {
+          "attempts": 31,
+          "statuses": {
+            "partial": 31
+          },
+          "mean_status_value": 0.35,
+          "mean_reward": 1.0,
+          "reward_signal": 0.245,
+          "yield_adjustment": 0.113
+        },
+        "key_yield_adjustment": 0.113,
+        "exact_status_adjustment": 0.15
+      },
+      "operator": "verify",
+      "trigger": {
+        "kind": "weak_evidence",
+        "detail": "evidence/freshness verification action"
+      }
+    },
+    {
+      "action_id": "community/Ascend/MindIE-Motor/MindIE-Motor::verify_evidence",
+      "action_key": "project:verify_evidence:none",
+      "source": {
+        "id": "community/Ascend/MindIE-Motor/MindIE-Motor",
+        "name": "MindIE-Motor",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "verify_evidence",
+      "target_families": [],
+      "strategies": [
+        "official_primary_sources",
+        "repository_or_paper_sources"
+      ],
+      "write_hint": "Strengthen or reject important claims; do not create a new relation without direct evidence.",
+      "bucket": "verification",
+      "priority": 4.777,
+      "cost": 0.8,
+      "coverage": {
+        "existing": 1,
+        "desired": 2,
+        "gap": 0.5
+      },
+      "signals": {
+        "infra_relevance": 4.0,
+        "evidence_quality": 0.8,
+        "url_count": 1,
+        "bridge_score": 14.15,
         "novelty": 0.0,
         "frontier_potential": 1.15,
         "uncertainty": 0.5,
@@ -116754,79 +117029,6 @@
       "trigger": {
         "kind": "coverage_gap",
         "detail": "coverage_gap=0.500"
-      }
-    },
-    {
-      "action_id": "company/无问芯穹/无问芯穹::academic_links",
-      "action_key": "company:academic_links:school+research",
-      "source": {
-        "id": "company/无问芯穹/无问芯穹",
-        "name": "无问芯穹",
-        "type": "company",
-        "family": "company"
-      },
-      "relation": "academic_links",
-      "target_families": [
-        "school",
-        "research"
-      ],
-      "strategies": [
-        "official_research_partnership_page",
-        "paper_affiliation"
-      ],
-      "write_hint": "Create only direct research, spinout, or institutional collaboration links.",
-      "bucket": "bridge",
-      "priority": 4.662,
-      "cost": 1.5,
-      "coverage": {
-        "existing": 0,
-        "desired": 1,
-        "gap": 1.0
-      },
-      "signals": {
-        "infra_relevance": 1.85,
-        "evidence_quality": 1.3,
-        "url_count": 4,
-        "bridge_score": 6.35,
-        "novelty": 1.0,
-        "frontier_potential": 0.354,
-        "uncertainty": 0.55,
-        "redundancy_penalty": 0.166,
-        "distance": null,
-        "distance_penalty": 0.0,
-        "history_yield_adjustment": 0.143,
-        "history_status_adjustment": 0.0,
-        "history_eligible": true
-      },
-      "reasons": [
-        "coverage 0/1",
-        "source type Company",
-        "infra: serving/inference, scheduler",
-        "opens underrepresented target types",
-        "bridge 6.3"
-      ],
-      "base_priority": 4.519,
-      "eligible": true,
-      "history": {
-        "exact_attempts": 0,
-        "latest": null,
-        "action_key_stats": {
-          "attempts": 6,
-          "statuses": {
-            "partial": 6
-          },
-          "mean_status_value": 0.35,
-          "mean_reward": 2.667,
-          "reward_signal": 0.583,
-          "yield_adjustment": 0.143
-        },
-        "key_yield_adjustment": 0.143,
-        "exact_status_adjustment": 0.0
-      },
-      "operator": "discover",
-      "trigger": {
-        "kind": "bridge",
-        "detail": "bridge_score=6.350"
       }
     },
     {
@@ -122999,7 +123201,7 @@
       "action_key": "person:academic_lineage:person+school+research",
       "source": {
         "id": "community/vllm-project/AIBrix/Xin Li",
-        "name": "Xin Li",
+        "name": "Xin Li (AIBrix)",
         "type": "person",
         "family": "person"
       },
@@ -131839,78 +132041,6 @@
       "trigger": {
         "kind": "coverage_gap",
         "detail": "coverage_gap=1.000"
-      }
-    },
-    {
-      "action_id": "community/kai-scheduler/KAI-Scheduler/KAI-Scheduler::related_projects",
-      "action_key": "project:related_projects:project+community",
-      "source": {
-        "id": "community/kai-scheduler/KAI-Scheduler/KAI-Scheduler",
-        "name": "KAI-Scheduler",
-        "type": "project",
-        "family": "project"
-      },
-      "relation": "related_projects",
-      "target_families": [
-        "project",
-        "community"
-      ],
-      "strategies": [
-        "official_docs_integrations",
-        "repository_dependencies_or_design_docs"
-      ],
-      "write_hint": "Record the concrete technical relationship; compatibility alone is not a people relation.",
-      "bucket": "exploration",
-      "priority": 4.274,
-      "cost": 1.2,
-      "coverage": {
-        "existing": 2,
-        "desired": 3,
-        "gap": 0.333
-      },
-      "signals": {
-        "infra_relevance": 1.6,
-        "evidence_quality": 0.8,
-        "url_count": 1,
-        "bridge_score": 0.0,
-        "novelty": 1.0,
-        "frontier_potential": 1.15,
-        "uncertainty": 0.356,
-        "redundancy_penalty": 0.22,
-        "distance": null,
-        "distance_penalty": 0.0,
-        "history_yield_adjustment": 0.17,
-        "history_status_adjustment": 0.0,
-        "history_eligible": true
-      },
-      "reasons": [
-        "coverage 2/3",
-        "source type Project",
-        "infra: scheduler, distributed",
-        "opens underrepresented target types"
-      ],
-      "base_priority": 4.104,
-      "eligible": true,
-      "history": {
-        "exact_attempts": 0,
-        "latest": null,
-        "action_key_stats": {
-          "attempts": 27,
-          "statuses": {
-            "partial": 27
-          },
-          "mean_status_value": 0.35,
-          "mean_reward": 5.685,
-          "reward_signal": 0.89,
-          "yield_adjustment": 0.17
-        },
-        "key_yield_adjustment": 0.17,
-        "exact_status_adjustment": 0.0
-      },
-      "operator": "discover",
-      "trigger": {
-        "kind": "coverage_gap",
-        "detail": "coverage_gap=0.333"
       }
     },
     {
@@ -147797,6 +147927,77 @@
       }
     },
     {
+      "action_id": "community/kai-scheduler/KAI-Scheduler/KAI-Scheduler::related_projects",
+      "action_key": "project:related_projects:project+community",
+      "source": {
+        "id": "community/kai-scheduler/KAI-Scheduler/KAI-Scheduler",
+        "name": "KAI-Scheduler",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "related_projects",
+      "target_families": [
+        "project",
+        "community"
+      ],
+      "strategies": [
+        "official_docs_integrations",
+        "repository_dependencies_or_design_docs"
+      ],
+      "write_hint": "Record the concrete technical relationship; compatibility alone is not a people relation.",
+      "bucket": "exploitation",
+      "priority": 3.749,
+      "cost": 1.2,
+      "coverage": {
+        "existing": 2,
+        "desired": 3,
+        "gap": 0.333
+      },
+      "signals": {
+        "infra_relevance": 1.6,
+        "evidence_quality": 0.8,
+        "url_count": 1,
+        "bridge_score": 2.5,
+        "novelty": 0.5,
+        "frontier_potential": 0.813,
+        "uncertainty": 0.356,
+        "redundancy_penalty": 0.275,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "history_yield_adjustment": 0.17,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "coverage 2/3",
+        "source type Project",
+        "infra: scheduler, distributed"
+      ],
+      "base_priority": 3.579,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 27,
+          "statuses": {
+            "partial": 27
+          },
+          "mean_status_value": 0.35,
+          "mean_reward": 5.685,
+          "reward_signal": 0.89,
+          "yield_adjustment": 0.17
+        },
+        "key_yield_adjustment": 0.17,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "discover",
+      "trigger": {
+        "kind": "coverage_gap",
+        "detail": "coverage_gap=0.333"
+      }
+    },
+    {
       "action_id": "university/UC Berkeley/Tian Xia::technical_collaborator",
       "action_key": "person:technical_collaborator:person",
       "source": {
@@ -159224,6 +159425,77 @@
       }
     },
     {
+      "action_id": "community/kubernetes-sigs/Kueue/Kueue::related_projects",
+      "action_key": "project:related_projects:project+community",
+      "source": {
+        "id": "community/kubernetes-sigs/Kueue/Kueue",
+        "name": "Kueue",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "related_projects",
+      "target_families": [
+        "project",
+        "community"
+      ],
+      "strategies": [
+        "official_docs_integrations",
+        "repository_dependencies_or_design_docs"
+      ],
+      "write_hint": "Record the concrete technical relationship; compatibility alone is not a people relation.",
+      "bucket": "exploitation",
+      "priority": 3.281,
+      "cost": 1.2,
+      "coverage": {
+        "existing": 2,
+        "desired": 3,
+        "gap": 0.333
+      },
+      "signals": {
+        "infra_relevance": 0.85,
+        "evidence_quality": 1.1,
+        "url_count": 2,
+        "bridge_score": 3.085,
+        "novelty": 0.5,
+        "frontier_potential": 0.664,
+        "uncertainty": 0.253,
+        "redundancy_penalty": 0.308,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "history_yield_adjustment": 0.17,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "coverage 2/3",
+        "source type Project",
+        "infra: scheduler"
+      ],
+      "base_priority": 3.111,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 27,
+          "statuses": {
+            "partial": 27
+          },
+          "mean_status_value": 0.35,
+          "mean_reward": 5.685,
+          "reward_signal": 0.89,
+          "yield_adjustment": 0.17
+        },
+        "key_yield_adjustment": 0.17,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "discover",
+      "trigger": {
+        "kind": "coverage_gap",
+        "detail": "coverage_gap=0.333"
+      }
+    },
+    {
       "action_id": "university/University of Texas at Austin/University of Texas at Austin::verify_evidence",
       "action_key": "school:verify_evidence:none",
       "source": {
@@ -161978,6 +162250,73 @@
       "trigger": {
         "kind": "coverage_gap",
         "detail": "coverage_gap=0.500"
+      }
+    },
+    {
+      "action_id": "community/kai-scheduler/KAI-Scheduler/KAI-Scheduler::verify_evidence",
+      "action_key": "project:verify_evidence:none",
+      "source": {
+        "id": "community/kai-scheduler/KAI-Scheduler/KAI-Scheduler",
+        "name": "KAI-Scheduler",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "verify_evidence",
+      "target_families": [],
+      "strategies": [
+        "official_primary_sources",
+        "repository_or_paper_sources"
+      ],
+      "write_hint": "Strengthen or reject important claims; do not create a new relation without direct evidence.",
+      "bucket": "verification",
+      "priority": 3.101,
+      "cost": 0.8,
+      "coverage": {
+        "existing": 1,
+        "desired": 2,
+        "gap": 0.5
+      },
+      "signals": {
+        "infra_relevance": 1.6,
+        "evidence_quality": 0.8,
+        "url_count": 1,
+        "bridge_score": 2.5,
+        "novelty": 0.0,
+        "frontier_potential": 1.15,
+        "uncertainty": 0.5,
+        "redundancy_penalty": 0.035,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "history_yield_adjustment": 0.113,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "source coverage 1/2",
+        "evidence quality below target"
+      ],
+      "base_priority": 2.988,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 31,
+          "statuses": {
+            "partial": 31
+          },
+          "mean_status_value": 0.35,
+          "mean_reward": 1.0,
+          "reward_signal": 0.245,
+          "yield_adjustment": 0.113
+        },
+        "key_yield_adjustment": 0.113,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "verify",
+      "trigger": {
+        "kind": "weak_evidence",
+        "detail": "evidence/freshness verification action"
       }
     },
     {
@@ -164913,7 +165252,7 @@
       "action_key": "person:verify_evidence:none",
       "source": {
         "id": "community/vllm-project/AIBrix/Xin Li",
-        "name": "Xin Li",
+        "name": "Xin Li (AIBrix)",
         "type": "person",
         "family": "person"
       },
@@ -165688,73 +166027,6 @@
         },
         "key_yield_adjustment": 0.113,
         "exact_status_adjustment": 0.15
-      },
-      "operator": "verify",
-      "trigger": {
-        "kind": "weak_evidence",
-        "detail": "evidence/freshness verification action"
-      }
-    },
-    {
-      "action_id": "community/kai-scheduler/KAI-Scheduler/KAI-Scheduler::verify_evidence",
-      "action_key": "project:verify_evidence:none",
-      "source": {
-        "id": "community/kai-scheduler/KAI-Scheduler/KAI-Scheduler",
-        "name": "KAI-Scheduler",
-        "type": "project",
-        "family": "project"
-      },
-      "relation": "verify_evidence",
-      "target_families": [],
-      "strategies": [
-        "official_primary_sources",
-        "repository_or_paper_sources"
-      ],
-      "write_hint": "Strengthen or reject important claims; do not create a new relation without direct evidence.",
-      "bucket": "verification",
-      "priority": 2.882,
-      "cost": 0.8,
-      "coverage": {
-        "existing": 1,
-        "desired": 2,
-        "gap": 0.5
-      },
-      "signals": {
-        "infra_relevance": 1.6,
-        "evidence_quality": 0.8,
-        "url_count": 1,
-        "bridge_score": 0.0,
-        "novelty": 0.0,
-        "frontier_potential": 1.15,
-        "uncertainty": 0.5,
-        "redundancy_penalty": 0.0,
-        "distance": null,
-        "distance_penalty": 0.0,
-        "history_yield_adjustment": 0.113,
-        "history_status_adjustment": 0.0,
-        "history_eligible": true
-      },
-      "reasons": [
-        "source coverage 1/2",
-        "evidence quality below target"
-      ],
-      "base_priority": 2.769,
-      "eligible": true,
-      "history": {
-        "exact_attempts": 0,
-        "latest": null,
-        "action_key_stats": {
-          "attempts": 31,
-          "statuses": {
-            "partial": 31
-          },
-          "mean_status_value": 0.35,
-          "mean_reward": 1.0,
-          "reward_signal": 0.245,
-          "yield_adjustment": 0.113
-        },
-        "key_yield_adjustment": 0.113,
-        "exact_status_adjustment": 0.0
       },
       "operator": "verify",
       "trigger": {
@@ -174024,7 +174296,7 @@
       ],
       "write_hint": "Re-check project status, canonical repository/docs, integrations, governance drift, and refresh last_verified only with current evidence.",
       "bucket": "verification",
-      "priority": 1.952,
+      "priority": 1.95,
       "cost": 0.9,
       "coverage": {
         "existing": 0,
@@ -174035,75 +174307,7 @@
         "infra_relevance": 4.0,
         "evidence_quality": 1.1,
         "url_count": 2,
-        "bridge_score": 15.592,
-        "novelty": 0.0,
-        "frontier_potential": 1.15,
-        "uncertainty": 0.25,
-        "redundancy_penalty": 0.187,
-        "distance": null,
-        "distance_penalty": 0.0,
-        "freshness_age_months": 3,
-        "history_yield_adjustment": 0.0,
-        "history_status_adjustment": 0.0,
-        "history_eligible": true
-      },
-      "reasons": [
-        "last_verified age 3 months",
-        "status=active",
-        "4 integrations to re-check"
-      ],
-      "base_priority": 1.952,
-      "eligible": true,
-      "history": {
-        "exact_attempts": 0,
-        "latest": null,
-        "action_key_stats": {
-          "attempts": 0,
-          "statuses": {},
-          "mean_status_value": 0.0,
-          "mean_reward": 0.0,
-          "reward_signal": 0.0,
-          "yield_adjustment": 0.0
-        },
-        "key_yield_adjustment": 0.0,
-        "exact_status_adjustment": 0.0
-      },
-      "operator": "verify",
-      "trigger": {
-        "kind": "weak_evidence",
-        "detail": "evidence/freshness verification action"
-      }
-    },
-    {
-      "action_id": "community/llm-d/llm-d/llm-d::verify_project_freshness",
-      "action_key": "project:verify_project_freshness:none",
-      "source": {
-        "id": "community/llm-d/llm-d/llm-d",
-        "name": "llm-d",
-        "type": "project",
-        "family": "project"
-      },
-      "relation": "verify_project_freshness",
-      "target_families": [],
-      "strategies": [
-        "official_repository_releases",
-        "official_docs",
-        "integration_docs"
-      ],
-      "write_hint": "Re-check project status, canonical repository/docs, integrations, governance drift, and refresh last_verified only with current evidence.",
-      "bucket": "verification",
-      "priority": 1.95,
-      "cost": 0.9,
-      "coverage": {
-        "existing": 0,
-        "desired": 3,
-        "gap": 0.25
-      },
-      "signals": {
-        "infra_relevance": 4.0,
-        "evidence_quality": 1.3,
-        "url_count": 5,
-        "bridge_score": 18.209,
+        "bridge_score": 15.659,
         "novelty": 0.0,
         "frontier_potential": 1.15,
         "uncertainty": 0.25,
@@ -174211,6 +174415,74 @@
       }
     },
     {
+      "action_id": "community/llm-d/llm-d/llm-d::verify_project_freshness",
+      "action_key": "project:verify_project_freshness:none",
+      "source": {
+        "id": "community/llm-d/llm-d/llm-d",
+        "name": "llm-d",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "verify_project_freshness",
+      "target_families": [],
+      "strategies": [
+        "official_repository_releases",
+        "official_docs",
+        "integration_docs"
+      ],
+      "write_hint": "Re-check project status, canonical repository/docs, integrations, governance drift, and refresh last_verified only with current evidence.",
+      "bucket": "verification",
+      "priority": 1.949,
+      "cost": 0.9,
+      "coverage": {
+        "existing": 0,
+        "desired": 3,
+        "gap": 0.25
+      },
+      "signals": {
+        "infra_relevance": 4.0,
+        "evidence_quality": 1.3,
+        "url_count": 5,
+        "bridge_score": 18.242,
+        "novelty": 0.0,
+        "frontier_potential": 1.15,
+        "uncertainty": 0.25,
+        "redundancy_penalty": 0.19,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "freshness_age_months": 3,
+        "history_yield_adjustment": 0.0,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "last_verified age 3 months",
+        "status=active",
+        "4 integrations to re-check"
+      ],
+      "base_priority": 1.949,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 0,
+          "statuses": {},
+          "mean_status_value": 0.0,
+          "mean_reward": 0.0,
+          "reward_signal": 0.0,
+          "yield_adjustment": 0.0
+        },
+        "key_yield_adjustment": 0.0,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "verify",
+      "trigger": {
+        "kind": "weak_evidence",
+        "detail": "evidence/freshness verification action"
+      }
+    },
+    {
       "action_id": "community/vllm-project/vLLM-Ascend/vLLM-Ascend::verify_project_freshness",
       "action_key": "project:verify_project_freshness:none",
       "source": {
@@ -174279,74 +174551,6 @@
       }
     },
     {
-      "action_id": "community/LMCache/LMCache/LMCache::verify_project_freshness",
-      "action_key": "project:verify_project_freshness:none",
-      "source": {
-        "id": "community/LMCache/LMCache/LMCache",
-        "name": "LMCache",
-        "type": "project",
-        "family": "project"
-      },
-      "relation": "verify_project_freshness",
-      "target_families": [],
-      "strategies": [
-        "official_repository_releases",
-        "official_docs",
-        "integration_docs"
-      ],
-      "write_hint": "Re-check project status, canonical repository/docs, integrations, governance drift, and refresh last_verified only with current evidence.",
-      "bucket": "verification",
-      "priority": 1.937,
-      "cost": 0.9,
-      "coverage": {
-        "existing": 0,
-        "desired": 3,
-        "gap": 0.25
-      },
-      "signals": {
-        "infra_relevance": 4.0,
-        "evidence_quality": 1.3,
-        "url_count": 14,
-        "bridge_score": 22.433,
-        "novelty": 0.0,
-        "frontier_potential": 1.15,
-        "uncertainty": 0.25,
-        "redundancy_penalty": 0.202,
-        "distance": null,
-        "distance_penalty": 0.0,
-        "freshness_age_months": 3,
-        "history_yield_adjustment": 0.0,
-        "history_status_adjustment": 0.0,
-        "history_eligible": true
-      },
-      "reasons": [
-        "last_verified age 3 months",
-        "status=active",
-        "3 integrations to re-check"
-      ],
-      "base_priority": 1.937,
-      "eligible": true,
-      "history": {
-        "exact_attempts": 0,
-        "latest": null,
-        "action_key_stats": {
-          "attempts": 0,
-          "statuses": {},
-          "mean_status_value": 0.0,
-          "mean_reward": 0.0,
-          "reward_signal": 0.0,
-          "yield_adjustment": 0.0
-        },
-        "key_yield_adjustment": 0.0,
-        "exact_status_adjustment": 0.0
-      },
-      "operator": "verify",
-      "trigger": {
-        "kind": "weak_evidence",
-        "detail": "evidence/freshness verification action"
-      }
-    },
-    {
       "action_id": "community/deepseek-ai/DeepSeek-Infra/TileKernels::verify_project_freshness",
       "action_key": "project:verify_project_freshness:none",
       "source": {
@@ -174392,6 +174596,74 @@
         "status=unknown"
       ],
       "base_priority": 1.937,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 0,
+          "statuses": {},
+          "mean_status_value": 0.0,
+          "mean_reward": 0.0,
+          "reward_signal": 0.0,
+          "yield_adjustment": 0.0
+        },
+        "key_yield_adjustment": 0.0,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "verify",
+      "trigger": {
+        "kind": "weak_evidence",
+        "detail": "evidence/freshness verification action"
+      }
+    },
+    {
+      "action_id": "community/LMCache/LMCache/LMCache::verify_project_freshness",
+      "action_key": "project:verify_project_freshness:none",
+      "source": {
+        "id": "community/LMCache/LMCache/LMCache",
+        "name": "LMCache",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "verify_project_freshness",
+      "target_families": [],
+      "strategies": [
+        "official_repository_releases",
+        "official_docs",
+        "integration_docs"
+      ],
+      "write_hint": "Re-check project status, canonical repository/docs, integrations, governance drift, and refresh last_verified only with current evidence.",
+      "bucket": "verification",
+      "priority": 1.936,
+      "cost": 0.9,
+      "coverage": {
+        "existing": 0,
+        "desired": 3,
+        "gap": 0.25
+      },
+      "signals": {
+        "infra_relevance": 4.0,
+        "evidence_quality": 1.3,
+        "url_count": 14,
+        "bridge_score": 22.458,
+        "novelty": 0.0,
+        "frontier_potential": 1.15,
+        "uncertainty": 0.25,
+        "redundancy_penalty": 0.203,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "freshness_age_months": 3,
+        "history_yield_adjustment": 0.0,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "last_verified age 3 months",
+        "status=active",
+        "3 integrations to re-check"
+      ],
+      "base_priority": 1.936,
       "eligible": true,
       "history": {
         "exact_attempts": 0,
@@ -174967,7 +175239,7 @@
       ],
       "write_hint": "Re-check project status, canonical repository/docs, integrations, governance drift, and refresh last_verified only with current evidence.",
       "bucket": "verification",
-      "priority": 1.915,
+      "priority": 1.914,
       "cost": 0.9,
       "coverage": {
         "existing": 0,
@@ -174978,11 +175250,11 @@
         "infra_relevance": 4.0,
         "evidence_quality": 1.3,
         "url_count": 5,
-        "bridge_score": 27.609,
+        "bridge_score": 27.642,
         "novelty": 0.0,
         "frontier_potential": 1.15,
         "uncertainty": 0.25,
-        "redundancy_penalty": 0.224,
+        "redundancy_penalty": 0.225,
         "distance": null,
         "distance_penalty": 0.0,
         "freshness_age_months": 3,
@@ -174995,7 +175267,7 @@
         "status=active",
         "2 integrations to re-check"
       ],
-      "base_priority": 1.915,
+      "base_priority": 1.914,
       "eligible": true,
       "history": {
         "exact_attempts": 0,
@@ -175315,7 +175587,7 @@
         "infra_relevance": 4.0,
         "evidence_quality": 1.3,
         "url_count": 4,
-        "bridge_score": 34.427,
+        "bridge_score": 34.439,
         "novelty": 0.0,
         "frontier_potential": 1.15,
         "uncertainty": 0.25,
@@ -175439,7 +175711,7 @@
       ],
       "write_hint": "Re-check project status, canonical repository/docs, integrations, governance drift, and refresh last_verified only with current evidence.",
       "bucket": "verification",
-      "priority": 1.888,
+      "priority": 1.889,
       "cost": 0.9,
       "coverage": {
         "existing": 0,
@@ -175450,11 +175722,11 @@
         "infra_relevance": 2.85,
         "evidence_quality": 1.1,
         "url_count": 2,
-        "bridge_score": 11.3,
+        "bridge_score": 11.355,
         "novelty": 0.0,
         "frontier_potential": 1.15,
         "uncertainty": 0.25,
-        "redundancy_penalty": 0.163,
+        "redundancy_penalty": 0.165,
         "distance": null,
         "distance_penalty": 0.0,
         "freshness_age_months": 3,
@@ -175467,7 +175739,7 @@
         "status=active",
         "2 integrations to re-check"
       ],
-      "base_priority": 1.888,
+      "base_priority": 1.889,
       "eligible": true,
       "history": {
         "exact_attempts": 0,
@@ -175653,7 +175925,7 @@
         "infra_relevance": 4.0,
         "evidence_quality": 1.3,
         "url_count": 5,
-        "bridge_score": 42.918,
+        "bridge_score": 42.926,
         "novelty": 0.0,
         "frontier_potential": 1.15,
         "uncertainty": 0.25,
@@ -180197,6 +180469,74 @@
       }
     },
     {
+      "action_id": "community/cloud-native/Kubernetes-DRA/Kubernetes-DRA::verify_project_freshness",
+      "action_key": "project:verify_project_freshness:none",
+      "source": {
+        "id": "community/cloud-native/Kubernetes-DRA/Kubernetes-DRA",
+        "name": "Kubernetes DRA",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "verify_project_freshness",
+      "target_families": [],
+      "strategies": [
+        "official_repository_releases",
+        "official_docs",
+        "integration_docs"
+      ],
+      "write_hint": "Re-check project status, canonical repository/docs, integrations, governance drift, and refresh last_verified only with current evidence.",
+      "bucket": "verification",
+      "priority": 1.56,
+      "cost": 0.9,
+      "coverage": {
+        "existing": 0,
+        "desired": 3,
+        "gap": 0.25
+      },
+      "signals": {
+        "infra_relevance": 2.75,
+        "evidence_quality": 1.1,
+        "url_count": 2,
+        "bridge_score": 3.085,
+        "novelty": 0.0,
+        "frontier_potential": 1.15,
+        "uncertainty": 0.25,
+        "redundancy_penalty": 0.055,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "freshness_age_months": 3,
+        "history_yield_adjustment": 0.0,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "last_verified age 3 months",
+        "status=active",
+        "3 integrations to re-check"
+      ],
+      "base_priority": 1.56,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 0,
+          "statuses": {},
+          "mean_status_value": 0.0,
+          "mean_reward": 0.0,
+          "reward_signal": 0.0,
+          "yield_adjustment": 0.0
+        },
+        "key_yield_adjustment": 0.0,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "verify",
+      "trigger": {
+        "kind": "weak_evidence",
+        "detail": "evidence/freshness verification action"
+      }
+    },
+    {
       "action_id": "community/flagos-ai/sglang-plugin-FL/sglang-plugin-FL::verify_project_freshness",
       "action_key": "project:verify_project_freshness:none",
       "source": {
@@ -180779,74 +181119,6 @@
         "status=unknown"
       ],
       "base_priority": 1.479,
-      "eligible": true,
-      "history": {
-        "exact_attempts": 0,
-        "latest": null,
-        "action_key_stats": {
-          "attempts": 0,
-          "statuses": {},
-          "mean_status_value": 0.0,
-          "mean_reward": 0.0,
-          "reward_signal": 0.0,
-          "yield_adjustment": 0.0
-        },
-        "key_yield_adjustment": 0.0,
-        "exact_status_adjustment": 0.0
-      },
-      "operator": "verify",
-      "trigger": {
-        "kind": "weak_evidence",
-        "detail": "evidence/freshness verification action"
-      }
-    },
-    {
-      "action_id": "community/cloud-native/Kubernetes-DRA/Kubernetes-DRA::verify_project_freshness",
-      "action_key": "project:verify_project_freshness:none",
-      "source": {
-        "id": "community/cloud-native/Kubernetes-DRA/Kubernetes-DRA",
-        "name": "Kubernetes DRA",
-        "type": "project",
-        "family": "project"
-      },
-      "relation": "verify_project_freshness",
-      "target_families": [],
-      "strategies": [
-        "official_repository_releases",
-        "official_docs",
-        "integration_docs"
-      ],
-      "write_hint": "Re-check project status, canonical repository/docs, integrations, governance drift, and refresh last_verified only with current evidence.",
-      "bucket": "verification",
-      "priority": 1.465,
-      "cost": 0.9,
-      "coverage": {
-        "existing": 0,
-        "desired": 3,
-        "gap": 0.25
-      },
-      "signals": {
-        "infra_relevance": 2.75,
-        "evidence_quality": 1.1,
-        "url_count": 2,
-        "bridge_score": 0.0,
-        "novelty": 0.0,
-        "frontier_potential": 1.15,
-        "uncertainty": 0.25,
-        "redundancy_penalty": 0.0,
-        "distance": null,
-        "distance_penalty": 0.0,
-        "freshness_age_months": 3,
-        "history_yield_adjustment": 0.0,
-        "history_status_adjustment": 0.0,
-        "history_eligible": true
-      },
-      "reasons": [
-        "last_verified age 3 months",
-        "status=active",
-        "3 integrations to re-check"
-      ],
-      "base_priority": 1.465,
       "eligible": true,
       "history": {
         "exact_attempts": 0,
@@ -182215,6 +182487,74 @@
       }
     },
     {
+      "action_id": "community/kai-scheduler/KAI-Scheduler/KAI-Scheduler::verify_project_freshness",
+      "action_key": "project:verify_project_freshness:none",
+      "source": {
+        "id": "community/kai-scheduler/KAI-Scheduler/KAI-Scheduler",
+        "name": "KAI-Scheduler",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "verify_project_freshness",
+      "target_families": [],
+      "strategies": [
+        "official_repository_releases",
+        "official_docs",
+        "integration_docs"
+      ],
+      "write_hint": "Re-check project status, canonical repository/docs, integrations, governance drift, and refresh last_verified only with current evidence.",
+      "bucket": "verification",
+      "priority": 1.137,
+      "cost": 0.9,
+      "coverage": {
+        "existing": 0,
+        "desired": 3,
+        "gap": 0.25
+      },
+      "signals": {
+        "infra_relevance": 1.6,
+        "evidence_quality": 0.8,
+        "url_count": 1,
+        "bridge_score": 2.5,
+        "novelty": 0.0,
+        "frontier_potential": 1.15,
+        "uncertainty": 0.25,
+        "redundancy_penalty": 0.035,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "freshness_age_months": 3,
+        "history_yield_adjustment": 0.0,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "last_verified age 3 months",
+        "status=active",
+        "2 integrations to re-check"
+      ],
+      "base_priority": 1.137,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 0,
+          "statuses": {},
+          "mean_status_value": 0.0,
+          "mean_reward": 0.0,
+          "reward_signal": 0.0,
+          "yield_adjustment": 0.0
+        },
+        "key_yield_adjustment": 0.0,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "verify",
+      "trigger": {
+        "kind": "weak_evidence",
+        "detail": "evidence/freshness verification action"
+      }
+    },
+    {
       "action_id": "community/deepseek-ai/DeepSeek-Infra/DeepSelect::verify_project_freshness",
       "action_key": "project:verify_project_freshness:none",
       "source": {
@@ -182395,74 +182735,6 @@
         "4 integrations to re-check"
       ],
       "base_priority": 1.052,
-      "eligible": true,
-      "history": {
-        "exact_attempts": 0,
-        "latest": null,
-        "action_key_stats": {
-          "attempts": 0,
-          "statuses": {},
-          "mean_status_value": 0.0,
-          "mean_reward": 0.0,
-          "reward_signal": 0.0,
-          "yield_adjustment": 0.0
-        },
-        "key_yield_adjustment": 0.0,
-        "exact_status_adjustment": 0.0
-      },
-      "operator": "verify",
-      "trigger": {
-        "kind": "weak_evidence",
-        "detail": "evidence/freshness verification action"
-      }
-    },
-    {
-      "action_id": "community/kai-scheduler/KAI-Scheduler/KAI-Scheduler::verify_project_freshness",
-      "action_key": "project:verify_project_freshness:none",
-      "source": {
-        "id": "community/kai-scheduler/KAI-Scheduler/KAI-Scheduler",
-        "name": "KAI-Scheduler",
-        "type": "project",
-        "family": "project"
-      },
-      "relation": "verify_project_freshness",
-      "target_families": [],
-      "strategies": [
-        "official_repository_releases",
-        "official_docs",
-        "integration_docs"
-      ],
-      "write_hint": "Re-check project status, canonical repository/docs, integrations, governance drift, and refresh last_verified only with current evidence.",
-      "bucket": "verification",
-      "priority": 1.05,
-      "cost": 0.9,
-      "coverage": {
-        "existing": 0,
-        "desired": 3,
-        "gap": 0.25
-      },
-      "signals": {
-        "infra_relevance": 1.6,
-        "evidence_quality": 0.8,
-        "url_count": 1,
-        "bridge_score": 0.0,
-        "novelty": 0.0,
-        "frontier_potential": 1.15,
-        "uncertainty": 0.25,
-        "redundancy_penalty": 0.0,
-        "distance": null,
-        "distance_penalty": 0.0,
-        "freshness_age_months": 3,
-        "history_yield_adjustment": 0.0,
-        "history_status_adjustment": 0.0,
-        "history_eligible": true
-      },
-      "reasons": [
-        "last_verified age 3 months",
-        "status=active",
-        "2 integrations to re-check"
-      ],
-      "base_priority": 1.05,
       "eligible": true,
       "history": {
         "exact_attempts": 0,
@@ -183357,6 +183629,73 @@
       }
     },
     {
+      "action_id": "community/kubernetes-sigs/Kueue/Kueue::verify_project_freshness",
+      "action_key": "project:verify_project_freshness:none",
+      "source": {
+        "id": "community/kubernetes-sigs/Kueue/Kueue",
+        "name": "Kueue",
+        "type": "project",
+        "family": "project"
+      },
+      "relation": "verify_project_freshness",
+      "target_families": [],
+      "strategies": [
+        "official_repository_releases",
+        "official_docs",
+        "integration_docs"
+      ],
+      "write_hint": "Re-check project status, canonical repository/docs, integrations, governance drift, and refresh last_verified only with current evidence.",
+      "bucket": "verification",
+      "priority": 0.874,
+      "cost": 0.9,
+      "coverage": {
+        "existing": 0,
+        "desired": 3,
+        "gap": 0.25
+      },
+      "signals": {
+        "infra_relevance": 0.85,
+        "evidence_quality": 1.1,
+        "url_count": 2,
+        "bridge_score": 3.085,
+        "novelty": 0.0,
+        "frontier_potential": 1.15,
+        "uncertainty": 0.25,
+        "redundancy_penalty": 0.055,
+        "distance": null,
+        "distance_penalty": 0.0,
+        "freshness_age_months": 3,
+        "history_yield_adjustment": 0.0,
+        "history_status_adjustment": 0.0,
+        "history_eligible": true
+      },
+      "reasons": [
+        "last_verified age 3 months",
+        "status=active"
+      ],
+      "base_priority": 0.874,
+      "eligible": true,
+      "history": {
+        "exact_attempts": 0,
+        "latest": null,
+        "action_key_stats": {
+          "attempts": 0,
+          "statuses": {},
+          "mean_status_value": 0.0,
+          "mean_reward": 0.0,
+          "reward_signal": 0.0,
+          "yield_adjustment": 0.0
+        },
+        "key_yield_adjustment": 0.0,
+        "exact_status_adjustment": 0.0
+      },
+      "operator": "verify",
+      "trigger": {
+        "kind": "weak_evidence",
+        "detail": "evidence/freshness verification action"
+      }
+    },
+    {
       "action_id": "community/OpenUCX/UCX/UCX::verify_project_freshness",
       "action_key": "project:verify_project_freshness:none",
       "source": {
@@ -183490,85 +183829,18 @@
         "kind": "weak_evidence",
         "detail": "evidence/freshness verification action"
       }
-    },
-    {
-      "action_id": "community/kubernetes-sigs/Kueue/Kueue::verify_project_freshness",
-      "action_key": "project:verify_project_freshness:none",
-      "source": {
-        "id": "community/kubernetes-sigs/Kueue/Kueue",
-        "name": "Kueue",
-        "type": "project",
-        "family": "project"
-      },
-      "relation": "verify_project_freshness",
-      "target_families": [],
-      "strategies": [
-        "official_repository_releases",
-        "official_docs",
-        "integration_docs"
-      ],
-      "write_hint": "Re-check project status, canonical repository/docs, integrations, governance drift, and refresh last_verified only with current evidence.",
-      "bucket": "verification",
-      "priority": 0.779,
-      "cost": 0.9,
-      "coverage": {
-        "existing": 0,
-        "desired": 3,
-        "gap": 0.25
-      },
-      "signals": {
-        "infra_relevance": 0.85,
-        "evidence_quality": 1.1,
-        "url_count": 2,
-        "bridge_score": 0.0,
-        "novelty": 0.0,
-        "frontier_potential": 1.15,
-        "uncertainty": 0.25,
-        "redundancy_penalty": 0.0,
-        "distance": null,
-        "distance_penalty": 0.0,
-        "freshness_age_months": 3,
-        "history_yield_adjustment": 0.0,
-        "history_status_adjustment": 0.0,
-        "history_eligible": true
-      },
-      "reasons": [
-        "last_verified age 3 months",
-        "status=active"
-      ],
-      "base_priority": 0.779,
-      "eligible": true,
-      "history": {
-        "exact_attempts": 0,
-        "latest": null,
-        "action_key_stats": {
-          "attempts": 0,
-          "statuses": {},
-          "mean_status_value": 0.0,
-          "mean_reward": 0.0,
-          "reward_signal": 0.0,
-          "yield_adjustment": 0.0
-        },
-        "key_yield_adjustment": 0.0,
-        "exact_status_adjustment": 0.0
-      },
-      "operator": "verify",
-      "trigger": {
-        "kind": "weak_evidence",
-        "detail": "evidence/freshness verification action"
-      }
     }
   ],
   "planner_entrypoint": "scripts/plan-research.py",
   "history_path": "research/action-history.json",
-  "history_as_of": "2026-12-16",
+  "history_as_of": "2026-12-23",
   "history_summary": {
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-23",
     "history_records": 728,
     "suppressed_by_cooldown": 0,
-    "partial_followup_candidates": 614,
+    "partial_followup_candidates": 613,
     "latest_status_counts_in_current_candidates": {
-      "partial": 614,
+      "partial": 613,
       "success": 9,
       "unresolved": 31
     },
@@ -183832,7 +184104,7 @@
       }
     }
   },
-  "eligible_count": 2363,
+  "eligible_count": 2367,
   "suppressed_count": 0,
   "operator_model": "EXPAND/DISCOVER/VERIFY",
   "operators": [

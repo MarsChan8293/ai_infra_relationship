@@ -2,8 +2,8 @@
 
 Automatically generated from every canonical Markdown node with `type: project` under `company/`, `community/`, and `university/`.
 
-- Projects: 284
-- Source roots: community 256 · company 14 · university 14
+- Projects: 288
+- Source roots: community 260 · company 14 · university 14
 - Fine-grained `layer` metadata is preserved in the table; portal sections fold those layers into a stable navigation taxonomy.
 - Concepts are not included; they remain in `ai_infra_docs/software/concepts`.
 
@@ -12,10 +12,10 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | Layer | Projects |
 | --- | ---: |
 | [Inference Engine](#inference-engine) | 48 |
-| [Distributed Serving](#distributed-serving) | 31 |
+| [Distributed Serving](#distributed-serving) | 32 |
 | [Gateway / Routing](#gateway) | 4 |
 | [KV Cache](#kv-cache) | 12 |
-| [Storage](#storage) | 3 |
+| [Storage](#storage) | 4 |
 | [Communication / Data Movement](#communication) | 15 |
 | [Runtime / Framework](#runtime) | 41 |
 | [Kernel / Operator](#kernel) | 13 |
@@ -25,7 +25,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | [Device / Resource](#device-resource) | 6 |
 | [Benchmark / Profiling](#benchmark) | 8 |
 | [Ecosystem](#ecosystem) | 2 |
-| [Inference Optimization](#optimization) | 52 |
+| [Inference Optimization](#optimization) | 54 |
 | [Other](#other) | 8 |
 
 ## inference-engine
@@ -85,7 +85,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 
 ## distributed-serving
 
-**Distributed Serving** · 31 projects
+**Distributed Serving** · 32 projects
 
 | Project | Exact layer | Status | Areas | Upstream / source | Integrations | People | Companies | Graph |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- |
@@ -115,6 +115,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | [[community/ray-project/Ray-Serve/Ray-Serve]] | distributed-serving | active | distributed-serving, autoscaling, multi-model, pd-disaggregation, prefix-aware-routing | `ray-project` | 2 | 1 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Ray%20Serve) |
 | [[community/lmsys-org/S-LoRA/S-LoRA]] | distributed-serving |  | llm-serving, lora, adapter-serving, memory-management, batching | `lmsys-org` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=S-LoRA) |
 | [[community/spark-arena/SparkRun/SparkRun]] | distributed-serving | active | dgx-spark, deployment, multi-node-inference, recipe-management, cluster-management | `spark-arena` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=SparkRun) |
+| [[community/hyukudan/TensorMeld/TensorMeld]] | distributed-serving | active | heterogeneous-inference, pd-disaggregation, placement-planning, kv-transfer, topology-aware-scheduling | `hyukudan` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=TensorMeld) |
 | [[community/triton-inference-server/TensorRT-LLM-Backend/TensorRT-LLM-Backend]] | distributed-serving | maintenance | triton-backend, model-serving, inflight-batching, tensorrt-llm | `triton-inference-server` | 2 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=TensorRT-LLM%20Backend) |
 | [[community/triton-inference-server/Triton-Inference-Server/Triton-Inference-Server]] | distributed-serving | active | model-serving, dynamic-batching, multi-framework-serving | `triton-inference-server` | 3 | 4 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Triton%20Inference%20Server) |
 | [[community/triton-inference-server/vLLM-Backend/vLLM-Backend]] | distributed-serving | active | triton-backend, vllm-serving, inflight-batching, paged-attention | `triton-inference-server` | 2 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=vLLM%20Backend) |
@@ -153,12 +154,13 @@ Automatically generated from every canonical Markdown node with `type: project` 
 
 ## storage
 
-**Storage** · 3 projects
+**Storage** · 4 projects
 
 | Project | Exact layer | Status | Areas | Upstream / source | Integrations | People | Companies | Graph |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- |
 | [[community/deepseek-ai/DeepSeek-Infra/3FS]] | storage | active | distributed-file-system, high-throughput-storage, linux | `deepseek-ai` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=3FS) |
 | [[university/厦门大学/GeminiFS]] | storage |  | gpu-storage, filesystem, nvme, direct-storage, ml-systems | `university:厦门大学` | 0 | 2 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=GeminiFS) |
+| [[community/pegainfer-project/pegastore/pegastore]] | storage | active | topology-aware-storage, numa, gpu-memory, rdma, kv-cache | `pegainfer-project` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=pegastore) |
 | [[community/xPU-IO/Phoenix/Phoenix]] | storage |  | gpu-storage, direct-storage-io, nvme, p2p-dma, kv-cache | `xPU-IO` | 2 | 2 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Phoenix) |
 
 ## communication
@@ -352,7 +354,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 
 ## optimization
 
-**Inference Optimization** · 52 projects
+**Inference Optimization** · 54 projects
 
 | Project | Exact layer | Status | Areas | Upstream / source | Integrations | People | Companies | Graph |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- |
@@ -375,7 +377,9 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | [[community/清华大学/CUDAMaster/CUDAMaster]] | optimization | unknown | agentic-kernel-optimization, multi-agent, cuda, hardware-aware, profiling | `清华大学` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=CUDAMaster) |
 | [[community/deepseek-ai/DeepSpec/DeepSpec]] | optimization |  | llm-inference, speculative-decoding, draft-model, inference-acceleration | `deepseek-ai` | 0 | 4 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=DeepSpec) |
 | [[community/UC Berkeley/EAT/EAT]] | optimization | active | multi-agent, agent-team-evolution, supervisor-agent, agentic-kernel-optimization, agentic-inference-optimization | `UC Berkeley` | 0 | 3 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=EAT) |
-| [[community/qhy991/EngineTailor/EngineTailor]] | optimization | active | agentic-inference-optimization, model-specialized-inference-engine, kernel-optimization, agent-harness, correctness-gate | `qhy991` | 2 | 7 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=EngineTailor) |
+| [[community/qhy991/EngineTailor/EngineTailor]] | optimization | active | agentic-inference-optimization, model-specialized-inference-engine, kernel-optimization, agent-harness, correctness-gate | `qhy991` | 2 | 7 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=EvoEngine) |
+| [[community/infinigence/EvoInfer/EvoInfer]] | optimization | active | agentic-inference-optimization, workload-capture, kernel-fusion, layer-optimization, serving-plugin | `infinigence` | 2 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=EvoInfer) |
+| [[community/infinigence/EvoKernel/EvoKernel]] | optimization | active | agentic-kernel-optimization, multi-agent, gpu-resource-pooling, correctness-gate, asynchronous-evaluation | `infinigence` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=EvoKernel) |
 | [[community/flashinfer-ai/FlashInfer-Bench/FlashInfer-Bench]] | optimization | active | agentic-kernel-optimization, kernel-benchmark, correctness-validation, production-deployment, llm-inference | `flashinfer-ai` | 3 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=FlashInfer-Bench) |
 | [[community/OpenBMB/ForgeKernel/ForgeKernel]] | optimization | active | agentic-kernel-optimization, self-evolving-kernels, architecture-first-curriculum, gpu-profiling, correctness-gate | `OpenBMB` | 0 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=ForgeKernel) |
 | [[community/AMD-AGI/GEAK/GEAK]] | optimization | active | agentic-inference-optimization, agentic-kernel-optimization, multi-agent, deterministic-workflow, vllm | `AMD-AGI` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=GEAK) |

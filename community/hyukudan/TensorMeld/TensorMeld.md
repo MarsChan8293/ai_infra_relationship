@@ -4,7 +4,7 @@ name: TensorMeld
 linked_people: []
 layer: distributed-serving
 status: active
-maturity: pre-alpha
+maturity: research-prototype
 repository: https://github.com/hyukudan/tensormeld
 areas: [heterogeneous-inference, pd-disaggregation, placement-planning, kv-transfer, topology-aware-scheduling]
 hardware: [nvidia, amd]
