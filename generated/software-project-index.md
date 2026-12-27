@@ -2,8 +2,8 @@
 
 Automatically generated from every canonical Markdown node with `type: project` under `company/`, `community/`, and `university/`.
 
-- Projects: 288
-- Source roots: community 260 · company 14 · university 14
+- Projects: 289
+- Source roots: community 261 · company 14 · university 14
 - Fine-grained `layer` metadata is preserved in the table; portal sections fold those layers into a stable navigation taxonomy.
 - Concepts are not included; they remain in `ai_infra_docs/software/concepts`.
 
@@ -18,7 +18,7 @@ Automatically generated from every canonical Markdown node with `type: project` 
 | [Storage](#storage) | 4 |
 | [Communication / Data Movement](#communication) | 15 |
 | [Runtime / Framework](#runtime) | 41 |
-| [Kernel / Operator](#kernel) | 13 |
+| [Kernel / Operator](#kernel) | 14 |
 | [Compiler / DSL](#compiler) | 17 |
 | [Training / Post-training](#training) | 16 |
 | [Scheduler / Orchestration](#scheduler) | 8 |
@@ -235,13 +235,14 @@ Automatically generated from every canonical Markdown node with `type: project` 
 
 ## kernel
 
-**Kernel / Operator** · 13 projects
+**Kernel / Operator** · 14 projects
 
 | Project | Exact layer | Status | Areas | Upstream / source | Integrations | People | Companies | Graph |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- |
 | [[community/QingCheng-AI/ascend-kernel/ascend-kernel]] | kernel |  | ascend, kernels, llm-inference, heterogeneous-compute | `QingCheng-AI` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=ascend-kernel) |
 | [[community/novitalabs/chord/chord]] | kernel | active | gemm, moe-kernels, w4a16, int4, quantization | `novitalabs` | 3 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Chord) |
 | [[community/deepseek-ai/DeepSeek-Infra/DeepSelect]] | kernel |  | topk, sparse-attention, sampling, cuda, gpu-kernels | `deepseek-ai` | 0 | 2 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=DeepSelect) |
+| [[community/Ascend/FlashInfer-Ascend/FlashInfer-Ascend]] | kernel | active | attention-kernels, sparse-attention, kernel-fusion, quantization, moe | `Ascend` | 1 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=FlashInfer-Ascend) |
 | [[community/Tencent/HPC-Ops/HPC-Ops]] | kernel |  | llm-inference, kernels, attention, moe, gemm | `Tencent` | 0 | 0 | 1 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=HPC-Ops) |
 | [[community/inclusionAI/humming/humming]] | kernel | active | gemm, quantization, moe-kernels, w4a16, w4a8 | `inclusionAI` | 1 | 0 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=Humming) |
 | [[community/InfiniTensor/InfiniOps]] | kernel |  | operator-library, gpu-kernels, attention, kv-cache, quantization | `InfiniTensor` | 0 | 4 | 0 | [Graph](https://MarsChan8293.github.io/ai_infra_relationship/graph-explorer/?focus=InfiniOps) |

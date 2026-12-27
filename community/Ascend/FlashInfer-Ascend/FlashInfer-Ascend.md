@@ -1,6 +1,7 @@
 ---
 type: project
 name: "FlashInfer-Ascend"
+linked_people: []
 layer: kernel
 status: active
 repository: https://gitcode.com/Ascend/flashinfer-ascend
@@ -10,6 +11,7 @@ integrations: ["vLLM-Ascend"]
 maturity: unknown
 code_availability: public
 last_verified: "2026-12"
+linked_companies: []
 ---
 
 # FlashInfer-Ascend
